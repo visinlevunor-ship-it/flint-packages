@@ -15,6 +15,11 @@ installed. `x86_64/INDEX` lists each package with its size and SHA-256, and `x86
 is its Ed25519 signature. pkg installs nothing unless that signature matches a key in
 `/etc/flint/keys/`.
 
+Since 2026-12-09 the repository is signed with a new key,
+`ed25519 f2d81aa1d00e47216d642a5b4bf9bec31cd527c50f47572ca2c0e17c360edc71 flint` (the earlier
+key, `2f20b14a…`, was lost). Systems from older images reject the new signature: put that line
+in `/etc/flint/keys/flint.pub`, or use an image built from flint-linux after that date.
+
 ## Packages
 
 **Shells and terminal**
@@ -58,6 +63,8 @@ is its Ed25519 signature. pkg installs nothing unless that signature matches a k
 | procs | 0.14.12 | modern `ps` |
 | strace | 7.2 | trace system calls |
 | fastfetch | 2.71.0 | system information, with the Flint logo |
+| mandoc | 1.14.6 | `man`, `apropos`, `whatis`: manual pages |
+| brightnessctl | 0.5.1 | screen backlight, without root (the `video` group) |
 
 **Network**
 
@@ -66,14 +73,18 @@ is its Ed25519 signature. pkg installs nothing unless that signature matches a k
 | openssh | 10.5p1 | `ssh`, `scp`, `sftp`, `ssh-keygen`, `ssh-agent` |
 | rsync | 3.5.2 | incremental file copying, locally and over ssh |
 | curl | 8.23.0 | transfers over HTTP(S) and more |
+| wget | 1.25.0 | downloads over HTTP(S) (TLS by OpenSSL) |
 | git | 2.55.0 | version control |
-| ca-certificates | 20260816 | Mozilla's CA list, for curl and git |
+| ca-certificates | 20260816 | Mozilla's CA list, for curl, wget and git |
 
 **Archives and compression**
 
 | Package | Version | |
 |---|---|---|
-| libarchive | 3.8.11 | `bsdtar` (tar, zip, 7z, iso…), `unzip`, `bsdcpio`, `bsdcat` |
+| libarchive | 3.8.11-1 | `bsdtar` (tar, zip, 7z, iso…), `bsdunzip`, `bsdcpio`, `bsdcat` |
+| zip | 3.0-16 | `zip`, `zipcloak`, `zipnote`, `zipsplit` (Info-ZIP, Debian's patches) |
+| unzip | 6.0-31 | `unzip`, `zipinfo`, `funzip` (Info-ZIP, Debian's patches) |
+| 7zip | 26.06 | `7z` / `7zz`: 7-Zip, every format but RAR (replaces p7zip) |
 | zstd | 1.5.7 | Zstandard |
 | xz | 5.8.4 | XZ / LZMA |
 

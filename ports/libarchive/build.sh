@@ -1,6 +1,6 @@
 #!/bin/sh
 # libarchive's tools (static): bsdtar (tar, zip, 7z, iso, cpio and more, read and write),
-# bsdunzip (unzip), bsdcpio and bsdcat. Usage: ports/libarchive/build.sh OUTDIR
+# bsdunzip, bsdcpio and bsdcat. `unzip` itself is the unzip package (Info-ZIP). Usage: ports/libarchive/build.sh OUTDIR
 . "$(dirname "$0")/../common.sh"
 ports_init libarchive "${1:?usage: build.sh OUTDIR}"
 lib_zlib
@@ -13,6 +13,5 @@ say "libarchive"
     && make -j"$JOBS" >>"$LOG" 2>&1)
 mkdir -p "$STAGE/usr/bin" "$STAGE/usr/share/licenses/libarchive"
 for b in bsdtar bsdcpio bsdcat bsdunzip; do cp "$src/$b" "$STAGE/usr/bin/"; done
-ln -s bsdunzip "$STAGE/usr/bin/unzip"
 cp "$src/COPYING" "$STAGE/usr/share/licenses/libarchive/"
-ports_package 3.8.11 "Archive tools: bsdtar (tar/zip/7z/iso), bsdunzip, bsdcpio, bsdcat"
+ports_package 3.8.11-1 "Archive tools: bsdtar (tar/zip/7z/iso), bsdunzip, bsdcpio, bsdcat"

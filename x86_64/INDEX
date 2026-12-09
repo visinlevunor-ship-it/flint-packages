@@ -1,4 +1,12 @@
-timestamp: 1794923463
+timestamp: 1796843518
+
+name: 7zip
+version: 26.06
+arch: x86_64
+description: 7-Zip: .7z, .zip, .tar, .xz, .iso and many more archive formats
+file: 7zip-26.06.fpk
+size: 1312462
+sha256: f502c16a1bf3b5c056b20f44d4f231a2cc29ce518fe8c1210c5306b6f3a7ccac
 
 name: bash
 version: 5.3
@@ -15,6 +23,14 @@ description: cat with syntax highlighting and Git integration
 file: bat-0.26.1.fpk
 size: 3324672
 sha256: 2947429bb6cada13e8202c4511d9bb779aa9f99f8a1c68d3bb2c2e212334ec0b
+
+name: brightnessctl
+version: 0.5.1
+arch: x86_64
+description: Read and set the screen backlight
+file: brightnessctl-0.5.1.fpk
+size: 42584
+sha256: 8069dc692de8d65a418afb5fb5f7604c3f52b6ab6ec902a903f9c149522e247d
 
 name: btop
 version: 1.4.7
@@ -279,12 +295,12 @@ size: 348663
 sha256: df31c9833c7e140c23d867c9c30564da653391b91a9a3910e973a10d299333ff
 
 name: libarchive
-version: 3.8.11
+version: 3.8.11-1
 arch: x86_64
 description: Archive tools: bsdtar (tar/zip/7z/iso), bsdunzip, bsdcpio, bsdcat
-file: libarchive-3.8.11.fpk
-size: 1308912
-sha256: 8efbf52e753bc6f31a52766354d6d7ce52670dcedfa7c877f3899524cf014fc3
+file: libarchive-3.8.11-1.fpk
+size: 1309229
+sha256: 4cd70cab4521932fae5ad0032fc4f7ad5acb5223dc50e01b8e7e90ef69ce59b0
 
 name: lua
 version: 5.4.9
@@ -301,6 +317,14 @@ description: GNU make: build automation
 file: make-4.4.1.fpk
 size: 157233
 sha256: 19b13f0a92f20004233083fc52be3040e1c5ea9fa836bb6e5508c918b368aa03
+
+name: mandoc
+version: 1.14.6
+arch: x86_64
+description: man, apropos and the manual page formatter
+file: mandoc-1.14.6.fpk
+size: 1649382
+sha256: 2038a1b8dd682ce1dede84e994b3133f4f2bcd3a83e1bccecf07ba2eeb6ae6e0
 
 name: mesa-gl
 version: 25.2.8-1
@@ -487,6 +511,24 @@ file: tree-2.3.2.fpk
 size: 76185
 sha256: e982c5383a5769189eb25262f6190d4c609cade64b61b1ee8cf2bce2e4a498b4
 
+name: unzip
+version: 6.0-31
+arch: x86_64
+description: Extract .zip archives
+file: unzip-6.0-31.fpk
+size: 449211
+sha256: 2cd142372b234f15a19c76abc5bb7815ecd4466be0d7d6b0e418244b63e9091d
+
+name: wget
+version: 1.25.0
+arch: x86_64
+description: Download files over HTTP and HTTPS
+depends: ca-certificates
+config: etc/wgetrc
+file: wget-1.25.0.fpk
+size: 2126906
+sha256: 997f6a086e4b5c8cab4bdc2f58f164cd44ef0a55d16425eaefc20fd8e3d15d8d
+
 name: xorg
 version: 21.1.26.6
 arch: x86_64
@@ -513,6 +555,14 @@ description: XZ / LZMA compression (xz, unxz, xzcat)
 file: xz-5.8.4.fpk
 size: 201685
 sha256: d58dc999f4a896343da6c3f90596f9a2f5c679b128649e9d8d35e685966211e4
+
+name: zip
+version: 3.0-16
+arch: x86_64
+description: Make .zip archives
+file: zip-3.0-16.fpk
+size: 1546875
+sha256: 99037ac49eb7ad167e6a948d66c31feffd60520b285f43cc4b0a54807068de4e
 
 name: zoxide
 version: 0.10.0

@@ -167,6 +167,19 @@ ports_package() { # VERSION DESCRIPTION [CONFIG-FILE...]
     say "staged $NAME $version in $OUT (pkg build $OUT REPO)"
 }
 
+# debian_patches POOL_PATH SHA256 SRC: apply the patch series of a Debian source package
+# (debian/patches/series, in order) to SRC. For programs whose upstream is quiet and whose
+# security fixes live in Debian's patches (zip, unzip).
+debian_patches() {
+    dp=$(unpack "$(fetch "$1" "$2")")
+    [ -f "$dp/patches/series" ] || die "$(basename "$1"): no debian/patches/series"
+    say "Debian patches for $(basename "$3")"
+    sed 's/#.*//' "$dp/patches/series" | while read -r p opt; do
+        [ -n "$p" ] || continue
+        patch -d "$3" ${opt:--p1} -N --quiet < "$dp/patches/$p" >>"$LOG" 2>&1 || die "patch $p does not apply"
+    done
+}
+
 # ports_split MAX_KIB: a package too big for one file in git (GitHub refuses files over
 # 100 MB) is split: OUT-part1, OUT-part2... (packages NAME-part1...) take whole files and
 # directories up to MAX_KIB compressed each, and NAME keeps the rest and depends on them at
@@ -313,6 +326,16 @@ lib_curl() { # needs lib_zlib lib_mbedtls
         --disable-gopher --disable-mqtt --disable-manual --disable-docs \
         --with-ca-bundle=/etc/ssl/certs/ca-certificates.crt --with-ca-path=/etc/ssl/certs \
         >>"$LOG" 2>&1 && make -j"$JOBS" >>"$LOG" 2>&1 && make install >>"$LOG" 2>&1)
+}
+
+lib_openssl() { # static libssl and libcrypto, with Ubuntu's patches; trusts /etc/ssl/cert.pem
+    src=$(unpack "$(fetch main/o/openssl/openssl_3.5.5.orig.tar.gz b28c91532a8b65a1f983b4c28b7488174e4a01008e29ce8e69bd789f28bc2a89)")
+    debian_patches main/o/openssl/openssl_3.5.5-1ubuntu3.8.debian.tar.xz bbea4a7ca0f9701ab85de0bd86dd6e4ba7f9f043dfc7e61efdf7785f4c3dc6b0 "$src"
+    say "openssl"
+    (cd "$src" && ./Configure linux-x86_64 --prefix="$SYSROOT" --libdir=lib --openssldir=/etc/ssl \
+        no-shared no-module no-dso no-tests no-docs no-apps no-engine no-legacy \
+        CC="$CC" AR="$AR" RANLIB="$RANLIB" >>"$LOG" 2>&1 \
+        && make -j"$JOBS" build_libs >>"$LOG" 2>&1 && make install_dev >>"$LOG" 2>&1)
 }
 
 lib_popt() {
