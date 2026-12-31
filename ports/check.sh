@@ -8,7 +8,9 @@ for f in "$dir"/files/usr/bin/*; do
     n=${f##*/}
     said=
     for a in --version --help version help -h -V; do
-        if out=$(cd "$home" && timeout 15 env -i HOME="$home" PATH=/nowhere TERM=xterm "$f" $a </dev/null 2>&1) && [ -n "$out" ]; then
+        # Some answer and still say they failed, or only want to talk to a terminal: they did start.
+        if out=$(cd "$home" && timeout 15 env -i HOME="$home" PATH=/nowhere TERM=xterm "$f" $a </dev/null 2>&1) && [ -n "$out" ] \
+            || echo "$out" | grep -qE "^$n v?[0-9]+\.[0-9]|not a (TTY|tty|terminal)"; then
             said=$(echo "$out" | sed '/^ *$/d' | head -n 1)
             break
         fi

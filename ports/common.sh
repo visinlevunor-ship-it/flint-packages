@@ -104,7 +104,7 @@ for a; do
     esac
 done
 [ \$link = 1 ] && set -- "\$@" "$BIN/realloc0.o" -Wl,--wrap=realloc -Wl,--wrap=reallocarray
-exec "$ZIG" $t -target x86_64-linux-musl "\$@"
+exec "$ZIG" $t -target x86_64-linux-musl -fno-sanitize=undefined "\$@"
 EOC
     done
     printf '#!/bin/sh\nexec "%s" ar "$@"\n' "$ZIG" > "$BIN/x86_64-linux-musl-ar"
@@ -373,6 +373,12 @@ rust_crate() {
     # the license files from the crate's source in cargo's registry
     lic=$(ls -d "${CARGO_HOME:-$HOME/.cargo}"/registry/src/*/"$crate-$cver" 2>/dev/null | head -n 1)
     mkdir -p "$STAGE/usr/share/licenses/$NAME"
+    # Some crates leave it out: then it comes from the repository the crate names.
+    if [ -n "$lic" ] && ! ls "$lic" | grep -qiE '^(license|licence|copying|unlicense)'; then
+        repo=$(sed -n 's/^repository = "\(https:[^"]*\)".*/\1/p' "$lic/Cargo.toml" | head -n 1 | sed 's|/tree/.*||')
+        [ -n "$repo" ] && git clone -q --depth 1 "$repo" "$WORK/repo" >>"$LOG" 2>&1 \
+            && find "$WORK/repo" -maxdepth 1 -type f | grep -iE '/(license|licence|copying|unlicense)[^/]*$' | while read -r f; do cp "$f" "$STAGE/usr/share/licenses/$NAME/"; done
+    fi
     [ -n "$lic" ] && cp "$lic"/LICENSE* "$lic"/COPYING* "$lic"/UNLICENSE* "$STAGE/usr/share/licenses/$NAME/" 2>/dev/null || true
 }
 
