@@ -8,7 +8,7 @@ for f in "$dir"/files/usr/bin/*; do
     n=${f##*/}
     said=
     for a in --version --help version help -h -V; do
-        if out=$(cd "$home" && env -i HOME="$home" PATH=/nowhere TERM=xterm timeout 15 "$f" $a </dev/null 2>&1) && [ -n "$out" ]; then
+        if out=$(cd "$home" && timeout 15 env -i HOME="$home" PATH=/nowhere TERM=xterm "$f" $a </dev/null 2>&1) && [ -n "$out" ]; then
             said=$(echo "$out" | sed '/^ *$/d' | head -n 1)
             break
         fi

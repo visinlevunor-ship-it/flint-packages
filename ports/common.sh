@@ -358,11 +358,13 @@ rust_crate() {
     say "$crate $cver"
     rt=x86_64-unknown-linux-musl
     set -- --locked --version "$cver" --root "$WORK/cargo-root" --target "$rt" "$@"
-    export CARGO_TARGET_DIR="$WORK/cargo-target" CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER="$BIN/x86_64-linux-musl-cc"
+    export CARGO_TARGET_DIR="$WORK/cargo-target"
     export CC_x86_64_unknown_linux_musl="$CC" CXX_x86_64_unknown_linux_musl="$CXX" AR_x86_64_unknown_linux_musl="$AR"
     if rustup target list --installed 2>/dev/null | grep -qx "$rt"; then
+        # rustup's target brings musl itself; the system's cc only puts it together
         RUSTFLAGS="-C target-feature=+crt-static" cargo install "$@" "$crate" >>"$LOG" 2>&1
     else
+        export CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER="$BIN/x86_64-linux-musl-cc"
         RUSTC_BOOTSTRAP=1 RUSTFLAGS="-C target-feature=+crt-static -C link-self-contained=no" \
             cargo install -Zbuild-std=std,panic_abort "$@" "$crate" >>"$LOG" 2>&1
     fi

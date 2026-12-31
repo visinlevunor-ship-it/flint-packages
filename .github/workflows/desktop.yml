@@ -1,0 +1,52 @@
+# Builds dwm-1 and st-1, runs them on a virtual screen and changes their settings with pkg.
+name: Desktop
+
+on:
+  push:
+    branches: [main, "ci/**"]
+    paths: ["ports/dwm/**", "ports/st/**", "ports/flint-settings.h", "tests/desktop.py", ".github/workflows/desktop.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  desktop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            ports
+            tests
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: visinlevunor-ship-it/flint-linux
+          ref: ci/config
+          path: flint
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends autoconf automake bison file fontconfig fonts-jetbrains-mono gperf imagemagick libtool \
+              meson ncurses-bin ninja-build pkg-config xvfb xz-utils
+          pip install --break-system-packages -q ziglang==0.15.2
+      - name: Build
+        run: |
+          (cd flint && cargo build --release -p flint-pkg) & pkg=$!
+          for p in dwm st; do
+            ports/$p/build.sh /tmp/stage/$p 1 > /tmp/$p.log 2>&1 || {
+              echo "::error title=$p::$(grep -E 'error|FAILED|not found|No such' /tmp/$p.log | head -20 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g') $(tail -8 /tmp/$p.log | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')"; exit 1; }
+            sudo cp -R /tmp/stage/$p/files/. /
+          done
+          wait $pkg
+          mkdir -p out && for p in dwm st; do flint/target/release/pkg build /tmp/stage/$p out; done
+          ls -l out
+      - name: Test
+        run: python3 tests/desktop.py flint/target/release/pkg shots | tee /tmp/said
+      - name: Keep the pictures
+        if: ${{ !cancelled() }}
+        run: |
+          cp /tmp/said shots/said.txt; cp out/*.fpk shots/
+          cd shots && git init -q -b desktop-shots && git add . && git -c user.name=build -c user.email=build@localhost commit -qm "Pictures of $GITHUB_SHA"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" desktop-shots

@@ -1,0 +1,7 @@
+# What pkg config dwm can set. The defaults are the ones in config.h.
+set color gradient #ffc94a The window in focus: its border, and the bar's highlight
+set wallpaper picture #0b0b0c Behind the windows
+set gaps number:0:200 10 Space between windows, in pixels
+set background color #0b0b0c The bar
+set text color #c3ccd8 The bar's text
+set border color #3a3d44 Borders of the other windows

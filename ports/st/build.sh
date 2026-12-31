@@ -21,6 +21,7 @@ for p in "$CDIR"/*.diff; do
     [ -f "$p" ] || continue
     (cd "$src" && patch -p1 --no-backup-if-mismatch < "$p" >>"$LOG" 2>&1) || die "patch $(basename "$p") failed"
 done
+cp "$PORTS/flint-settings.h" "$src/"
 if [ -f "$CDIR/config.h" ]; then cp "$CDIR/config.h" "$src/config.h"; else cp "$src/config.def.h" "$src/config.h"; fi
 # util: openpty comes from libc
 (cd "$src" && make -j"$JOBS" st CC="$CC" \
@@ -31,6 +32,8 @@ cp "$src/st" "$STAGE/usr/bin/st"
 sed "s/VERSION/0.9.3/g" "$src/st.1" > "$STAGE/usr/share/man/man1/st.1"
 cp "$src/LICENSE" "$STAGE/usr/share/licenses/$PKGNAME/"
 [ -d "$CDIR/files" ] && cp -R "$CDIR/files"/. "$STAGE"/
-ports_package 0.9.3 "$(cat "$CDIR/description")"
+version=0.9.3
+[ -f "$CDIR/revision" ] && version="0.9.3-$(cat "$CDIR/revision")"
+ports_package "$version" "$(cat "$CDIR/description")"
 printf 'config-of: st\n' >> "$OUT/control"
 if [ -f "$CDIR/depends" ]; then printf 'depends: %s\n' "$(cat "$CDIR/depends")" >> "$OUT/control"; fi

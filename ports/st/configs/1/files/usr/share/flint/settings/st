@@ -1,0 +1,4 @@
+# What pkg config st can set. The defaults are the ones in config.h.
+set color gradient #ffc94a The cursor (of a gradient, the first color)
+set background color #0b0b0c Behind the text
+set text color #c3ccd8 The text

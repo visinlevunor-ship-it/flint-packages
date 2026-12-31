@@ -23,6 +23,7 @@ for p in "$CDIR"/*.diff; do
     [ -f "$p" ] || continue
     (cd "$src" && patch -p1 --no-backup-if-mismatch < "$p" >>"$LOG" 2>&1) || die "patch $(basename "$p") failed"
 done
+cp "$PORTS/flint-settings.h" "$src/"
 if [ -f "$CDIR/config.h" ]; then cp "$CDIR/config.h" "$src/config.h"; else cp "$src/config.def.h" "$src/config.h"; fi
 (cd "$src" && make -j"$JOBS" CC="$CC" \
     INCS="-I$SYSROOT/include -I$SYSROOT/include/freetype2" \

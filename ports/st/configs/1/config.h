@@ -95,6 +95,12 @@ char *termname = "st-256color";
  */
 unsigned int tabspaces = 8;
 
+/* The defaults of what `pkg config st set ...` changes (settings.diff; files/usr/share/flint/settings/st
+ * has the same) */
+#define FLINT_COLOR      "#ffc94a"
+#define FLINT_BACKGROUND "#0b0b0c"
+#define FLINT_TEXT       "#c3ccd8"
+
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
 	/* 8 normal colors */
@@ -120,10 +126,10 @@ static const char *colorname[] = {
 	[255] = 0,
 
 	/* more colors can be added after 255 to use with DefaultXX */
-	"#ffc94a", /* 256: cursor (gold) */
-	"#0b0b0c", /* 257: text under the cursor */
-	"#c3ccd8", /* 258: default foreground */
-	"#0b0b0c", /* 259: default background */
+	FLINT_COLOR,      /* 256: cursor (gold) */
+	FLINT_BACKGROUND, /* 257: text under the cursor */
+	FLINT_TEXT,       /* 258: default foreground */
+	FLINT_BACKGROUND, /* 259: default background */
 };
 
 

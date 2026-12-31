@@ -1,0 +1,191 @@
+--- a/dwm.c
++++ b/dwm.c
+@@ -21,6 +21,7 @@
+  * To understand everything else, start reading main().
+  */
+ #include <errno.h>
++#include <poll.h>
+ #include <locale.h>
+ #include <signal.h>
+ #include <stdarg.h>
+@@ -194,6 +195,7 @@
+ static void resizeclient(Client *c, int x, int y, int w, int h);
+ static void resizemouse(const Arg *arg);
+ static void restack(Monitor *m);
++static void readsettings(void);
+ static void run(void);
+ static void scan(void);
+ static int sendevent(Client *c, Atom proto);
+@@ -205,6 +207,7 @@
+ static void setlayout(const Arg *arg);
+ static void setmfact(const Arg *arg);
+ static void setup(void);
++static void selborder(Client *c);
+ static void seturgent(Client *c, int urg);
+ static void showhide(Client *c);
+ static void spawn(const Arg *arg);
+@@ -220,6 +223,7 @@
+ static void unmanage(Client *c, int destroyed);
+ static void unmapnotify(XEvent *e);
+ static void updatebarpos(Monitor *m);
++static void setwallpaper(void);
+ static void updatebars(void);
+ static void updateclientlist(void);
+ static int updategeom(void);
+@@ -266,12 +270,17 @@
+ static int running = 1;
+ static Cur *cursor[CurLast];
+ static Clr **scheme;
++static int settingsfd = -1;       /* readable when pkg changed the settings (Flint) */
++static FsGradient selgradient;    /* the border of the window in focus */
++static char wallpaper[480];
+ static Display *dpy;
+ static Drw *drw;
+ static Monitor *mons, *selmon;
+ static Window root, wmcheckwin;
+ 
+ /* configuration, allows nested code to access above variables */
++#define FS_X11
++#include "flint-settings.h"
+ #include "config.h"
+ 
+ /* compile-time check if all tags fit into an unsigned int bit array. */
+@@ -583,6 +592,7 @@
+ 			}
+ 			focus(NULL);
+ 			arrange(NULL);
++			setwallpaper();
+ 		}
+ 	}
+ }
+@@ -812,7 +822,7 @@
+ 		detachstack(c);
+ 		attachstack(c);
+ 		grabbuttons(c, 1);
+-		XSetWindowBorder(dpy, c->win, scheme[SchemeSel][ColBorder].pixel);
++		selborder(c);
+ 		setfocus(c);
+ 	} else {
+ 		XSetInputFocus(dpy, root, RevertToPointerRoot, CurrentTime);
+@@ -1353,6 +1363,9 @@
+ 	wc.border_width = c->bw;
+ 	XConfigureWindow(dpy, c->win, CWX|CWY|CWWidth|CWHeight|CWBorderWidth, &wc);
+ 	configure(c);
++	/* Flint: a gradient has to fit the new size */
++	if (c == selmon->sel && selgradient.n > 1 && (c->oldw != w || c->oldh != h))
++		selborder(c);
+ 	XSync(dpy, False);
+ }
+ 
+@@ -1444,12 +1457,99 @@
+ 	XEvent ev;
+ 	/* main event loop */
+ 	XSync(dpy, False);
+-	while (running && !XNextEvent(dpy, &ev))
++	while (running) {
++		/* Flint: wait for the X server or for new settings, whatever comes first */
++		if (!XPending(dpy)) {
++			struct pollfd p[2] = { { ConnectionNumber(dpy), POLLIN, 0 }, { settingsfd, POLLIN, 0 } };
++			if (poll(p, 2, -1) < 0 && errno != EINTR)
++				break;
++			if (fs_news())
++				readsettings();
++			if (!(p[0].revents) && !XPending(dpy))
++				continue;
++		}
++		if (XNextEvent(dpy, &ev))
++			break;
+ 		if (handler[ev.type])
+ 			handler[ev.type](&ev); /* call handler */
++	}
++}
++
++/* Flint: the border of the window in focus */
++void
++selborder(Client *c)
++{
++	XSetWindowBorder(dpy, c->win, scheme[SchemeSel][ColBorder].pixel);
++	if (selgradient.n > 1 && !c->isfullscreen)
++		fs_border(dpy, c->win, &selgradient, c->w, c->h, c->bw);
++}
++
++void
++setwallpaper(void)
++{
++	Pixmap p = XCreatePixmap(dpy, root, sw, sh, DefaultDepth(dpy, screen));
++	GC gc = XCreateGC(dpy, p, 0, NULL);
++	Monitor *m;
++
++	XSetForeground(dpy, gc, BlackPixel(dpy, screen));
++	XFillRectangle(dpy, p, gc, 0, 0, sw, sh);
++	for (m = mons; m; m = m->next)
++		fs_wallpaper(dpy, root, p, m->mx, m->my, m->mw, m->mh, wallpaper);
++	XSetWindowBackgroundPixmap(dpy, root, p);
++	XClearWindow(dpy, root);
++	XFreeGC(dpy, gc);
++	XFreePixmap(dpy, p);
+ }
+ 
++/* What `pkg config dwm set ...` chose: at the start, and again whenever it changes */
+ void
++readsettings(void)
++{
++	static int gaps = -1;
++	size_t i;
++	Monitor *m;
++	Client *c;
++	Clr *old;
++
++	fs_load("dwm");
++	strcpy(col_gold, FLINT_COLOR);
++	strcpy(col_black, FLINT_BACKGROUND);
++	strcpy(col_gray, FLINT_TEXT);
++	strcpy(col_line, FLINT_BORDER);
++	selgradient = fs_gradient(fs_get("color", FLINT_COLOR));
++	fs_color("color", col_gold);
++	fs_color("background", col_black);
++	fs_color("text", col_gray);
++	fs_color("border", col_line);
++	fs_mix(col_dark, col_black, col_gray, .08);
++	fs_mix(col_white, col_gray, fs_bright(col_black) ? "#000000" : "#ffffff", .5);
++	snprintf(wallpaper, sizeof wallpaper, "%s", fs_get("wallpaper", FLINT_WALLPAPER));
++	i = fs_number("gaps", 0, 200, FLINT_GAPS);
++	if ((int)i != gaps) {
++		gaps = gappx = i;
++		for (m = mons; m; m = m->next)
++			m->gappx = gaps;
++	}
++	for (i = 0; i < LENGTH(colors); i++) {
++		old = scheme[i];
++		scheme[i] = drw_scm_create(drw, colors[i], 3);
++		if (old)
++			drw_scm_free(drw, old, 3);
++	}
++	setwallpaper();
++	for (m = mons; m; m = m->next)
++		for (c = m->clients; c; c = c->next)
++			if (c == selmon->sel)
++				selborder(c);
++			else
++				XSetWindowBorder(dpy, c->win, scheme[SchemeNorm][ColBorder].pixel);
++	if (wmcheckwin) { /* not before setup is through */
++		arrange(NULL);
++		drawbars();
++	}
++}
++
++void
+ scan(void)
+ {
+ 	unsigned int i, num;
+@@ -1654,8 +1754,8 @@
+ 	cursor[CurMove] = drw_cur_create(drw, XC_fleur);
+ 	/* init appearance */
+ 	scheme = ecalloc(LENGTH(colors), sizeof(Clr *));
+-	for (i = 0; i < LENGTH(colors); i++)
+-		scheme[i] = drw_scm_create(drw, colors[i], 3);
++	settingsfd = fs_watch();
++	readsettings();
+ 	/* init bars */
+ 	updatebars();
+ 	updatestatus();

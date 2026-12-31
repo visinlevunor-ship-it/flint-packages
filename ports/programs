@@ -17,7 +17,6 @@ rust bore 0.6.0 bore-cli | Tunnel local ports to the internet
 rust bottom 0.16.1 bottom | Process and system monitor with graphs (btm)
 rust broot 1.63.0 broot | File browser and launcher for the terminal
 go caddy 2.11.9 caddyserver/caddy v2.11.9 0d98caea58f794f88e709b1bef2880996a471bca ./cmd/caddy | Web server with automatic HTTPS
-go carapace 1.8.6 carapace-sh/carapace-bin v1.8.6 bfd5302756ca0291dcff7a8cf1bcf5430e5f5e67 ./cmd/carapace | Completions for over 1000 commands
 rust cargo-binstall 1.31.0 cargo-binstall | Install Rust programs without building them
 go cheat 5.1.0 cheat/cheat 5.1.0 e2aa2d3611a02593a71cbf645050424228c0e8b0 ./cmd/cheat | Cheat sheets on the command line
 go chezmoi 2.75.1 twpayne/chezmoi v2.75.1 e53eb4fdca4b5fae9a6348c63da144bb9fc3e7ee . | Dotfiles on many machines
@@ -139,7 +138,6 @@ rust starship 1.28.1 starship | Fast, good-looking shell prompt
 go stern 1.35.0 stern/stern v1.35.0 37fcd4cfc29f61dcd1cdfdb68de8a75e8b33c5fe . | Logs of many Kubernetes pods
 rust stylua 2.7.0 stylua | Lua code formatter
 go superfile 1.6.1 yorukot/superfile v1.6.1 0352cc5a6637aa24c7a940018044e0a1a11992b1 .=spf | Modern terminal file manager (spf)
-go syncthing 2.2.0 syncthing/syncthing v2.2.0 4c7658921531133bfcb7f73679bf4263555d5332 ./cmd/syncthing | Keeps folders the same on all your devices
 rust tabiew 0.16.0 tabiew | View and query CSV and Parquet files (tw)
 rust taplo 0.10.0 taplo-cli | TOML formatter and checker
 go task 3.55.0 go-task/task v3.55.0 19bf8757e1f557c36fe074eb947b44d443af3016 ./cmd/task | Task runner, a simpler make

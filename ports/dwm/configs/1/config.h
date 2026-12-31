@@ -3,7 +3,7 @@
 
 /* appearance */
 static const unsigned int borderpx  = 2;        /* window border */
-static const unsigned int gappx     = 10;       /* gaps between windows (Super+minus/equal) */
+static unsigned int gappx           = 10;       /* gaps between windows (Super+minus/equal; pkg config dwm set gaps 10) */
 static const unsigned int snap      = 32;       /* snap distance for floating windows */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
@@ -11,13 +11,21 @@ static const int barpad             = 12;       /* extra bar height, in pixels *
 static const char *fonts[]          = { "JetBrains Mono:size=10:style=Medium", "monospace:size=10" };
 static const char dmenufont[]       = "JetBrains Mono:size=11";
 
-/* Flint's colors: the logo's grays on near-black, gold for what is in focus */
-static const char col_black[]       = "#0b0b0c";
-static const char col_dark[]        = "#1b1c1f";
-static const char col_line[]        = "#3a3d44";
-static const char col_gray[]        = "#c3ccd8";
-static const char col_white[]       = "#eef1f5";
-static const char col_gold[]        = "#ffc94a";
+/* Flint's colors: the logo's grays on near-black, gold for what is in focus. These are the defaults;
+ * `pkg config dwm set color ...` changes them while dwm runs (settings.diff). files/usr/share/flint/settings/dwm
+ * has the same defaults. */
+#define FLINT_COLOR      "#ffc94a"
+#define FLINT_BACKGROUND "#0b0b0c"
+#define FLINT_TEXT       "#c3ccd8"
+#define FLINT_BORDER     "#3a3d44"
+#define FLINT_WALLPAPER  "#0b0b0c"
+#define FLINT_GAPS       10
+static char col_black[8]       = "#0b0b0c";
+static char col_dark[8]        = "#1b1c1f";
+static char col_line[8]        = "#3a3d44";
+static char col_gray[8]        = "#c3ccd8";
+static char col_white[8]       = "#eef1f5";
+static char col_gold[8]        = "#ffc94a";
 static const char *colors[][3]      = {
 	/*                fg          bg          border   */
 	[SchemeNorm]  = { col_gray,   col_black,  col_line },
