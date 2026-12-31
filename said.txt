@@ -1,0 +1,42 @@
+ok   the bar, by default: #0b0b0c
+ok   the wallpaper, by default: #0b0b0c
+ok   the focused window's border: #ffc94a
+ok   the other window's border: #3a3d44
+ok   inside a terminal: #0b0b0c
+ok   ocean: the bar: #0b132b
+ok   ocean: inside a terminal: #0b132b
+ok   ocean: the other border: #1c2541
+ok   ocean: the wallpaper's start: #0c152e
+ok   ocean: the wallpaper's end: #5fa8d3
+ok   ocean: the gradient border at the top left: #4cc9f0
+ok   ocean: the gradient border changes along the way
+ok   gaps of 40: #4ab0f0
+ok   nothing at 10 any more: wallpaper: #1b4864
+ok   one color again: #ff5577
+ok   forest: colored text stands out, 181
+ok   light: colored text stands out, 138
+ok   mono: colored text stands out, 255
+ok   flint: colored text stands out, 192
+ok   rgb.png: 900x700, differs by 0.37 on average, 1 at most
+ok   alpha.png: 900x700, differs by 0.37 on average, 1 at most
+ok   gray.png: 900x700, differs by 0.37 on average, 1 at most
+ok   palette.png: 900x700, differs by 0.00 on average, 0 at most
+ok   two.png: 900x700, differs by 0.00 on average, 0 at most
+ok   sixteen.png: 900x700, differs by 0.37 on average, 1 at most
+ok   interlaced.png: 900x700, differs by 0.37 on average, 1 at most
+ok   odd-interlaced.png: 13x9, differs by 0.36 on average, 1 at most
+ok   one.png: 1x1, differs by 0.33 on average, 1 at most
+ok   photo.jpg: 900x700, differs by 0.34 on average, 3 at most
+ok   progressive.jpg: 900x700, differs by 0.34 on average, 3 at most
+ok   full.jpg: 900x700, differs by 0.03 on average, 3 at most
+ok   wide.jpg: 900x700, differs by 0.32 on average, 4 at most
+ok   gray.jpg: 900x700, differs by 0.01 on average, 1 at most
+ok   odd.jpg: 123x77, differs by 0.34 on average, 2 at most
+ok   restart.jpg: 900x700, differs by 0.34 on average, 3 at most
+ok   low.jpg: 900x700, differs by 0.18 on average, 2 at most
+ok   a damaged picture changes nothing
+ok   deleted: the default border is back: #ffc94a
+ok   dwm still runs
+ok   both terminals still run
+
+DESKTOP WORKS
