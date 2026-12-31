@@ -1,14 +1,14 @@
 --- a/x.c
 +++ b/x.c
-@@ -62,6 +62,8 @@
- 
+@@ -63,6 +63,8 @@
  /* config.h for applying patches and the configuration. */
  #include "config.h"
-+
-+#include "flint-settings.h"
  
++#include "flint-settings.h"
++
  /* XEMBED messages */
  #define XEMBED_FOCUS_IN  4
+ #define XEMBED_FOCUS_OUT 5
 @@ -187,6 +189,7 @@
  static int match(uint, uint);
  
@@ -17,17 +17,17 @@
  static void usage(void);
  
  static void (*handler[LASTEvent])(XEvent *) = {
-@@ -788,6 +791,26 @@
- 	}
- 
+@@ -790,12 +793,43 @@
  	return XftColorAllocName(xw.dpy, xw.vis, xw.cmap, name, ncolor);
-+}
-+
+ }
+ 
 +/* Flint: what `pkg config st set ...` chose goes into the four colors after the 256 */
-+void
+ void
 +readsettings(void)
 +{
-+	static char cursor[8], under[8], text[8], background[8];
++	static char cursor[8], under[8], text[8], background[8], dark[16][8];
++	static const char *usual[16];
++	int i;
 +
 +	fs_load("st");
 +	strcpy(cursor, FLINT_COLOR);
@@ -41,10 +41,18 @@
 +	colorname[257] = under;
 +	colorname[258] = text;
 +	colorname[259] = background;
- }
- 
- void
-@@ -796,6 +819,8 @@
++	/* The 16 colors are made for a dark background: on a light one they get darker, to stay readable. */
++	for (i = 0; i < 16; i++) {
++		if (!usual[i])
++			usual[i] = colorname[i];
++		fs_mix(dark[i], usual[i], "#000000", i % 8 ? .5 : 0);
++		colorname[i] = fs_bright(background) ? dark[i] : usual[i];
++	}
++}
++
++void
+ xloadcols(void)
+ {
  	int i;
  	static int loaded;
  	Color *cp;
@@ -53,7 +61,7 @@
  
  	if (loaded) {
  		for (cp = dc.col; cp < &dc.col[dc.collen]; ++cp)
-@@ -1926,7 +1951,7 @@
+@@ -1926,7 +1960,7 @@
  	XEvent ev;
  	int w = win.w, h = win.h;
  	fd_set rfd;
@@ -62,7 +70,7 @@
  	struct timespec seltv, *tv, now, lastblink, trigger;
  	double timeout;
  
-@@ -1950,9 +1975,16 @@
+@@ -1950,9 +1984,16 @@
  	cresize(w, h);
  
  	for (timeout = -1, drawing = 0, lastblink = (struct timespec){0};;) {
@@ -79,7 +87,7 @@
  
  		if (XPending(xw.dpy))
  			timeout = 0;  /* existing events might not set xfd */
-@@ -1961,7 +1993,7 @@
+@@ -1961,7 +2002,7 @@
  		seltv.tv_nsec = 1E6 * (timeout - 1E3 * seltv.tv_sec);
  		tv = timeout >= 0 ? &seltv : NULL;
  

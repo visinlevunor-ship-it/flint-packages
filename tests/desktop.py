@@ -94,7 +94,11 @@ try:
     near("one color again", p(40, 400), "#ff5577")
     for theme in ("sunset", "forest", "light", "mono", "flint"):
         config(f"all install theme {theme}")
-        shot(f"5-{theme}")
+        p = shot(f"5-{theme}")
+        # "flint" in yellow has to be readable on every background: enough of a difference in brightness
+        light = lambda c: c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11
+        words = [light(p(x, y)) for x in range(750, 805) for y in range(85, 150)]
+        check(f"{theme}: colored text stands out, {max(words) - min(words):.0f}", max(words) - min(words) > 90)
 
     # Pictures: what pkg reads has to be what ImageMagick reads.
     photo = f"{home}/photo.png"
