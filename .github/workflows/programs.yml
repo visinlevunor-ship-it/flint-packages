@@ -48,7 +48,7 @@ jobs:
                   have.add(tuple(f.removesuffix(".fpk").split("-", 1)) if f.count("-") == 1 else tuple(f.removesuffix(".fpk").rsplit("-", 1)))
           todo = [l.split()[1:3] for l in open("ports/programs") if re.match(r"(rust|rust-git|go) ", l)]
           todo = [n for n, v in todo if (n, v) not in have]
-          count = min(14, len(todo))
+          count = min(18, len(todo))
           with open(os.environ["GITHUB_OUTPUT"], "a") as o:
               o.write("shards=" + json.dumps([" ".join(todo[i::count]) for i in range(count)]) + "\n")
           print(len(todo), "to build")
