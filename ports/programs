@@ -1,7 +1,10 @@
 # Programs built by ports/program/build.sh, one line each:
 #
 #   rust NAME VERSION CRATE [cargo options] | description
-#   go NAME VERSION REPOSITORY TAG COMMIT PACKAGE[=PROGRAM],... | description
+#   rust-git NAME VERSION REPOSITORY TAG COMMIT PACKAGE,... | description
+#   go NAME VERSION REPOSITORY TAG COMMIT PACKAGE[=PROGRAM],... [tags=TAG,...] [generate=PACKAGE] | description
+#
+# rust takes the crate from crates.io, rust-git the packages of a workspace from its repository.
 #
 # ports/update.py brings the versions up to date.
 go act 0.2.99 nektos/act v0.2.99 9ae6f10002ba61c3af7112d2a2df1458e22d872a . | Run GitHub Actions on your own computer
@@ -97,6 +100,7 @@ rust numbat 1.24.0 numbat-cli | Calculator that understands physical units
 rust nushell 0.118.0 nu | Shell that works with structured data (nu)
 rust oha 1.17.0 oha | HTTP load generator with a live display
 rust onefetch 3.6.0 onefetch | Summary of a git repository in the terminal
+rust ouch 0.8.3 ouch --no-default-features --features use_zlib,use_zstd_thin | Packs and unpacks archives of many kinds (not rar)
 go ov 0.55.0 noborus/ov v0.55.0 e799baf99eb5b542e1ac835b9b41fde2d6928637 . | Feature-rich pager
 rust oxipng 10.2.1 oxipng | Makes PNG files smaller, without loss
 rust oxker 0.14.0 oxker | View and control containers
@@ -126,6 +130,7 @@ rust starship 1.28.1 starship | Fast, good-looking shell prompt
 go stern 1.35.0 stern/stern v1.35.0 37fcd4cfc29f61dcd1cdfdb68de8a75e8b33c5fe . | Logs of many Kubernetes pods
 rust stylua 2.7.0 stylua | Lua code formatter
 go superfile 1.6.1 yorukot/superfile v1.6.1 0352cc5a6637aa24c7a940018044e0a1a11992b1 .=spf | Modern terminal file manager (spf)
+go syncthing 2.2.0 syncthing/syncthing v2.2.0 4c7658921531133bfcb7f73679bf4263555d5332 ./cmd/syncthing tags=noupgrade generate=./lib/api/auto | Keeps folders the same on all your computers
 rust tabiew 0.16.0 tabiew | View and query CSV and Parquet files (tw)
 rust taplo 0.10.0 taplo-cli | TOML formatter and checker
 go task 3.55.0 go-task/task v3.55.0 19bf8757e1f557c36fe074eb947b44d443af3016 ./cmd/task | Task runner, a simpler make
@@ -139,6 +144,7 @@ rust trippy 0.13.0 trippy | Network diagnostics: traceroute and ping in one (tri
 rust ttyper 1.6.0 ttyper | Typing test in the terminal
 rust typos 1.53.0 typos-cli | Finds spelling mistakes in source code
 go tz 0.8.0 oz/tz v0.8.0 7dc9ad0b251e128b85c84ca5ccb96b4e4a4a3bd4 . | Time zones side by side
+go usql 0.22.2 xo/usql v0.22.2 1e3959d7bb3f0d5b5fd9d06f0fd09b6939574374 . tags=no_duckdb,no_sqlite3 | One client for PostgreSQL, MySQL, SQLite and many other databases
 go vegeta 12.13.0 tsenart/vegeta v12.13.0 507c4f028fbad80168f3b734dab9530d3aabfefa . | HTTP load testing
 rust viu 1.7.0 viu | View images in the terminal
 rust vivid 0.10.1 vivid | Generator for LS_COLORS themes
@@ -151,6 +157,7 @@ go wtfutil 0.51.1 wtfutil/wtf v0.51.1 41bfa12f63c041bc2030548b0ac8bf6d00240df4 .
 rust xan 0.61.0 xan | Toolkit for CSV files
 rust xh 0.26.4 xh | Friendly tool for sending HTTP requests
 go yamlfmt 0.21.0 google/yamlfmt v0.21.0 21ca5323a9c87ee37a434e0ca908efc0a89daa07 ./cmd/yamlfmt | YAML formatter
+rust-git yazi 26.9.1 sxyazi/yazi v26.9.1 8dd895c695a5950330c2623eb43debf323b60654 yazi-fm,yazi-cli | Fast file manager for the terminal with previews
 go yq 4.55.1 mikefarah/yq v4.55.1 c445872bc57a912fb752f753abb620fd249f8f09 . | jq for YAML, XML, TOML and more
 rust zellij 0.46.2 zellij | Terminal workspace: panes, tabs, layouts
 rust zet 2.1.0 zet | Union, intersection and difference of files' lines

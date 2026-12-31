@@ -66,7 +66,7 @@ jobs:
           P="flint/target/release/pkg --root /tmp/t"
           $P update
           # All the programs from the list together: their files must not get in each other's way.
-          names=$(awk '/^(rust|go) /{print $2}' ports/programs | while read -r n; do grep -qx "name: $n" x86_64/INDEX && echo "$n"; done)
+          names=$(awk '/^(rust|rust-git|go) /{print $2}' ports/programs | while read -r n; do grep -qx "name: $n" x86_64/INDEX && echo "$n"; done)
           $P install $names dwm-1 st-1 > /tmp/log 2>&1 || { tail -5 /tmp/log; echo "::error title=install::$(tail -3 /tmp/log | tr '\n' ' ')"; exit 1; }
           $P verify | tail -1
           $P install flint-system flint-kernel flint-firmware flint-gpu-firmware > /tmp/log 2>&1 || { tail -5 /tmp/log; echo "::error title=system::$(tail -3 /tmp/log | tr '\n' ' ')"; exit 1; }

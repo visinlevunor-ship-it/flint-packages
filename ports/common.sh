@@ -383,6 +383,21 @@ rust_crate() {
 }
 
 # git_clone REPO TAG COMMIT DIR: a GitHub repository at a tag, checked against the commit.
+# rust_git SRC PACKAGE,... : the same for programs in a checked out workspace, whose crates on crates.io
+# are missing or not complete.
+rust_git() {
+    command -v cargo >/dev/null 2>&1 || die "cargo not found"
+    rt=x86_64-unknown-linux-musl
+    export CARGO_TARGET_DIR="$WORK/cargo-target"
+    export CC_x86_64_unknown_linux_musl="$CC" CXX_x86_64_unknown_linux_musl="$CXX" AR_x86_64_unknown_linux_musl="$AR"
+    for p in $(echo "$2" | tr ',' ' '); do
+        say "$p"
+        RUSTFLAGS="-C target-feature=+crt-static" cargo install --locked --path "$1/$p" --root "$WORK/cargo-root" --target "$rt" >>"$LOG" 2>&1 \
+            || die "cargo install $p failed"
+    done
+    mkdir -p "$STAGE/usr/bin"
+    cp "$WORK/cargo-root/bin/"* "$STAGE/usr/bin/"
+}
 git_clone() {
     git -c advice.detachedHead=false clone -q --depth 1 --branch "$2" "https://github.com/$1.git" "$4" >>"$LOG" 2>&1 || die "cannot clone $1"
     got=$(git -C "$4" rev-parse HEAD)
@@ -411,7 +426,7 @@ go_program() {
             (cd "$gdir" && go mod edit -replace "$mod=$d")
         done
     fi
-    (cd "$gdir" && go build -trimpath -ldflags "-s -w $gld" -o "$gout" "$gpkg") >>"$LOG" 2>&1 || die "go build $gpkg failed"
+    (cd "$gdir" && go build -trimpath -tags "${GOTAGS:-}" -ldflags "-s -w $gld" -o "$gout" "$gpkg") >>"$LOG" 2>&1 || die "go build $gpkg failed"
     chmod -R u+w "$WORK/gopath" 2>/dev/null || true
 }
 
