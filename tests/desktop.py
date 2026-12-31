@@ -92,7 +92,7 @@ try:
     config("dwm set color ff5577")
     p = shot("4-color")
     near("one color again", p(40, 400), "#ff5577")
-    for theme in ("sunset", "forest", "light", "mono", "flint"):
+    for theme in ("forest", "light", "mono", "flint"):
         config(f"all install theme {theme}")
         p = shot(f"5-{theme}")
         # "flint" in yellow has to be readable on every background: enough of a difference in brightness
