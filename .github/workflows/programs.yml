@@ -1,0 +1,132 @@
+# Builds what is in ports/programs but not yet in the repository, checks that every program starts,
+# and leaves the packages on the branch "built", unsigned.
+name: Programs
+
+on:
+  push:
+    branches: [main, "ci/**"]
+    paths: ["ports/programs", "ports/program/**", "ports/common.sh", "ports/check.sh", ".github/workflows/programs.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: programs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            ports
+            x86_64/INDEX
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: visinlevunor-ship-it/flint-linux
+          ref: v1.2
+          path: flint
+      - name: What is new
+        id: plan
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          have = set()
+          for block in open("x86_64/INDEX").read().split("\n\n"):
+              f = dict(l.split(": ", 1) for l in block.splitlines() if ": " in l)
+              have.add((f.get("name"), f.get("version")))
+          todo = [l.split()[1:3] for l in open("ports/programs") if re.match(r"(rust|go) ", l)]
+          todo = [n for n, v in todo if (n, v) not in have]
+          count = min(14, len(todo))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as o:
+              o.write("shards=" + json.dumps([" ".join(todo[i::count]) for i in range(count)]) + "\n")
+          print(len(todo), "to build")
+          PY
+      - name: pkg
+        run: |
+          cd flint && cargo build --release -p flint-pkg
+          mkdir ../tool && cp target/release/pkg ../tool/
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tool
+          path: tool
+
+  build:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        programs: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: ports
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tool
+          path: tool
+      - name: Install tools
+        run: |
+          pip install --break-system-packages -q ziglang==0.15.2
+          rustup toolchain install stable --profile minimal --component rust-src
+          rustup default stable
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc
+      - name: Build
+        env:
+          PROGRAMS: ${{ matrix.programs }}
+        run: |
+          chmod +x tool/pkg
+          mkdir -p out
+          failed=
+          for n in $PROGRAMS; do
+              echo "::group::$n"
+              began=$(date +%s)
+              if WORK=/tmp/work timeout 3000 ports/program/build.sh "$n" "/tmp/stage/$n" > /tmp/log 2>&1 \
+                  && ports/check.sh "/tmp/stage/$n" >> /tmp/log 2>&1 && tool/pkg build "/tmp/stage/$n" out >> /tmp/log 2>&1; then
+                  tail -n 4 /tmp/log
+                  echo "$n: $(( $(date +%s) - began )) s"
+              else
+                  tail -n 60 /tmp/log
+                  why=$(grep -E '^error|does not start|panicked|undefined|cannot find|not found|fatal|FAILED|no license|unable to' /tmp/log | head -n 5)
+                  failed="$failed%0A== $n: $(printf '%s' "${why:-$(tail -n 4 /tmp/log)}" | cut -c1-260 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')"
+              fi
+              echo "::endgroup::"
+              sudo rm -rf /tmp/work "/tmp/stage/$n"
+          done
+          ls -l out
+          echo "::notice title=built::$(ls out | sed 's/\.fpk$//' | tr '\n' ' ')"
+          [ -z "$failed" ] || echo "::warning title=not built::$failed"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: built-${{ strategy.job-index }}
+          path: out
+          if-no-files-found: ignore
+
+  collect:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: built-*
+          path: built
+          merge-multiple: true
+      - run: |
+          cd built
+          # Two packages with the same file could not be installed together.
+          for f in *.fpk; do gzip -dc "$f" 2>/dev/null | tar -tf - 2>/dev/null | grep -E 'usr/bin/.' ; done | sort | uniq -d > /tmp/twice || true
+          [ -s /tmp/twice ] && echo "::warning title=in two packages::$(tr '\n' ' ' < /tmp/twice)"
+          echo "::notice title=all::$(ls *.fpk | wc -l) packages, $(du -sm . | cut -f1) MB; biggest: $(ls -S *.fpk | head -n 12 | while read -r f; do echo "$f $(du -m "$f" | cut -f1)"; done | tr '\n' ',')"
+          git init -q -b built && git add . && git -c user.name=build -c user.email=build@localhost commit -qm "Programs of $GITHUB_SHA"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" built
