@@ -157,7 +157,6 @@ rust himalaya 3.0.0 himalaya | CLI to manage emails
 go hostctl 1.1.4 guumaster/hostctl v1.1.4 ae1c440f69e9c2a01550068f86f7304bb3802f02 ./cmd/hostctl | Your dev tool to manage /etc/hosts like a pro!
 rust htmlq 0.4.0 htmlq | Like jq, for HTML
 go hugo 0.173.2 gohugoio/hugo v0.173.2 7d9b685ae3e1024172ea3ad0aea8fc197643b5e6 . | Fast generator for static websites
-rust huniq 2.7.0 huniq | Filter out duplicates on the command line. Replacement for `sort / uniq` optimized for
 rust hwatch 0.4.2 hwatch | watch that keeps and compares results
 rust hyfetch 2.1.1 hyfetch | neofetch with pride flags
 rust inferno 0.12.8 inferno | Rust port of the FlameGraph performance profiling tool suite
