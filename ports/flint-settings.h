@@ -1,6 +1,6 @@
 /* flint-settings.h: what `pkg config PROGRAM set ...` chose, for programs in C (dwm and st use it).
  *
- * The settings are KEY VALUE lines in ~/.config/flint/PROGRAM: numbers, colors as #rrggbb, gradients as
+ * The settings are KEY VALUE lines in ~/.config/flint/PROGRAM, or else /etc/flint/settings/PROGRAM: numbers, colors as #rrggbb, gradients as
  * two or more colors and an angle. pkg sends SIGURG when they change. */
 #include <errno.h>
 #include <fcntl.h>
@@ -79,8 +79,11 @@ fs_load(const char *program)
 	fs_count = 0;
 	if (!home || snprintf(path, sizeof path, "%s/.config/flint/%s", home, program) >= (int)sizeof path)
 		return;
-	if (!(f = fopen(path, "r")))
-		return;
+	if (!(f = fopen(path, "r"))) { /* nothing chosen: what flint-install was told, for everybody */
+		snprintf(path, sizeof path, "/etc/flint/settings/%s", program);
+		if (!(f = fopen(path, "r")))
+			return;
+	}
 	while (fs_count < (int)(sizeof fs_table / sizeof *fs_table) && fgets(line, sizeof line, f)) {
 		line[strcspn(line, "\n")] = 0;
 		if (sscanf(line, "%31[^ #] %479[^\n]", fs_table[fs_count].key, fs_table[fs_count].value) == 2)
