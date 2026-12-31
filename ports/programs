@@ -54,14 +54,12 @@ go ctop 0.7.7 bcicen/ctop v0.7.7 11a1cb10f416b4ca5e36c22c1acc2d11dbb24fb4 . | to
 go cue 0.18.1 cue-lang/cue v0.18.1 b2415e82bb03a0c2aa857bd7fe414ed975027673 ./cmd/cue | CUE, a language to define and check data
 go curlie 1.8.2 rs/curlie v1.8.2 56211bad5a53e7cbd64217ef87951de4c6e8b570 . | The power of curl, the ease of use of httpie
 go cw 4.1.3 lucagrulla/cw v4.1.3 a578b3bdfed4d06b482536e513e57dcca774bb15 . | The best way to tail AWS CloudWatch Logs from your terminal
-rust cyme 3.0.2 cyme | List system USB buses and devices. A modern cross-platform lsusb
 go d2 0.12.2 terrastruct/d2 v0.12.2 8b81654e9dad9efa1127d9538d51f806dc350770 . | Diagrams from text
 go dasel 3.12.1 TomWright/dasel v3.12.1 10a84d04b959afe5121bdbc172b3e50369370ac7 ./cmd/dasel | Select and change data in JSON, YAML, TOML and XML
 go dblab 0.57.0 danvergara/dblab v0.57.0 79cd65ceaa7e8f3549f63c98fc80b5b9034c270f . | The database client every command line junkie deserves
 rust ddh 0.13.0 ddh | Compare and contrast directories
 rust delta 0.26.3 git-delta | Syntax-highlighting pager for git diffs
 rust desed 1.2.3 desed | Sed script debugger. Debug and demystify your sed scripts with TUI debugger
-rust dezoomify-rs 2.18.1 dezoomify-rs | Allows downloading zoomable images. Supports several different formats such as zoomify
 rust diffr 0.1.5 diffr | An LCS based diff highlighting tool to ease code review from your terminal
 rust difftastic 0.72.0 difftastic | Diff that understands the language (difft)
 go direnv 2.38.2 direnv/direnv v2.38.2 28a73d1df3f387e16f3c7fa888c2a049e0059e7a . | Settings for each directory
@@ -82,9 +80,7 @@ rust dysk 3.8.2 dysk | Mounted filesystems and their space
 go editorconfig-checker 4.1.0 editorconfig-checker/editorconfig-checker v4.1.0 1cfc846511d1d668aad20a2268f41fabb576d2ee ./cmd/editorconfig-checker | A tool to verify that your files are in harmony with your .editorconfig
 go efm-langserver 0.0.58 mattn/efm-langserver v0.0.58 b27c201a4a94c79529f9a5be35876f733f6d5b72 . | General purpose Language Server
 go eget 1.3.4 zyedidia/eget v1.3.4 19d78fc1eec5d0792b691f5e1b2998c7ae61d323 . | Easily install prebuilt binaries from GitHub
-rust elfcat 0.1.10 elfcat | ELF visualizer. Generates HTML files from ELF binaries
 go elvish 0.21.0 elves/elvish v0.21.0 b22e1b921ec1edcd94035b980cec0db482451138 ./cmd/elvish | Powerful scripting language & versatile interactive shell
-rust emplace 1.6.0 emplace | Command-line tool to mirror installed software on multiple machines
 rust encrypted-dns 0.9.22 encrypted-dns | A modern encrypted DNS server (DNSCrypt v2, Anonymized DNSCrypt, DoH)
 go envsubst 1.4.3 a8m/envsubst v1.4.3 2aa6422a5466ee701933dd838d9d36aaf16a0b32 ./cmd/envsubst | Environment variables substitution for Go
 rust erdtree 3.1.2 erdtree | File tree with disk usage (erd)
@@ -95,14 +91,12 @@ rust fastmod 0.4.4 fastmod | Fast, partial replacement for codemod (find/replace
 rust fblog 4.17.0 fblog | Json log viewer
 rust fclones 0.35.0 fclones | Finds and removes duplicate files
 rust fend 1.5.9 fend | Unit-aware calculator with exact numbers
-rust ffsend 0.2.77 ffsend | Easily and securely share files from the command line
 go ffuf 2.3.0 ffuf/ffuf v2.3.0 256c1b02499f5f8672af965d4ad7a321d606bc65 . | Fast web fuzzer written in Go
 go figurine 2.1.1 arsham/figurine v2.1.1 a2cd66db128b1e500abe73d83579bccce84bdef0 . | Print your name in style
 rust flavours 0.7.1 flavours | An easy to use base16 scheme manager/builder that integrates with any workflow
 rust fnm 1.39.0 fnm | Node.js version manager
 go fq 0.18.0 wader/fq v0.18.0 6f01e5ba28957801ba6154458c0e89d1eb7e8941 . | Fq - jq for binary formats. Tool, language and decoders for working with binary formats
 go freeze 0.2.2 charmbracelet/freeze v0.2.2 80921ba68140be487382d91b40545ce9044a31b8 . | Pictures of code and terminal output
-go frp 0.73.0 fatedier/frp v0.73.0 cf5e44eaebc896deb346bee2f5f5413f929ac9fb ./cmd/frpc,./cmd/frps | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the
 rust fselect 0.10.5 fselect | Find files with SQL-like queries
 rust funzzy 2.0.1 funzzy | A lightweight blazingly fast file watcher
 rust fw 2.22.0 fw | Faster workspace management
@@ -126,7 +120,6 @@ rust git-interactive-rebase-tool 2.4.1 git-interactive-rebase-tool | Full featur
 go git-lfs 3.8.1 git-lfs/git-lfs v3.8.1 a662a6dbfedf706cfa9fc7a5b7bcc7ba2e2c8a65 . generate=./commands | Git extension for versioning large files
 rust git-stack 0.10.20 git-stack | Stacked branch management for Git
 go git-town 24.3.0 git-town/git-town v24.3.0 419c15ddc8625d9d90d1a0082e817279ec99c4dd . | Git branches made easy
-rust git-trim 0.4.4 git-trim --bin git-trim | Automatically trims your tracking branches whose upstream branches are merged or stray
 go gitleaks 8.30.1 gitleaks/gitleaks v8.30.1 83d9cd684c87d95d656c1458ef04895a7f1cbd8e . | Finds passwords and keys in git repositories
 go gitmux 0.11.5 arl/gitmux v0.11.5 5538825cd1dd94eaf7924f824eeefcc897aefe9e . | Git in your tmux status bar
 go gitty 0.7.0 muesli/gitty v0.7.0 4762bb9994ff7a43feb5ec5bfe06642e254463fb . | Contextual information about your git projects, right on the command-line
@@ -145,7 +138,6 @@ go goreman 0.3.19 mattn/goreman v0.3.19 8dfcd111790c538492ea0f6ac4ea5c8087bfe26b
 go gost 3.3.3 go-gost/gost v3.3.3 3d514c57230bfa524aa89087da5580b314f1cd36 ./cmd/gost | GO Simple Tunnel - a simple tunnel written in golang
 go gotify 2.4.0 gotify/cli v2.4.0 1a3712544653db1ca4d12bb52779be80ea152c79 .=gotify | A command line interface for pushing messages to gotify/server
 go gotop 4.2.0 xxxserxxx/gotop v4.2.0 f590a56842e30e61949c23fab30fb10bf76e1410 ./cmd/gotop | Graphical activity monitor
-go gotty 2.1.2 sorenisanerd/gotty v2.1.2 1729ed42c15f571920873c75d7755c93c1ef7868 . | Your terminal as a web page
 rust gping 1.21.0 gping | Ping with a graph
 rust grex 1.4.6 grex | Makes regular expressions from examples
 go gron 0.7.1 tomnomnom/gron v0.7.1 badf401da553eb41b7ffde4be6a64809ed0ed846 . | Makes JSON greppable
@@ -156,7 +148,6 @@ go headscale 0.29.9 juanfont/headscale v0.29.9 22e4ee9a40b2d2a2ed2c189c10465fbf2
 rust heatseeker 1.11.0 heatseeker | A fast, robust, and portable fuzzy finder
 rust heh 0.6.3 heh | Hex editor
 go helm 4.3.3 helm/helm v4.3.3 cd79a8946f4c14b5c153fe988f14d0b2fe32f11c ./cmd/helm | The Kubernetes Package Manager
-rust hex-patch 1.13.2 hex-patch | HexPatch is a binary patcher and editor with terminal user interface (TUI),
 rust hexdino 0.1.3 hexdino | A hex editor with vim like keybindings written in Rust
 rust hexyl 0.17.0 hexyl | Hex viewer with colors
 go hey 0.1.5 rakyll/hey v0.1.5 e64ec7a3ad1ef8bc828fe61e1fb324cc2e74c604 . | HTTP load generator
@@ -167,10 +158,8 @@ go hostctl 1.1.4 guumaster/hostctl v1.1.4 ae1c440f69e9c2a01550068f86f7304bb3802f
 rust htmlq 0.4.0 htmlq | Like jq, for HTML
 go hugo 0.173.2 gohugoio/hugo v0.173.2 7d9b685ae3e1024172ea3ad0aea8fc197643b5e6 . | Fast generator for static websites
 rust huniq 2.7.0 huniq | Filter out duplicates on the command line. Replacement for `sort / uniq` optimized for
-rust hurl 8.1.0 hurl | Hurl, run and test HTTP requests
 rust hwatch 0.4.2 hwatch | watch that keeps and compares results
 rust hyfetch 2.1.1 hyfetch | neofetch with pride flags
-rust igrep 1.2.0 igrep | Interactive Grep
 rust inferno 0.12.8 inferno | Rust port of the FlameGraph performance profiling tool suite
 go invoice 0.1.0 maaslalani/invoice v0.1.0 a9650bb0a9e124233e75a1e0759c6ca93f370375 . | Command line invoice generator
 rust jaq 3.3.0 jaq | Fast jq clone
@@ -185,7 +174,6 @@ rust jujutsu 0.48.0 jj-cli | Version control system that works with git reposito
 rust just 1.60.0 just | Command runner: save and run project commands
 rust jwt 6.2.0 jwt-cli | A super fast CLI tool to decode and encode JWTs built in Rust
 go k9s 0.60.0 derailed/k9s v0.60.0 04f008ac9822ce10cac1483a45e372ae75a6208d . | Terminal interface for Kubernetes
-rust kanata 1.13.0 kanata | Multi-layer keyboard customization
 rust kdash 2.1.2 kdash | A fast and simple dashboard for Kubernetes
 rust kibi 0.3.3 kibi | Text editor in about 1000 lines
 rust kmon 1.7.1 kmon | Kernel module manager and activity monitor
@@ -201,10 +189,8 @@ go lab 0.25.1 zaquestion/lab v0.25.1 7e9b4be5d24aa2b2bc41d80757693c35bce22b6f . 
 go lazydocker 0.25.2 jesseduffield/lazydocker v0.25.2 7e7aadc2071d58031bf2daafca1fbd4093efc23f . | Terminal interface for Docker
 go lazygit 0.69.0 jesseduffield/lazygit v0.69.0 2edbc5edcdf0fe93cdb046454191a621ed71dcbb . | Simple terminal interface for git
 go lazysql 0.7.0 jorgerojas26/lazysql v0.7.0 91b8008307fe8e761a6cc1ad3a2db8aefc8ab5e5 . | Terminal interface for databases
-rust leetcode 0.5.7 leetcode-cli | Leetcode command-line interface in rust
 go lefthook 2.3.3 evilmartians/lefthook v2.3.3 087c9b2fba261e3fb9ec5611ec436119a14daeea . | Fast and powerful Git hooks manager for any type of projects
 rust lemmeknow 0.8.0 lemmeknow | Identify any mysterious text or analyze strings from a file
-go lemonade 1.1.2 lemonade-command/lemonade v1.1.2 fb41f181e2f0e5261c69800978caa13f55b799a9 . | Copy, paste and open links on another computer
 rust lfs 2.10.0 lfs | Give information on mounted filesystems
 rust licensure 0.8.1 licensure | A software license management tool
 rust lolcrab 0.4.1 lolcrab | Rainbow text
@@ -212,12 +198,10 @@ go longcat 0.0.21 mattn/longcat v0.0.21 9d0f409c6c6174f1e04afba04cf1d292c2e17a52
 rust lsd 1.2.0 lsd | ls with colors and icons
 rust lsof-rs 0.1.0 lsof-rs | List open files, sockets and pipes per process on Linux, reading /proc like lsof
 rust lurk 0.3.14 lurk-cli | Lurk is a pretty (simple) alternative to strace
-rust lychee 0.25.0 lychee | A fast, async link checker
 rust macchina 6.4.0 macchina | Fast system information
 rust mask 0.11.7 mask | Task runner defined in a Markdown file
 rust mcfly 0.9.4 mcfly | McFly replaces your default ctrl-r shell history search with an intelligent search engine
 rust mdbook 0.5.4 mdbook | Make books from Markdown
-rust mdcat 2.21.0 mdcat | Cat for markdown: Show markdown documents in terminals
 rust mdq 0.11.0 mdq | Select and render specific elements in a Markdown document
 go melt 0.6.2 charmbracelet/melt v0.6.2 4d0ac4b6139921eda7a893d00638a957cdab044b ./cmd/melt | Backup and restore Ed25519 SSH keys with seed words
 go memo 0.0.22 mattn/memo v0.0.22 fe5534b4f2966e132f93f530755be7a7b2bb9672 . | Notes from the command line
@@ -226,7 +210,6 @@ go miller 6.25.0 johnkerl/miller v6.25.0 be73dcd88b96976f06c21e2a2cd9c0f74b653bd
 go minica 1.1.0 jsha/minica v1.1.0 c5ce70c9b524953b13628607abafd7a557c6f074 . | Small certificate authority for your own servers
 go minify 2.25.1 tdewolff/minify v2.25.1 326bee204d6b2ace4549db15a75d7fd68247754f ./cmd/minify | Makes HTML, CSS and JavaScript smaller
 rust miniserve 0.35.0 miniserve | Serve files over HTTP right now
-rust mise 2026.12.23 mise | Dev tools, env vars, and tasks in one CLI
 go mkcert 1.4.4 FiloSottile/mkcert v1.4.4 2a46726cebac0ff4e1f133d90b4e4c42f1edf44a . | Trusted certificates for local development
 go mmdbinspect 2.1.0 maxmind/mmdbinspect v2.1.0 37f6c58a5e20333d02e366aaf9dc518f0df1f35b ./cmd/mmdbinspect | Look up records for one or more IPs/networks in one or more .mmdb databases
 go mmv 0.1.6 itchyny/mmv v0.1.6 cf6f0458b750fc3cf9d94f6d4f0816b4625396ab ./cmd/mmv | Rename multiple files with editor
@@ -258,9 +241,7 @@ go piknik 0.10.2 jedisct1/piknik 0.10.2 10f6dec9bb45dabc74a766b4f12f2c15d279b319
 rust pipes-rs 0.1.1 pipes-rs | The pipes screensaver
 rust pipr 0.1.0 pipr | A commandline-utility to interactively build complex shell pipelines
 go plow 1.4.0 six-ddc/plow v1.4.0 448e7d5353828356ad693512b90b0b6be65227fc . | A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal
-rust pomodoro-cli 1.4.1 pomodoro-cli | A simple command line Pomodoro timer
 go pop 0.5.0 charmbracelet/pop v0.5.0 cc5a0a73fb7f0841ad49394c7edf14e08e99efd2 . | Send emails from your terminal
-rust porsmo 0.3.5 porsmo | A pomodoro, timer and stopwatch, all in one app
 rust pqrs 0.3.2 pqrs | Apache Parquet command-line tools and utilities
 rust presenterm 0.16.1 presenterm | Slides in the terminal, from Markdown
 rust projectable 1.3.2 projectable | Projectable is a highly configurable TUI file manager, built for projects
@@ -271,30 +252,23 @@ go pushgateway 1.11.5 prometheus/pushgateway v1.11.5 5fc0596b9b0848707e677bf0d00
 go q 0.19.12 natesales/q v0.19.12 628e9a3746161e2f47df6b6dfcc3784122f9e499 . | A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH
 rust qrrs 0.1.11 qrrs | CLI QR code generator and reader
 rust rage 0.13.0 rage | File encryption compatible with age
-rust rainfrog 0.4.7 rainfrog | A database management tui
 rust rascii 0.4.5 rascii_art | Advanced ASCII Art Generator
-rust rbw 1.15.0 rbw | Unofficial Bitwarden CLI
 go rclone 1.76.1 rclone/rclone v1.76.1 90b51bb9bccc1df9ab0edb9524b30345315ab00b . | rsync for cloud storage: over 70 providers
-go reflex 0.3.2 cespare/reflex v0.3.2 f08e68ffc2c87dd13913947c29608f109d282514 . | Run a command when files change
 go rest-server 0.15.0 restic/rest-server v0.15.0 650b5a0130e2f87cfa908325ffdc4c97735f8ffb ./cmd/rest-server | Rest Server is a high performance HTTP server that implements restic's REST backend API
 go restic 0.20.0 restic/restic v0.20.0 9c88ff768f10c192dc6a87619a65a16374080e33 ./cmd/restic | Fast, secure backups
 go resticprofile 0.35.0 creativeprojects/resticprofile v0.35.0 bd76ee376a908b55a36ba288aeb7504b9ec66860 . | Configuration profiles manager and scheduler for restic backup
 rust resvg 0.51.0 resvg | Turns SVG into PNG
 rust rgr 0.17.1 repgrep | An interactive command line replacer for `ripgrep`
 rust rhit 2.1.0 rhit | Nginx log analyzer
-rust rink 0.9.0 rink | Unit conversion tool, similar to frink
 rust rip2 0.9.7 rip2 | Safer rm with a graveyard (rip)
-rust ripgrep-all 0.10.10 ripgrep_all | Rga: ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc
 rust ripsecrets 0.1.11 ripsecrets | A command-line tool to prevent committing secret keys into your source code
 rust rmesg 2.0.0 rmesg | This is a fully Rust-based implementation of the popular dmesg Linux utility, giving
 rust rmz 3.3.0 rmz | Fast rm provides an alternative to rm that focuses on maximizing performance
 rust rnr 0.5.1 rnr | Rename many files with regular expressions
 rust roto 0.14.0 roto | A statically-typed, compiled, embedded scripting language
 go routedns 1.1.12 folbricht/routedns v1.1.12 e3a2be62341fd5bdd038d06e13c99893d5fa9464 ./cmd/routedns | DNS stub resolver, proxy and router with support for DoT, DoH, DoQ, and DTLS
-rust rucola 0.10.0 rucola-notes | Terminal-based markdown note manager
 rust runiq 2.1.0 runiq | Removes duplicate lines without sorting
 rust ruplacer 1.0.1 ruplacer | Find and replace text in source files
-rust rust-kanban 0.10.5 rust-kanban | A kanban board for the terminal built with in Rust
 rust rust-parallel 1.26.0 rust-parallel | Run commands in parallel
 rust rustfilt 0.2.2 rustfilt | Demangle Rust symbol names
 rust rustic 0.12.1 rustic-rs | Encrypted, deduplicated backups
@@ -312,7 +286,6 @@ rust serie 0.11.4 serie | Git commit graph in the terminal
 go sesh 2.40.0 joshmedeski/sesh v2.40.0 1c36fd8a38ea8234e86a52ae49b20aa4e47669b4 . | Smart multiplexer session manager
 rust shellharden 4.3.2 shellharden | The corrective bash syntax highlighter
 go shfmt 3.15.0 mvdan/sh v3.15.0 967d10da4ad3279b595dfe8cb514839b2c443314 ./cmd/shfmt | Shell script formatter
-rust sic 0.22.4 sic | Accessible image processing and conversion from the terminal (and a front-end for the
 rust sigi 3.8.0 sigi | An organizing tool for terminal lovers who hate organizing
 rust simple-http-server 0.8.1 simple-http-server | Simple HTTP server
 go skate 1.1.0 charmbracelet/skate v1.1.0 42427dcc6e405bb1e4bfd46c2b5990e29bdda8a3 . | A personal key value store
@@ -320,12 +293,9 @@ rust skim 6.0.1 skim | Fuzzy finder (sk)
 rust sleek 0.5.0 sleek | Sleek is a CLI tool for formatting SQL files
 go slides 0.9.0 maaslalani/slides v0.9.0 1620042f2743e4a8b0f4413e43086cd64df38036 . | Presentations in the terminal
 rust snazy 0.59.1 snazy | Snazy is a snazzy json log viewer
-rust so 0.4.10 so | A terminal interface for StackOverflow
 rust somo 1.4.1 somo | A human-friendly alternative to netstat for socket and port monitoring on Linux and macOS
 go sops 3.13.3 getsops/sops v3.13.3 26e2f4784ca61353082c32dbd987c25eda086dc9 ./cmd/sops | Editor for encrypted files
 rust spacer 0.5.0 spacer | Marks pauses in a command's output
-rust sqlx 0.9.1 sqlx-cli | Command-line utility for SQLx, the Rust SQL toolkit
-rust sshx 0.4.1 sshx | A secure web-based, collaborative terminal
 rust starship 1.28.1 starship | Fast, good-looking shell prompt
 go step 0.31.1 smallstep/cli v0.31.1 af04dfbc92d411b6613eb4ea3aae5684ba8dda7b ./cmd/step | A zero trust swiss army knife for working with X509, OAuth, JWT, OATH OTP, etc
 go stern 1.35.0 stern/stern v1.35.0 37fcd4cfc29f61dcd1cdfdb68de8a75e8b33c5fe . | Logs of many Kubernetes pods
@@ -339,7 +309,6 @@ go syncthing 2.2.0 syncthing/syncthing v2.2.0 4c7658921531133bfcb7f73679bf426355
 rust systemfd 0.4.6 systemfd | A convenient helper for passing sockets into another process. Best to be combined with
 rust systeroid 0.4.6 systeroid | A more powerful alternative to sysctl
 rust tabiew 0.16.0 tabiew | View and query CSV and Parquet files (tw)
-rust tailspin 7.0.0 tailspin | A log file highlighter
 rust taplo 0.10.0 taplo-cli | TOML formatter and checker
 go task 3.55.0 go-task/task v3.55.0 19bf8757e1f557c36fe074eb947b44d443af3016 ./cmd/task | Task runner, a simpler make
 rust tclock 0.6.1 clock-tui | A clock app in terminal
@@ -350,7 +319,6 @@ go tengo 3.0.0 d5/tengo v3.0.0 e78e18a0f6f90ab659edc5fe5e8b812825ccb5a4 ./cmd/te
 rust tere 1.6.0 tere | Fast directory browser instead of cd and ls
 rust termdown 0.10.0 termdown | Render Markdown with large-font headings in the terminal via Kitty graphics protocol
 go terminal-parrot 1.2.1 jmhobbs/terminal-parrot 1.2.1 5b0002ffc74328f478aa330505037d1285d4da94 . | The party parrot, in your terminal
-rust termscp 1.2.3 termscp | Termscp is a feature rich terminal file transfer and explorer with support for
 go terraform-docs 0.25.1 terraform-docs/terraform-docs v0.25.1 d73141fa37317d84d924366385fb2a8552c0812b . | Generate documentation from Terraform modules in various output formats
 go tgpt 2.17.0 aandrew-me/tgpt v2.17.0 a4baed3c5204b1fe728b075b9d069b77e885b675 . | AI in your terminal for free
 rust the-way 0.20.3 the-way | A code snippets manager for your terminal
@@ -358,7 +326,6 @@ rust thokr 0.7.1 thokr | Sleek typing tui with visualized results and historical
 go ticker 5.3.0 achannarasappa/ticker v5.3.0 312dc14f333e1fb12af05d2c3bc96198c400d7b9 . | Stock prices in the terminal
 rust tickrs 0.15.0 tickrs | Realtime ticker data in your terminal
 rust tidy-viewer 1.8.93 tidy-viewer | Head, but for CSV files and with color
-rust tlrc 1.13.1 tlrc | Official tldr client written in Rust
 rust tokio-console 0.1.14 tokio-console | Debugger for async Rust programs
 go toxiproxy 2.13.0 shopify/toxiproxy v2.13.0 ff428b0e2c46af894c55711c2a3e427fce6b1ef2 ./cmd/server=toxiproxy-server,./cmd/cli=toxiproxy-cli | A TCP proxy to simulate network and system conditions for chaos and resiliency testing
 rust trashy 2.0.0 trashy | Trash can for the command line (trash)
@@ -382,7 +349,6 @@ go upterm 0.41.1 owenthereal/upterm v0.41.1 58bbe0ad1ce687910a476a8dc98cecb57996
 rust usage 8.0.0 usage-cli | CLI for working with usage-based CLIs
 rust uuinfo 0.8.0 uuinfo | Tool to debug unique identifiers (UUID, ULID, Snowflake, etc)
 rust uutils-coreutils 0.13.0 coreutils --bin coreutils | Coreutils ~ GNU coreutils (updated); implemented as universal (cross-platform) utils
-rust uutils-diffutils 0.6.0 diffutils | A CLI app for generating diff files
 go vale 3.33.2 errata-ai/vale v3.33.2 44ce076df12e2a7303d91567d925fac7ea2c9da0 ./cmd/vale | A markup-aware linter for prose built with speed and extensibility in mind
 go vegeta 12.13.0 tsenart/vegeta v12.13.0 507c4f028fbad80168f3b734dab9530d3aabfefa . | HTTP load testing
 go venom 1.3.0 ovh/venom v1.3.0 f0c06269018e8b0f1117c924ef65b9c8be23b797 ./cmd/venom | Runs integration tests written in YAML
@@ -395,13 +361,10 @@ rust wasm-tools 1.264.0 wasm-tools | CLI tools for interoperating with WebAssemb
 rust wasmi 2.0.6 wasmi_cli | WebAssembly interpreter
 rust watchexec 2.10.0 watchexec-cli | Run a command when files change
 go websocketd 0.4.1 joewalnes/websocketd v0.4.1 035c18cc3e6962dabd5ea2ad8845260726a4a99e . | Any program as a WebSocket server
-rust weggli 0.2.4 weggli | Weggli is a fast and robust semantic search tool for C and C++ codebases. It is designed
-rust wiki-tui 0.9.2 wiki-tui | A simple and easy to use Wikipedia Text User Interface
 rust wild 0.11.0 wild-linker | Very fast linker
 go wireguard-go 0.0.20250522 WireGuard/wireguard-go 0.0.20250522 f333402bd9cbe0f3eeb02507bd14e23d7d639280 . | WireGuard VPN without a kernel module
 go wireproxy 1.1.3 pufferffish/wireproxy v1.1.3 31a9a34498267d7fb8aeff05aba79d929b15eb39 ./cmd/wireproxy | WireGuard as a local proxy
 go wtfutil 0.51.1 wtfutil/wtf v0.51.1 41bfa12f63c041bc2030548b0ac8bf6d00240df4 . | Personal dashboard for the terminal
-rust wthrr 1.2.1 wthrr | Weather companion for the terminal
 rust xan 0.61.0 xan | Toolkit for CSV files
 rust xh 0.26.4 xh | Friendly tool for sending HTTP requests
 go xq 1.5.1 sibprogrammer/xq v1.5.1 9803fc9565174eacc844319409688172ce1412aa . | Command-line XML and HTML beautifier and content extractor

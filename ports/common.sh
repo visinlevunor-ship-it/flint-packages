@@ -362,7 +362,8 @@ rust_crate() {
     export CC_x86_64_unknown_linux_musl="$CC" CXX_x86_64_unknown_linux_musl="$CXX" AR_x86_64_unknown_linux_musl="$AR"
     if rustup target list --installed 2>/dev/null | grep -qx "$rt"; then
         # rustup's target brings musl itself; the system's cc only puts it together
-        RUSTFLAGS="-C target-feature=+crt-static" cargo install "$@" "$crate" >>"$LOG" 2>&1
+        # Some old crates call open64, a name newer musl no longer has for its open
+        RUSTFLAGS="-C target-feature=+crt-static -C link-arg=-Wl,--defsym=open64=open" cargo install "$@" "$crate" >>"$LOG" 2>&1
     else
         export CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER="$BIN/x86_64-linux-musl-cc"
         RUSTC_BOOTSTRAP=1 RUSTFLAGS="-C target-feature=+crt-static -C link-self-contained=no" \
@@ -411,7 +412,7 @@ git_clone() {
 go_program() {
     command -v go >/dev/null 2>&1 || die "go not found"
     gdir=$1 gpkg=$2 gout=$3 gld=${4:-}
-    export GOPATH="$WORK/gopath" GOCACHE="$WORK/gocache" GOFLAGS=-mod=mod CGO_ENABLED=0 GOOS=linux GOARCH=amd64
+    export GOPATH="$WORK/gopath" GOCACHE="$WORK/gocache" GOFLAGS=-mod=mod GOWORK=off CGO_ENABLED=0 GOOS=linux GOARCH=amd64
     if [ -n "${GO_MIRROR:-}" ]; then
         export GOPROXY=direct
         grep -E '^\s*golang\.org/x/[a-z]+ v' "$gdir/go.mod" | awk '{print $1, $2}' | sort -u | while read -r mod ver; do

@@ -44,6 +44,9 @@ jobs:
       - name: New packages
         run: |
           set -o pipefail
+          # What was taken off the list after it was built stays out.
+          awk '/^(rust|rust-git|go) /{print $2 "-" $3 ".fpk"}' ports/programs > /tmp/wanted
+          (cd built && for f in *.fpk; do grep -qxF "$f" /tmp/wanted || { echo "left out: $f"; rm "$f"; }; done)
           cp desktop/*.fpk system/*.fpk built/
           python3 ports/merge.py built x86_64 | tee /tmp/changes
           flint/target/release/pkg index x86_64
