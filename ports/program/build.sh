@@ -32,7 +32,8 @@ else
             .) prog=$name ;;
             *) prog=${p##*/} ;;
         esac
-        go_program "$src" "$p" "$STAGE/usr/bin/$prog" "$ld"
+        # In some programs one of those names is not a text: then it goes without.
+        (go_program "$src" "$p" "$STAGE/usr/bin/$prog" "$ld") || go_program "$src" "$p" "$STAGE/usr/bin/$prog"
     done
     for f in "$src"/LICENSE* "$src"/LICENCE* "$src"/COPYING* "$src"/NOTICE*; do
         [ -f "$f" ] && cp "$f" "$STAGE/usr/share/licenses/$name/"
