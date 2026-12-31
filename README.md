@@ -15,10 +15,11 @@ installed. `x86_64/INDEX` lists each package with its size and SHA-256, and `x86
 is its Ed25519 signature. pkg installs nothing unless that signature matches a key in
 `/etc/flint/keys/`.
 
-Since 2026-12-09 the repository is signed with a new key,
-`ed25519 f2d81aa1d00e47216d642a5b4bf9bec31cd527c50f47572ca2c0e17c360edc71 flint` (the earlier
-key, `2f20b14a…`, was lost). Systems from older images reject the new signature: put that line
-in `/etc/flint/keys/flint.pub`, or use an image built from flint-linux after that date.
+Since 2026-12-31 the repository is signed with a new key,
+`ed25519 88516079f4751d4dc8ac4c57934710b2c97f0a96c9c2bb3a6f6238a3d9763392 flint` (the earlier
+keys, `2f20b14a…` and `f2d81aa1…`, were lost). Systems from older images reject the new
+signature: put that line in `/etc/flint/keys/flint.pub`, or use an image built from flint-linux
+after that date.
 
 ## Packages
 
