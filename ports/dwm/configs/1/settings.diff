@@ -8,7 +8,16 @@
  #include <locale.h>
  #include <signal.h>
  #include <stdarg.h>
-@@ -194,6 +195,7 @@
+@@ -43,6 +44,8 @@
+ 
+ #include "drw.h"
+ #include "util.h"
++#define FS_X11
++#include "flint-settings.h"
+ 
+ /* macros */
+ #define BUTTONMASK              (ButtonPressMask|ButtonReleaseMask)
+@@ -194,6 +197,7 @@
  static void resizeclient(Client *c, int x, int y, int w, int h);
  static void resizemouse(const Arg *arg);
  static void restack(Monitor *m);
@@ -16,7 +25,7 @@
  static void run(void);
  static void scan(void);
  static int sendevent(Client *c, Atom proto);
-@@ -205,6 +207,7 @@
+@@ -205,6 +209,7 @@
  static void setlayout(const Arg *arg);
  static void setmfact(const Arg *arg);
  static void setup(void);
@@ -24,7 +33,7 @@
  static void seturgent(Client *c, int urg);
  static void showhide(Client *c);
  static void spawn(const Arg *arg);
-@@ -220,6 +223,7 @@
+@@ -220,6 +225,7 @@
  static void unmanage(Client *c, int destroyed);
  static void unmapnotify(XEvent *e);
  static void updatebarpos(Monitor *m);
@@ -32,7 +41,7 @@
  static void updatebars(void);
  static void updateclientlist(void);
  static int updategeom(void);
-@@ -266,12 +270,17 @@
+@@ -266,6 +272,9 @@
  static int running = 1;
  static Cur *cursor[CurLast];
  static Clr **scheme;
@@ -42,14 +51,6 @@
  static Display *dpy;
  static Drw *drw;
  static Monitor *mons, *selmon;
- static Window root, wmcheckwin;
- 
- /* configuration, allows nested code to access above variables */
-+#define FS_X11
-+#include "flint-settings.h"
- #include "config.h"
- 
- /* compile-time check if all tags fit into an unsigned int bit array. */
 @@ -583,6 +592,7 @@
  			}
  			focus(NULL);
@@ -98,10 +99,10 @@
  		if (handler[ev.type])
  			handler[ev.type](&ev); /* call handler */
 +	}
-+}
-+
+ }
+ 
 +/* Flint: the border of the window in focus */
-+void
+ void
 +selborder(Client *c)
 +{
 +	XSetWindowBorder(dpy, c->win, scheme[SchemeSel][ColBorder].pixel);
@@ -124,10 +125,10 @@
 +	XClearWindow(dpy, root);
 +	XFreeGC(dpy, gc);
 +	XFreePixmap(dpy, p);
- }
- 
++}
++
 +/* What `pkg config dwm set ...` chose: at the start, and again whenever it changes */
- void
++void
 +readsettings(void)
 +{
 +	static int gaps = -1;
@@ -178,7 +179,15 @@
  scan(void)
  {
  	unsigned int i, num;
-@@ -1654,8 +1754,8 @@
+@@ -1608,7 +1708,6 @@
+ void
+ setup(void)
+ {
+-	int i;
+ 	XSetWindowAttributes wa;
+ 	Atom utf8string;
+ 	struct sigaction sa;
+@@ -1654,8 +1753,8 @@
  	cursor[CurMove] = drw_cur_create(drw, XC_fleur);
  	/* init appearance */
  	scheme = ecalloc(LENGTH(colors), sizeof(Clr *));
