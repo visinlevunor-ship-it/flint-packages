@@ -36,7 +36,7 @@ jobs:
           (cd flint && cargo build --release -p flint-pkg) & pkg=$!
           for p in dwm st; do
             ports/$p/build.sh /tmp/stage/$p 1 > /tmp/$p.log 2>&1 || {
-              echo "::error title=$p::$(grep -E 'error|FAILED|not found|No such' /tmp/$p.log | head -20 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g') $(tail -8 /tmp/$p.log | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')"; exit 1; }
+              echo "::error title=$p::$(tail -n 45 /tmp/$p.log | cut -c1-260 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')"; exit 1; }
             sudo cp -R /tmp/stage/$p/files/. /
           done
           wait $pkg
