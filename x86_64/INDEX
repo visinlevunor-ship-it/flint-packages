@@ -1,4 +1,4 @@
-timestamp: 1796843518
+timestamp: 1798730765
 
 name: 7zip
 version: 26.06
@@ -146,95 +146,103 @@ size: 34427092
 sha256: be8d64be5856994ec7cc5cd55b8b1ffca97d9a9de374b7f8a4c9cd6355f8b041
 
 name: flint-firmware
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Device firmware (network, Wi-Fi, storage, ...)
-depends: flint-firmware-part1=1.1.202611170716, flint-firmware-part2=1.1.202611170716, flint-firmware-part3=1.1.202611170716
-file: flint-firmware-1.1.202611170716.fpk
-size: 338
-sha256: cba4b96b2b968c52b001b664db25a7540efa1c2faa89fa9c6f5575b1b7b8c69b
+depends: flint-firmware-part1=1.2.202612311434, flint-firmware-part2=1.2.202612311434, flint-firmware-part3=1.2.202612311434
+file: flint-firmware-1.2.202612311434.fpk
+size: 339
+sha256: 1eaa56c6619d76a9a984fbaeeb8cdadb106467c50bb710dfc6b9e1e165fe10a5
 
 name: flint-firmware-part1
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Device firmware (network, Wi-Fi, storage, ...) (part 1)
-file: flint-firmware-part1-1.1.202611170716.fpk
-size: 43412559
-sha256: 3377ab76828b2abecae4849e4b4c3d5dde43e6bbfe22645ec384ee97c075ca78
+file: flint-firmware-part1-1.2.202612311434.fpk
+size: 39842140
+sha256: 5d4272a4927bdc197b4cb5066d5ac0d2a77e780a113f24006406ffa7a05e73b0
 
 name: flint-firmware-part2
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Device firmware (network, Wi-Fi, storage, ...) (part 2)
-file: flint-firmware-part2-1.1.202611170716.fpk
-size: 34760545
-sha256: 8957652e01445356a3be0cde9ba93229a78e7fd8b1385a470326c2973756999b
+file: flint-firmware-part2-1.2.202612311434.fpk
+size: 44440549
+sha256: 699d3cc0f419cfb679266b600f967f6a5a7f20da97f3e187adbac7968bce1feb
 
 name: flint-firmware-part3
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Device firmware (network, Wi-Fi, storage, ...) (part 3)
-file: flint-firmware-part3-1.1.202611170716.fpk
-size: 28113162
-sha256: bd82a0a20169827f2b4b127e43975c955acd6bb22b43947f65c2fa53a718960c
+file: flint-firmware-part3-1.2.202612311434.fpk
+size: 13872187
+sha256: f7d06862fc279522b40d3544e7a49fee3a6fa0c049725a8c56a52ab44a86b414
 
 name: flint-gpu-firmware
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Graphics firmware (AMD, Intel)
-depends: flint-gpu-firmware-part1=1.1.202611170716, flint-gpu-firmware-part2=1.1.202611170716
-file: flint-gpu-firmware-1.1.202611170716.fpk
-size: 328
-sha256: 6123162b6825a2788f950a088c3cce6b4606d5bd4c992aaf5c1ec3881129d26f
+depends: flint-gpu-firmware-part1=1.2.202612311434, flint-gpu-firmware-part2=1.2.202612311434, flint-gpu-firmware-part3=1.2.202612311434
+file: flint-gpu-firmware-1.2.202612311434.fpk
+size: 330
+sha256: feb0c352fa4df2629cde95b82ba0aa0684af9b5007d5a763134385c60a5c02b9
 
 name: flint-gpu-firmware-part1
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Graphics firmware (AMD, Intel) (part 1)
-file: flint-gpu-firmware-part1-1.1.202611170716.fpk
-size: 42158774
-sha256: 928abebb2f5876e2a7029aeff17810e4a8479bc30dc336dc4124a245c41c340a
+file: flint-gpu-firmware-part1-1.2.202612311434.fpk
+size: 33703289
+sha256: 18d7f7c6fdbd763c6fe4742d3beb81d243f1c2cfd4d88dbb200557b86b94ee6c
 
 name: flint-gpu-firmware-part2
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
 description: Graphics firmware (AMD, Intel) (part 2)
-file: flint-gpu-firmware-part2-1.1.202611170716.fpk
-size: 3379537
-sha256: fc100afd6798d78c6b68185f095202df2ec65a663f344f50ecff1b2dd5f15907
+file: flint-gpu-firmware-part2-1.2.202612311434.fpk
+size: 51762270
+sha256: b1db2d26d5b76fc9470d5588a26c96690432199271a3d9783d967fd5b37dce93
+
+name: flint-gpu-firmware-part3
+version: 1.2.202612311434
+arch: x86_64
+description: Graphics firmware (AMD, Intel) (part 3)
+file: flint-gpu-firmware-part3-1.2.202612311434.fpk
+size: 23116001
+sha256: 4c4d7030a9d3416e149c4d1cdd8d7ac04dcfcb31815901ccd1f05743509571db
 
 name: flint-kernel
-version: 7.0.0-42-generic.202611170716
+version: 7.0.0-42-generic.202612311434
 arch: x86_64
 description: Linux 7.0.0-42-generic, the kernel Flint comes with, and its drivers
-depends: flint-kernel-part1=7.0.0-42-generic.202611170716, flint-kernel-part2=7.0.0-42-generic.202611170716
-file: flint-kernel-7.0.0-42-generic.202611170716.fpk
-size: 21832312
-sha256: 498fc3c2bf92139a1243989cbb21576fcf3414e4beedee67a6ea691ddcacc3a8
+depends: flint-kernel-part1=7.0.0-42-generic.202612311434, flint-kernel-part2=7.0.0-42-generic.202612311434
+file: flint-kernel-7.0.0-42-generic.202612311434.fpk
+size: 21832311
+sha256: 45cd418b022911a809643555e38dd1f7c5345ec0f828ce25245a0aca0cdee6a3
 
 name: flint-kernel-part1
-version: 7.0.0-42-generic.202611170716
+version: 7.0.0-42-generic.202612311434
 arch: x86_64
 description: Linux 7.0.0-42-generic, the kernel Flint comes with, and its drivers (part 1)
-file: flint-kernel-part1-7.0.0-42-generic.202611170716.fpk
-size: 22199227
-sha256: c3a922341a6a0a34b8313201a957030c809ab12535b20c15aec3087561e48d28
+file: flint-kernel-part1-7.0.0-42-generic.202612311434.fpk
+size: 23341310
+sha256: 95af2cf0d0891da14ac990826a30a545e679ddc560d51b9c0628083fdf496a15
 
 name: flint-kernel-part2
-version: 7.0.0-42-generic.202611170716
+version: 7.0.0-42-generic.202612311434
 arch: x86_64
 description: Linux 7.0.0-42-generic, the kernel Flint comes with, and its drivers (part 2)
-file: flint-kernel-part2-7.0.0-42-generic.202611170716.fpk
-size: 33008229
-sha256: e3bde10823dc31794259a83e8988eedb22ea215895fb596f3a22cbf8173df75a
+file: flint-kernel-part2-7.0.0-42-generic.202612311434.fpk
+size: 38603438
+sha256: 205cee938a5aa9d0b690848c12de2036827f88f377427441b4f1360020cf8772
 
 name: flint-system
-version: 1.1.202611170716
+version: 1.2.202612311434
 arch: x86_64
-description: Flint Linux 1.1 base system and bootloader
-file: flint-system-1.1.202611170716.fpk
-size: 1827838
-sha256: 9bf0212d3e58d22ed1cc6221f549dbe18a52dc01b1315738643337f9cf666115
+description: Flint Linux 1.2 base system and bootloader
+file: flint-system-1.2.202612311434.fpk
+size: 2734731
+sha256: cd30e68da6e7c445b0dbbaaedda05eef61e81768c75bf85b883a9e3b0f7c0b03
 
 name: fonts-jetbrains-mono
 version: 2.304
