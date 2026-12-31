@@ -21,7 +21,19 @@ keys, `2f20b14a…` and `f2d81aa1…`, were lost). Systems from older images rej
 signature: put that line in `/etc/flint/keys/flint.pub`, or use an image built from flint-linux
 after that date.
 
+## How packages get here
+
+- **Recipes** in `ports/NAME/`, for programs that need care of their own.
+- **One line each** in [`ports/programs`](ports/programs), for 150 Rust and Go programs.
+
+GitHub builds all of them from their own source code (the *Programs* workflow), and each program has to
+start before it counts. The *Publish* workflow then signs the package list, installs the new programs
+together the way Flint does, and only then puts them online. See [`ports/README.md`](ports/README.md).
+
 ## Packages
+
+The most useful ones; `pkg search WORD` finds the rest.
+
 
 **Shells and terminal**
 

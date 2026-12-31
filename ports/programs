@@ -20,7 +20,6 @@ rust cargo-binstall 1.31.0 cargo-binstall | Install Rust programs without buildi
 go cheat 5.1.0 cheat/cheat 5.1.0 e2aa2d3611a02593a71cbf645050424228c0e8b0 ./cmd/cheat | Cheat sheets on the command line
 go chezmoi 2.75.1 twpayne/chezmoi v2.75.1 e53eb4fdca4b5fae9a6348c63da144bb9fc3e7ee . | Dotfiles on many machines
 rust choose 1.3.7 choose | Simpler, faster cut and awk
-go circumflex 5.1 bensadeh/circumflex 5.1 83869778b3cd0024d44de20d8576183f781e0e30 ./cmd/clx | Hacker News in the terminal (clx)
 go crane 0.22.1 google/go-containerregistry v0.22.1 8a72a424fdecb4caa14f2d525e5d2503331442b5 ./cmd/crane | Work with container registries
 go croc 11.7.5 schollz/croc v11.7.5 e233c0a1ae68eba29a0dcd7a33e2b6234b020bc2 . | Send files from one computer to another, encrypted
 rust csvlens 0.15.1 csvlens | CSV viewer for the terminal
@@ -66,7 +65,7 @@ go grpcurl 1.9.4 fullstorydev/grpcurl v1.9.4 cf21d4aca5e9b69c06ecfa42d78e9fb942b
 go gum 2.0.2 charmbracelet/gum v2.0.2 879f048103adf0214b85943b52d8d65b08d772c5 . | Good-looking prompts and menus for shell scripts
 rust hck 0.11.6 hck | Fast cut with regex delimiters
 rust heh 0.6.3 heh | Hex editor
-rust hexyl 0.17.0 hexyl | Hex viewer with colours
+rust hexyl 0.17.0 hexyl | Hex viewer with colors
 go hey 0.1.5 rakyll/hey v0.1.5 e64ec7a3ad1ef8bc828fe61e1fb324cc2e74c604 . | HTTP load generator
 rust htmlq 0.4.0 htmlq | Like jq, for HTML
 go hugo 0.173.2 gohugoio/hugo v0.173.2 7d9b685ae3e1024172ea3ad0aea8fc197643b5e6 . | Fast generator for static websites
@@ -83,7 +82,7 @@ go lazydocker 0.25.2 jesseduffield/lazydocker v0.25.2 7e7aadc2071d58031bf2daafca
 go lazygit 0.69.0 jesseduffield/lazygit v0.69.0 2edbc5edcdf0fe93cdb046454191a621ed71dcbb . | Simple terminal interface for git
 go lazysql 0.7.0 jorgerojas26/lazysql v0.7.0 91b8008307fe8e761a6cc1ad3a2db8aefc8ab5e5 . | Terminal interface for databases
 rust lolcrab 0.4.1 lolcrab | Rainbow text
-rust lsd 1.2.0 lsd | ls with colours and icons
+rust lsd 1.2.0 lsd | ls with colors and icons
 rust macchina 6.4.0 macchina | Fast system information
 rust mask 0.11.7 mask | Task runner defined in a Markdown file
 rust mdbook 0.5.4 mdbook | Make books from Markdown
@@ -101,7 +100,7 @@ rust onefetch 3.6.0 onefetch | Summary of a git repository in the terminal
 go ov 0.55.0 noborus/ov v0.55.0 e799baf99eb5b542e1ac835b9b41fde2d6928637 . | Feature-rich pager
 rust oxipng 10.2.1 oxipng | Makes PNG files smaller, without loss
 rust oxker 0.14.0 oxker | View and control containers
-rust pastel 0.12.0 pastel | Work with colours on the command line
+rust pastel 0.12.0 pastel | Work with colors on the command line
 rust pdu 0.24.1 parallel-disk-usage | Fast disk usage as a tree
 go peco 0.6.0 peco/peco v0.6.0 6ab3ff6d5d3e8b50e7b7439142ae7b90a9d0786e ./cmd/peco | Interactive filtering
 rust pipes-rs 0.1.1 pipes-rs | The pipes screensaver

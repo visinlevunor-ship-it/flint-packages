@@ -50,6 +50,18 @@ libraries several ports share (ncurses, zlib, mbedTLS, curl, libevent, popt, the
 libraries) and the Rust and
 Go build steps.
 
+## A Rust or Go program: one line
+
+If a program is on crates.io, or a Go program on GitHub, and needs nothing special, a line in `programs` is
+enough:
+
+```
+rust hexyl 0.17.0 hexyl | Hex viewer with colors
+go gdu 6.0.0 dundee/gdu v6.0.0 87c07e3a4c8d8180b5ad7dde85ffaa81f88a8228 ./cmd/gdu | Fast disk usage analyzer
+```
+
+`ports/program/build.sh NAME OUTDIR` builds it, and `ports/check.sh OUTDIR` sees whether it starts.
+
 ## Writing a new port
 
 Copy a recipe close to what you need:
