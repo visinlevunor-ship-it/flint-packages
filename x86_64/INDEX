@@ -1,4 +1,4 @@
-timestamp: 1798752579
+timestamp: 1798801157
 
 name: 7zip
 version: 26.06
@@ -7,6 +7,22 @@ description: 7-Zip: .7z, .zip, .tar, .xz, .iso and many more archive formats
 file: 7zip-26.06.fpk
 size: 1312462
 sha256: f502c16a1bf3b5c056b20f44d4f231a2cc29ce518fe8c1210c5306b6f3a7ccac
+
+name: abs
+version: 2.7.2
+arch: x86_64
+description: ABS, a scripting language for the shell
+file: abs-2.7.2.fpk
+size: 3329234
+sha256: 2d1ff78960d6b557f2cd014428d8956616d4067a400fd56a8d40ead71747016d
+
+name: acme-dns
+version: 2.0.2
+arch: x86_64
+description: Limited DNS server with RESTful HTTP API to handle ACME DNS challenges easily and
+file: acme-dns-2.0.2.fpk
+size: 5669660
+sha256: 67819f59eefc39e0324a635829545a4c44aa65c6c712e93f1ab990f6c2c30d78
 
 name: act
 version: 0.2.99
@@ -24,6 +40,22 @@ file: actionlint-1.7.12.fpk
 size: 2277942
 sha256: a922416f64985638928929f25101d6b19a7855a3da7d03cf3288212c8c468fb2
 
+name: adguardhome
+version: 1.0.3
+arch: x86_64
+description: Network-wide ads & trackers blocking DNS server
+file: adguardhome-1.0.3.fpk
+size: 11223587
+sha256: 66c7973ee93c353fbf624bd8ed0258ccfc12410a6354dbd9ed832e62dfdb3c64
+
+name: aerc
+version: 0.20.1
+arch: x86_64
+description: Email client for the terminal
+file: aerc-0.20.1.fpk
+size: 6765821
+sha256: 73e17bf031b86bf9d68af7cb2ff43cb36b018df7ff06b8ee7bb9d29ea810faf7
+
 name: age
 version: 1.4.0
 arch: x86_64
@@ -31,6 +63,118 @@ description: Simple, modern file encryption
 file: age-1.4.0.fpk
 size: 3257986
 sha256: 76a03e9ce7f5cc6c7fd6de3a16f70fddb250cf82e0a0f9603fca038d7ec0689f
+
+name: ain
+version: 1.6.0
+arch: x86_64
+description: A HTTP API client for the terminal
+file: ain-1.6.0.fpk
+size: 1121979
+sha256: 2b5f629fc6ef5178412710d4ef2989f84d3e8d080d464d0bd76d7a5759865bd7
+
+name: ali
+version: 0.8.0
+arch: x86_64
+description: Generate HTTP load and plot the results in real-time
+file: ali-0.8.0.fpk
+size: 3308577
+sha256: 12cd37c6b5579e3e45726278419d6d9875786b049e7afb2bcca8aaa507c77ba7
+
+name: allmytoes
+version: 0.5.1
+arch: x86_64
+description: Provides thumbnails according to the freedesktop.org specification
+file: allmytoes-0.5.1.fpk
+size: 2327762
+sha256: 030449a84608dde08e693f73f583d3bf4286d9e08563dcc2583500b6d39693a2
+
+name: alp
+version: 1.0.22
+arch: x86_64
+description: Access Log Profiler
+file: alp-1.0.22.fpk
+size: 4694270
+sha256: e25e3590c9d16c0917e75c9e4457a99463798cea4008aab2cf095d87a7733920
+
+name: amber
+version: 0.6.1
+arch: x86_64
+description: A code search and replace tool
+file: amber-0.6.1.fpk
+size: 2437231
+sha256: cc05cf0496d6f559d73771ff98927dafc1671bd448bc7cc945a173ab182920f1
+
+name: amfora
+version: 1.11.0
+arch: x86_64
+description: A fancy terminal browser for the Gemini protocol
+file: amfora-1.11.0.fpk
+size: 6269271
+sha256: d7ba6971aa52f7c9ffb56ea79c00cfee146d99f9184781a5c6402ca399110352
+
+name: anew
+version: 0.2
+arch: x86_64
+description: A tool for adding new lines to files, skipping duplicates
+file: anew-0.2.fpk
+size: 760531
+sha256: 2f165a433cdc4569493657dab0e92fac6f9c81cf800885ee0b7e68e60b757d6f
+
+name: ansiopt
+version: 0.4.0
+arch: x86_64
+description: Shrinks text containing ANSI escape sequences without changing what a terminal shows
+file: ansiopt-0.4.0.fpk
+size: 432354
+sha256: 2f7c1076bafae0cfee97687be2b0dc16d4d459c9f2b6c7995afa97968d83aa0a
+
+name: aqua
+version: 2.66.7
+arch: x86_64
+description: Declarative CLI Version manager written in Go. Support Lazy Install, Registry, and
+file: aqua-2.66.7.fpk
+size: 9760486
+sha256: ab778a38bce3dabb0d3c3eceabf341a4701eeaca20a4f5a55d2f026b83854618
+
+name: ascii-image-converter
+version: 1.13.1
+arch: x86_64
+description: A cross-platform command-line tool to convert images into ascii art and print them on the
+file: ascii-image-converter-1.13.1.fpk
+size: 4731965
+sha256: b8474468f47c555b3cac5b4e3856f09bcce9d27324f3e2b33c3cf30248906204
+
+name: ascii-movie
+version: 1.9.7
+arch: x86_64
+description: Star Wars SSH + Telnet server written in Go
+file: ascii-movie-1.9.7.fpk
+size: 5874642
+sha256: dc46fb256202fde88f6c72d5a71eb1c27e1cf583ac51b332e862ff4382a4bb14
+
+name: asciinema
+version: 3.2.0
+arch: x86_64
+description: Terminal session recorder, streamer, and player
+file: asciinema-3.2.0.fpk
+size: 4163981
+sha256: 63187283c626c69d68c7329b42dd8c0b3ead345c6184a2d1ed83604ccc3d132e
+
+name: asnmap
+version: 1.2.0
+arch: x86_64
+description: Go CLI and Library for quickly mapping organization network ranges using ASN information
+file: asnmap-1.2.0.fpk
+size: 8918966
+sha256: c2ed589e9e0c92e6641f2d7465c97798fd013b371c7154e8c66669eff0623af2
+
+name: assh
+version: 2.17.4
+arch: x86_64
+description: Make your ssh client smarter
+file: assh-2.17.4.fpk
+size: 4343056
+sha256: b69f2974159df5f986b942baab09fa4e34ed0f5ab29465d9a0375db3a7e850eb
 
 name: ast-grep
 version: 0.51.4
@@ -40,6 +184,38 @@ file: ast-grep-0.51.4.fpk
 size: 8702615
 sha256: a23142f87eadc197e930f153fa2e57ada4eaaedc1f0be44fbca740b26f00d964
 
+name: autorestic
+version: 1.8.3
+arch: x86_64
+description: Config driven, easy backup cli for restic
+file: autorestic-1.8.3.fpk
+size: 4069277
+sha256: f5bd055990b07ea3ceb3ee9bf40f200c36c03f54c955f76ed9a7c8e6a67243ac
+
+name: av
+version: 0.1.48
+arch: x86_64
+description: A command line tool to manage stacked PRs with Aviator
+file: av-0.1.48.fpk
+size: 8939375
+sha256: 6d97a1ec7b5ed3e0e6a2ba68247b4d5b27190b024e3341001213d5d21f2f64d8
+
+name: aws-vault
+version: 7.2.0
+arch: x86_64
+description: A vault for securely storing and accessing AWS credentials in development environments
+file: aws-vault-7.2.0.fpk
+size: 4708192
+sha256: 80e12c2580517102f2cd6ff705372a60cfb010b94aaa6aa1f7a6911db517b73e
+
+name: bacon
+version: 3.27.0
+arch: x86_64
+description: Background rust compiler
+file: bacon-3.27.0.fpk
+size: 2789634
+sha256: 4f14fb81e49fd1dcf28a7783b0c37f69bbcec0e6f17e94f7d43e89d9b4e1f3b4
+
 name: bandwhich
 version: 0.23.1
 arch: x86_64
@@ -47,6 +223,14 @@ description: Shows which program uses the network
 file: bandwhich-0.23.1.fpk
 size: 1540760
 sha256: 8bacafe47eefeac09bfc967b74c0e86ac3eb7da27cce67d465f260a2ac1beaf2
+
+name: bartib
+version: 1.1.0
+arch: x86_64
+description: A simple timetracker for the command line
+file: bartib-1.1.0.fpk
+size: 611536
+sha256: a79cd98613f2fa6cb32e45724379deb0b34ee70e407a9a455a96faa1bd5dd1d1
 
 name: bash
 version: 5.3
@@ -64,6 +248,30 @@ file: bat-0.26.1.fpk
 size: 3324672
 sha256: 2947429bb6cada13e8202c4511d9bb779aa9f99f8a1c68d3bb2c2e212334ec0b
 
+name: bbolt
+version: 1.5.1
+arch: x86_64
+description: An embedded key/value database for Go
+file: bbolt-1.5.1.fpk
+size: 2105572
+sha256: ae5ea9861d0ae7225fef241663c9be1e1bd202f3451c0bfe8c02ffad5a5bd21b
+
+name: bed
+version: 0.2.9
+arch: x86_64
+description: Binary editor for the terminal
+file: bed-0.2.9.fpk
+size: 1408938
+sha256: 4518cc92887efc40110327b66c93a381ceae8901358e0d3d3fe968f7d923643f
+
+name: bin
+version: 0.30.4
+arch: x86_64
+description: Effortless binary manager
+file: bin-0.30.4.fpk
+size: 6823719
+sha256: 266d5fef429c8f22e210a1d8a8ec9bf380f48dc7619b2e23cfb59c5a18d77dd7
+
 name: binsider
 version: 0.3.2
 arch: x86_64
@@ -71,6 +279,30 @@ description: Look inside ELF programs
 file: binsider-0.3.2.fpk
 size: 1415961
 sha256: 347333bb6cecffd8f8e3b5d6d25a6cf397bb71bdb4daf504d5084e13d68dff55
+
+name: blackbox-exporter
+version: 0.30.0
+arch: x86_64
+description: Probes servers for Prometheus
+file: blackbox-exporter-0.30.0.fpk
+size: 9218891
+sha256: f1c1dff67ad18d9fcb9c9f965cb3df74a0b6a58b60da0b1c9039751a7b275128
+
+name: blocky
+version: 0.39.0
+arch: x86_64
+description: Fast and lightweight DNS proxy as ad-blocker for local network with many features
+file: blocky-0.39.0.fpk
+size: 15732141
+sha256: 8465f0d05eb37bd98b6291636bf3be1493bb8fc9b8617700a073661f61617a2b
+
+name: boa
+version: 0.22.0
+arch: x86_64
+description: Boa is a Javascript lexer, parser and compiler written in Rust. Currently, it has support
+file: boa-0.22.0.fpk
+size: 14008123
+sha256: 95dc154ff79c2cdb73aecdcdcdc10f20ef0f32b753867e6b4cc26434918f76cf
 
 name: bob
 version: 4.3.0
@@ -120,6 +352,14 @@ file: broot-1.63.0.fpk
 size: 7009558
 sha256: e32f0607827262f9481e790d5e735ec21a4c9fd20de593ba50a04d7a7fc4dfb9
 
+name: brush
+version: 0.5.0
+arch: x86_64
+description: Rust-implemented shell focused on POSIX and bash compatibility
+file: brush-0.5.0.fpk
+size: 4479879
+sha256: 07180c24fad6cba700b0e84047f56c4e517e8dc3f1335a78ba8dd79516492fc4
+
 name: btop
 version: 1.4.7
 arch: x86_64
@@ -127,6 +367,14 @@ description: Resource monitor: processes, CPU, memory, disks and network, with g
 file: btop-1.4.7.fpk
 size: 944242
 sha256: 1c97b89c587c7141ec9ef1b45557ef64ea7d716c4db40da94932a7a22e67274c
+
+name: buf
+version: 1.76.0
+arch: x86_64
+description: The best way of working with Protocol Buffers
+file: buf-1.76.0.fpk
+size: 16840490
+sha256: d301d2a9924eaaeeb4d937379a83b803088a68cbc427c2199d2e1c54d68730db
 
 name: ca-certificates
 version: 20260816
@@ -152,6 +400,30 @@ file: cargo-binstall-1.31.0.fpk
 size: 11893853
 sha256: ca93152922ce770f7b0564415e7d33cd4d81cbf1781b04ecc38ac3bda4a9983f
 
+name: certigo
+version: 1.18.2
+arch: x86_64
+description: A utility to examine and validate certificates in a variety of formats
+file: certigo-1.18.2.fpk
+size: 5127998
+sha256: 5d61f48590de1134eb683fd13aa1456320b769e4dfcbe090ac9fe46397b55e4c
+
+name: certstrap
+version: 1.4.1
+arch: x86_64
+description: Tools to bootstrap CAs, certificate requests, and signed certificates
+file: certstrap-1.4.1.fpk
+size: 2714770
+sha256: e14d491473f076a2e7f4e1c3adfce9aee6247e771a2820d89adf1a1872d8b49d
+
+name: cfssl
+version: 1.7.2
+arch: x86_64
+description: CFSSL: Cloudflare's PKI and TLS toolkit
+file: cfssl-1.7.2.fpk
+size: 9746808
+sha256: bb948bb4fc16afcb2cbce454974f9267c798caa09e00969427d22c6d4118e1ab
+
 name: cheat
 version: 5.1.0
 arch: x86_64
@@ -168,6 +440,22 @@ file: chezmoi-2.75.1.fpk
 size: 16396367
 sha256: 202913073b517400e7e59627a04f74159d3425e10afe1a9375fcd202bfa1b022
 
+name: chiko
+version: 0.3.0
+arch: x86_64
+description: The ultimate beauty gRPC Client on your Terminal
+file: chiko-0.3.0.fpk
+size: 6241737
+sha256: 3fa2957589e9e8f843f40a7c559ad2b2c8ebf659bdd85fa6cde9a29a15c9908a
+
+name: chisel
+version: 1.13.1
+arch: x86_64
+description: A fast TCP/UDP tunnel over HTTP
+file: chisel-1.13.1.fpk
+size: 4727422
+sha256: da2c0e3ce43f502c521fa265feaac550955ff238c83056eb48195b7ea7d6728b
+
 name: choose
 version: 1.3.7
 arch: x86_64
@@ -175,6 +463,94 @@ description: Simpler, faster cut and awk
 file: choose-1.3.7.fpk
 size: 1018409
 sha256: 07e17cbb99dd06b46353d139d79b7ed971304da157df4a904ee9bbc03b163baa
+
+name: clidle
+version: 0.1.0
+arch: x86_64
+description: Play Wordle over SSH
+file: clidle-0.1.0.fpk
+size: 4124932
+sha256: e99a4353b9cc60a6f5984e9f921752451ac067fd294887398a5410bfd90ca257
+
+name: cloudflare-ddns
+version: 1.18.0
+arch: x86_64
+description: A small, feature-rich, and robust Cloudflare DDNS updater
+file: cloudflare-ddns-1.18.0.fpk
+size: 5528025
+sha256: f9c6a9283cf9bf74b1a5467f952224a6387af31c9804a6cb05a743cf20f137e3
+
+name: cloudflared
+version: 2026.12.2
+arch: x86_64
+description: Cloudflare Tunnel client
+file: cloudflared-2026.12.2.fpk
+size: 10218289
+sha256: 736ab1d149c91e251b216201f70acee85ee90a590acab0e6a59ce2990ee990eb
+
+name: cocogitto
+version: 7.0.0
+arch: x86_64
+description: Cocogitto is a set of cli tools for the conventional commit
+file: cocogitto-7.0.0.fpk
+size: 3577248
+sha256: 9b228c6979f88b89be102cc4949e4b5c70cd1a25cf3343ee66e2299d60c9a30b
+
+name: code-minimap
+version: 0.6.8
+arch: x86_64
+description: A high performance code minimap generator
+file: code-minimap-0.6.8.fpk
+size: 499403
+sha256: 491d056b344599e35170ce0e7a620e8fb00e0d3d5e58b3071d223f11b4b15374
+
+name: commitizen-go
+version: 1.0.3
+arch: x86_64
+description: The commitizen command line utility, without nodejs
+file: commitizen-go-1.0.3.fpk
+size: 3006627
+sha256: e720d6092495e0e56e268a20dbbfc6454e49fd1c8043c456cf5b50c9d5ccc3a4
+
+name: commitlint
+version: 0.2.6
+arch: x86_64
+description: CLI tool to lint commits by Conventional Commits
+file: commitlint-0.2.6.fpk
+size: 717726
+sha256: 017300e8e98421866d49f5917b4d94695ce3e0ccb17915e2ac9e953920852eeb
+
+name: comrak
+version: 1.5.0
+arch: x86_64
+description: A 100% CommonMark-compatible GitHub Flavored Markdown parser and formatter
+file: comrak-1.5.0.fpk
+size: 1631175
+sha256: d5b84c321d5da42ece21c6ce85301c9a066d9c4a142c1ed6d81a622b5df1b890
+
+name: coredns
+version: 1.15.0
+arch: x86_64
+description: CoreDNS is a DNS server that chains plugins
+file: coredns-1.15.0.fpk
+size: 23605320
+sha256: b2b2a7eccbbaba5048c63b5dc13ea43f1e8367fe6bb82330c8b2203d0f0c3305
+
+name: cotp
+version: 1.9.10
+arch: x86_64
+description: Trustworthy, encrypted, command-line TOTP/HOTP authenticator app with import functionality
+file: cotp-1.9.10.fpk
+size: 1280886
+sha256: b48bce302b4706918c77873b8df5de3ea09ed34264d1cab85c269860a93657f2
+
+name: counts
+version: 1.0.7
+arch: x86_64
+description: A command line tool for ad hoc profiling
+file: counts-1.0.7.fpk
+size: 293398
+sha256: f04f76365e419e7b183da9aa5c1bccee59b87c2e87731527f0442330c0ede18e
 
 name: crane
 version: 0.22.1
@@ -192,6 +568,30 @@ file: croc-11.7.5.fpk
 size: 9890407
 sha256: 5651dfe5c9d6452d5a86612155940e6c6e1fff27f60167ae7b29c81bc175b670
 
+name: csv-nose
+version: 2.0.1
+arch: x86_64
+description: CSV dialect sniffer using Garcia's Table Uniformity Method
+file: csv-nose-2.0.1.fpk
+size: 1232359
+sha256: dc1fb3eacc3f251049de6caf8e5403fdd6816f5faf873ee5bf18e85b96946650
+
+name: csv2svg
+version: 0.2.3
+arch: x86_64
+description: Take a csv as input and outputs svg
+file: csv2svg-0.2.3.fpk
+size: 401357
+sha256: 5ef80f56d5ba2b04504b523c420b6d26c0264f932d310d0561e9ebcee9f4c80c
+
+name: csview
+version: 1.3.4
+arch: x86_64
+description: A high performance csv viewer with cjk/emoji support
+file: csview-1.3.4.fpk
+size: 451898
+sha256: ab6777db509aa0a3c58f10fa85aa99e5570ee2a3dcfc776b0faf3ce224399430
+
 name: csvlens
 version: 0.15.1
 arch: x86_64
@@ -199,6 +599,14 @@ description: CSV viewer for the terminal
 file: csvlens-0.15.1.fpk
 size: 2705911
 sha256: c73658aa4cfc3dcaf0dc00566698a0572d6698fcfa2ac8524e14b4ae50e31636
+
+name: csvq
+version: 1.18.1
+arch: x86_64
+description: SQL-like query language for csv
+file: csvq-1.18.1.fpk
+size: 4878091
+sha256: 57e6a4d2f5cddfbb0dfdb6d339d947a2f180b5ccb5a0293458e520338bb1dee3
 
 name: ctop
 version: 0.7.7
@@ -208,6 +616,14 @@ file: ctop-0.7.7.fpk
 size: 5566999
 sha256: fcc217e83a19d4e5ad9a6718403f6beb1092c312b9f3e563b07800e214098c23
 
+name: cue
+version: 0.18.1
+arch: x86_64
+description: CUE, a language to define and check data
+file: cue-0.18.1.fpk
+size: 10012775
+sha256: df20fb7890497e2991060d94490b74f8cee80fa33cefba704686bae2c109f69f
+
 name: curl
 version: 8.23.0
 arch: x86_64
@@ -216,6 +632,30 @@ depends: ca-certificates
 file: curl-8.23.0.fpk
 size: 664251
 sha256: f42bcd65cd0dcd251b3bda8b7731cf4122d80dabbbdc8f7562e5ed4400e7659c
+
+name: curlie
+version: 1.8.2
+arch: x86_64
+description: The power of curl, the ease of use of httpie
+file: curlie-1.8.2.fpk
+size: 1185687
+sha256: fb21d35c8ea41c85e91fe2de7c7b43df4d8fa238406e03d53a333cdcaae08d77
+
+name: customasm
+version: 0.14.2
+arch: x86_64
+description: An assembler for custom, user-defined instruction sets
+file: customasm-0.14.2.fpk
+size: 571815
+sha256: f5c180fe7e23b58ff79838219e57ae35bc2003ee1c66fda4d270661e06addecd
+
+name: cw
+version: 4.1.3
+arch: x86_64
+description: The best way to tail AWS CloudWatch Logs from your terminal
+file: cw-4.1.3.fpk
+size: 4301782
+sha256: 7415094071f097f94c63a0b83926e791afe22e8c202f1ea3f1d95d7cee02484b
 
 name: d2
 version: 0.12.2
@@ -233,6 +673,46 @@ file: dasel-3.12.1.fpk
 size: 4853227
 sha256: b5c7ea462db959b360e1bbd4446f4dedde851d53410f8193a2b35aa033deb9aa
 
+name: daylight
+version: 1.3.0
+arch: x86_64
+description: A command-line program for tracking sunrise and sunset times
+file: daylight-1.3.0.fpk
+size: 3057106
+sha256: 5fb52625d4e638380cab5cfec4d55ed2a7279b63b7678e757017caf013786e85
+
+name: dblab
+version: 0.57.0
+arch: x86_64
+description: The database client every command line junkie deserves
+file: dblab-0.57.0.fpk
+size: 13025300
+sha256: 1acc1fda1800357341c5508c991395f196a83ac3db09f6ff7a3262c87264c9be
+
+name: dbxcli
+version: 3.8.3
+arch: x86_64
+description: A scriptable Dropbox CLI for files, shared links, teams, and automation workflows
+file: dbxcli-3.8.3.fpk
+size: 3513796
+sha256: dbf260079be8db8e1380cd73c69b6d8e655ccb4716803bfae18c4bf219f9c26c
+
+name: ddh
+version: 0.13.0
+arch: x86_64
+description: Compare and contrast directories
+file: ddh-0.13.0.fpk
+size: 549164
+sha256: dba607f54860344792234153e11099ca76c267db59d18b8aa483be6090062c73
+
+name: deja
+version: 0.4.2
+arch: x86_64
+description: Predictive inline suggestions for zsh
+file: deja-0.4.2.fpk
+size: 1528454
+sha256: 5eb74865a88c0e4bc19dcf1b75dfef0ee936fb89f12f2127e55645557140eb27
+
 name: delta
 version: 0.26.3
 arch: x86_64
@@ -241,6 +721,62 @@ file: delta-0.26.3.fpk
 size: 8520471
 sha256: d2e8964fbe04ef3d20d822acfa3e13013ef7473abebcaf02dbf3bc1994ef158b
 
+name: desed
+version: 1.2.3
+arch: x86_64
+description: Sed script debugger. Debug and demystify your sed scripts with TUI debugger
+file: desed-1.2.3.fpk
+size: 642513
+sha256: 67df8068ee9c609f564604a55e8297fa3e773390b2ea3c05a9006d0af3f1c8a1
+
+name: devtui
+version: 0.37.0
+arch: x86_64
+description: A Swiss-army app for developers
+file: devtui-0.37.0.fpk
+size: 7753021
+sha256: 093d7e793d619be313b09c716398f0c3b416102ae157f9da90c5ed2bc7576ebb
+
+name: diceng
+version: 2.0.0
+arch: x86_64
+description: Fast dice expression parser, roller, and probability analyzer
+file: diceng-2.0.0.fpk
+size: 637499
+sha256: abb9bb0473f07b3da8474149651afe6054633a5372a207ffc1fe0bc30d6f9f1c
+
+name: didder
+version: 1.3.0
+arch: x86_64
+description: An extensive, fast, and accurate command-line image dithering tool
+file: didder-1.3.0.fpk
+size: 1995836
+sha256: e0cb0367df72c42dd18d48d2bd119eb9bfaff28a3092b3f155a012d6513b4d2d
+
+name: diesel-guard
+version: 0.12.0
+arch: x86_64
+description: Linter for dangerous Postgres migration patterns in Diesel and SQLx. Prevents downtime
+file: diesel-guard-0.12.0.fpk
+size: 2090214
+sha256: b1d2b604b8ce7b25e54df7d9f467181e54dac6dc1b885bdf8ad8b24356cac804
+
+name: diffnav
+version: 0.14.0
+arch: x86_64
+description: A git diff pager based on delta but with a file tree, la GitHub
+file: diffnav-0.14.0.fpk
+size: 5100213
+sha256: 3ff795833e5ca485636799c23fd7b99590ab039bb1ddfe2de6e73b384f8e066c
+
+name: diffr
+version: 0.1.5
+arch: x86_64
+description: An LCS based diff highlighting tool to ease code review from your terminal
+file: diffr-0.1.5.fpk
+size: 277164
+sha256: e7f92a1f88ed37414d2def7a66158465bd62b1ae6e8c7c6d05fe498510d207c3
+
 name: difftastic
 version: 0.72.0
 arch: x86_64
@@ -248,6 +784,14 @@ description: Diff that understands the language (difft)
 file: difftastic-0.72.0.fpk
 size: 9566551
 sha256: 0de0de068a2c3512dfea4063c22c3519d493a53886b7e67cd98927e9f6c3485d
+
+name: difi
+version: 0.3.0
+arch: x86_64
+description: Review and refine Git diffs before you push
+file: difi-0.3.0.fpk
+size: 2915354
+sha256: 2953ba483346b7fcba5c7c81d9f0c51316c4cefbe5cfbe23b765def1bad8fef5
 
 name: direnv
 version: 2.38.2
@@ -282,6 +826,22 @@ file: dmenu-5.4.fpk
 size: 1172753
 sha256: 9a058a8703c0da3d66f39e31880622003d307ad1711785313a13964226c5902c
 
+name: dmgwiz
+version: 1.1.1
+arch: x86_64
+description: Extract filesystem data from DMG files
+file: dmgwiz-1.1.1.fpk
+size: 1836976
+sha256: a6df249b7ed836d94f3934622de03605468aa38e85e74031110d750ada6006ff
+
+name: dns.toys
+version: 1.2.0
+arch: x86_64
+description: A DNS server that offers useful utilities and services over the DNS protocol. Weather
+file: dns.toys-1.2.0.fpk
+size: 3405835
+sha256: 320a168987ac442f81a50276a9275acdc61b0b32d1475e295e9de0ba828b14dd
+
 name: dnscrypt-proxy
 version: 2.1.22
 arch: x86_64
@@ -290,6 +850,54 @@ file: dnscrypt-proxy-2.1.22.fpk
 size: 5175294
 sha256: 292722283fb145f2943a0d69aade88086e5521c48d8bbde77b28e94adb83f9b8
 
+name: dnslookup
+version: 1.12.0
+arch: x86_64
+description: Simple command line utility to make DNS lookups to the specified server
+file: dnslookup-1.12.0.fpk
+size: 3648150
+sha256: 337cdc7735b35d42f6ba27a324d818b95b76600d15bdc9fec74ab06fc4078b99
+
+name: dnspick
+version: 2.4.0
+arch: x86_64
+description: Pick the DNS that fits you
+file: dnspick-2.4.0.fpk
+size: 5510207
+sha256: 81a213daf065c76e3101f2ff39af435c4c53658d41c588b6e14735e37af94466
+
+name: dnsproxy
+version: 0.87.2
+arch: x86_64
+description: Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support
+file: dnsproxy-0.87.2.fpk
+size: 5031429
+sha256: 17d574a6470b4a4ed4afbf8d76b9658745eab5ede6c73564bd1b8bf888a46e18
+
+name: dnspyre
+version: 3.12.0
+arch: x86_64
+description: CLI tool for a high QPS DNS benchmark
+file: dnspyre-3.12.0.fpk
+size: 10970857
+sha256: dce42d7aa7cd7a2cc7cbe47396c829196f11640ea6512d9fa53d811bd29ad8b9
+
+name: dockerize
+version: 0.17.1
+arch: x86_64
+description: Utility to simplify running applications in docker containers
+file: dockerize-0.17.1.fpk
+size: 3937720
+sha256: a5dc690246bceb4fef495c0801029a327cd9e862ce58492834985e7776955739
+
+name: doctl
+version: 2.20.0
+arch: x86_64
+description: The official command line interface for the DigitalOcean API
+file: doctl-2.20.0.fpk
+size: 13987782
+sha256: 1a5376136924507ede02fcb0855117ee52db2c58ee94c33f3c59adef94215db2
+
 name: doggo
 version: 1.5.1
 arch: x86_64
@@ -297,6 +905,22 @@ description: DNS lookups with readable answers
 file: doggo-1.5.1.fpk
 size: 6142607
 sha256: 05209d4dd3e2fd6fef911406da76a481a6c563e84395eb38187d917af45c7c4b
+
+name: dotenv-linter
+version: 4.0.0
+arch: x86_64
+description: Lightning-fast linter for .env files
+file: dotenv-linter-4.0.0.fpk
+size: 2314891
+sha256: 731ce1a01e0990ad2c029651e909e322a9220aeb786b2c88a6069ecd4f79c475
+
+name: dotenvage
+version: 0.8.82
+arch: x86_64
+description: Dotenv with age encryption: encrypt/decrypt secrets in .env files
+file: dotenvage-0.8.82.fpk
+size: 1020907
+sha256: 0a6351122de4f94b81e6477efa7908d85f7986558a1da3c3782d5630089af781
 
 name: dotter
 version: 0.13.5
@@ -313,6 +937,38 @@ description: Code formatter for many languages
 file: dprint-0.67.2.fpk
 size: 11776076
 sha256: 1d43a9082af051696b8f36a40f4844a4585671293d41d1ccfd5878b4d0b33d5b
+
+name: drift
+version: 1.3.0
+arch: x86_64
+description: Terminal screensaver that activates when you're idle, constellations, rain, particles &
+file: drift-1.3.0.fpk
+size: 1578547
+sha256: 2fb4f4e0a2828e3b1155bcc1972fff2e0f7c699763058d415bfd254a051a7463
+
+name: dssim
+version: 3.5.1
+arch: x86_64
+description: Tool that measures structural similarity between images using a multi-scale variant of
+file: dssim-3.5.1.fpk
+size: 1295442
+sha256: de4b37aa5a2d61cfc672cecc2c8a4bd8d43808bced69230c9b60109d9eab37a6
+
+name: dstask
+version: 1.4.0
+arch: x86_64
+description: Git powered terminal-based todo/note manager -- markdown note page per task. Single binary
+file: dstask-1.4.0.fpk
+size: 1819892
+sha256: 391780f1bd5d4b4046f4b1ca72733d8dd24cee1f494903a5ae1ba7227fcc2bfc
+
+name: dstp
+version: 0.4.23
+arch: x86_64
+description: Run common networking tests against any site
+file: dstp-0.4.23.fpk
+size: 2730283
+sha256: bc9bcb9ccb1146b66cfbe37c0af5f69705e4443a11763f0ee626479ca49680c0
 
 name: dua
 version: 3.2.0
@@ -366,6 +1022,14 @@ file: dwm-1-6.8-3.fpk
 size: 1799491
 sha256: b4c41c4e1b00e1a8541a79bd19a344f8ac9672fa6276bd5d260d81a1df61900b
 
+name: dyff
+version: 1.13.1
+arch: x86_64
+description: /df/ - diff tool for YAML files, and sometimes JSON
+file: dyff-1.13.1.fpk
+size: 4054348
+sha256: 11994ba44e7fddb1983bdf217732bdf4a302536d202ce79f94adad81e52b32e6
+
 name: dysk
 version: 3.8.2
 arch: x86_64
@@ -374,6 +1038,70 @@ file: dysk-3.8.2.fpk
 size: 1317182
 sha256: e3e8fd3a04afbbf4290dedb3ed66453faac48d427727f021e2a92aac5cbb4812
 
+name: ec
+version: 0.4.4
+arch: x86_64
+description: Terminal-native 3-way git mergetool and diff viewer
+file: ec-0.4.4.fpk
+size: 2613442
+sha256: 91d40591a7f84f8738b48661c403085cb68a7adb4471d837e268c8bcedcc02cf
+
+name: editorconfig-checker
+version: 4.1.0
+arch: x86_64
+description: A tool to verify that your files are in harmony with your .editorconfig
+file: editorconfig-checker-4.1.0.fpk
+size: 2302096
+sha256: ac9b8d0f7c2f4fe50a9b510fe16e9d5d07b8fa1b66c49eae2e4e771bb6f0feba
+
+name: efm-langserver
+version: 0.0.58
+arch: x86_64
+description: General purpose Language Server
+file: efm-langserver-0.0.58.fpk
+size: 1482927
+sha256: eb9fc90c4fd071e2581bbb4a92aa32e346f8d707893392d0dfbfd3b58c85a8e4
+
+name: eget
+version: 1.3.4
+arch: x86_64
+description: Easily install prebuilt binaries from GitHub
+file: eget-1.3.4.fpk
+size: 3271127
+sha256: 2fb2f78a0e94c94f85ad26fe9142db70530d0e5a46da0e97c922e167eb7f9390
+
+name: elvish
+version: 0.21.0
+arch: x86_64
+description: Powerful scripting language & versatile interactive shell
+file: elvish-0.21.0.fpk
+size: 3002025
+sha256: 116f7055e126cbb3db0d3daddf235b155b68ec856b23067d3bda104a790083f5
+
+name: emmylua-check
+version: 0.25.1
+arch: x86_64
+description: A command-line tool for checking lua code
+file: emmylua-check-0.25.1.fpk
+size: 3999850
+sha256: 47583190393527c8220af9fb994f0bef9c1e2a59cf84c6090e293ccdd38a6084
+
+name: encrypted-dns
+version: 0.9.22
+arch: x86_64
+description: A modern encrypted DNS server (DNSCrypt v2, Anonymized DNSCrypt, DoH)
+file: encrypted-dns-0.9.22.fpk
+size: 1154482
+sha256: 3d400c55e26149cf04527e98cc8e247dbcd8574d4ef56f11cff0811f237510b2
+
+name: envsubst
+version: 1.4.3
+arch: x86_64
+description: Environment variables substitution for Go
+file: envsubst-1.4.3.fpk
+size: 809088
+sha256: 72f758241e5fba67cfb84ef4b00b13e13f817c22803b6d3142734168d5daa82e
+
 name: erdtree
 version: 3.1.2
 arch: x86_64
@@ -381,6 +1109,14 @@ description: File tree with disk usage (erd)
 file: erdtree-3.1.2.fpk
 size: 1384988
 sha256: ebd278b4587e20c990a31b04bc43c4235978b1e6551496a2b4e2947d2a83fdc8
+
+name: ergo
+version: 2.19.3
+arch: x86_64
+description: A modern IRC server (daemon/ircd) written in Go
+file: ergo-2.19.3.fpk
+size: 4562261
+sha256: e373161daceb5c0cffcc4b984d582f584a993b712ac121945fc5f6db94bc64cf
 
 name: esbuild
 version: 0.28.2
@@ -397,6 +1133,14 @@ description: Calculator with a prompt, like bc
 file: eva-0.3.1.fpk
 size: 1035123
 sha256: f6ee4b93160fd6b5731017fe2b9096c766c36fb7ad82402135eec88a4152b24b
+
+name: evans
+version: 0.10.11
+arch: x86_64
+description: Evans: more expressive universal gRPC client
+file: evans-0.10.11.fpk
+size: 6949482
+sha256: 0f761bd9ca842ee288543edaa42e145b2e15b825fc8c15c0a08df108be5e43b1
 
 name: eza
 version: 0.23.5
@@ -415,6 +1159,30 @@ file: fastfetch-2.71.0-2.fpk
 size: 958000
 sha256: ca84fb552baf6520df0b010393274af60bd71f1e0ca1c24f4d7efbbb6589cce2
 
+name: fastmod
+version: 0.4.4
+arch: x86_64
+description: Fast, partial replacement for codemod (find/replace tool for programmers)
+file: fastmod-0.4.4.fpk
+size: 1518428
+sha256: c5d50915ecdfbc5d6630419cbf95481585118c8556d5417f6f74f0649f1e2b05
+
+name: fblog
+version: 4.17.0
+arch: x86_64
+description: Json log viewer
+file: fblog-4.17.0.fpk
+size: 1689301
+sha256: ab562080566ba5a71340c896626a867fdec1458999b844960b835ac340292089
+
+name: fclones
+version: 0.35.0
+arch: x86_64
+description: Finds and removes duplicate files
+file: fclones-0.35.0.fpk
+size: 2481406
+sha256: 625db0660b693bcf0286e507163ff127df7e6ae0063b7f314f165880e7da8b34
+
 name: fd
 version: 10.5.2
 arch: x86_64
@@ -430,6 +1198,38 @@ description: Unit-aware calculator with exact numbers
 file: fend-1.5.9.fpk
 size: 3455180
 sha256: 69db1662fb63d0d900cfd43857f6f61ff3eca49a49582619ce9017e9f93fdf4b
+
+name: feroxbuster
+version: 2.14.0
+arch: x86_64
+description: A fast, simple, recursive content discovery tool
+file: feroxbuster-2.14.0.fpk
+size: 6327120
+sha256: f127157f2df7252fa44a7074206d4a34e4a4979fd1cc4a6e66b03d0ae1cc1191
+
+name: ferrodoc
+version: 1.0.1
+arch: x86_64
+description: Universal document converter: markdown, GFM, HTML, DOCX, ODT, EPUB, Jupyter and the
+file: ferrodoc-1.0.1.fpk
+size: 2378289
+sha256: 404ec643e298370e864be291cfc7e113e6a4c0346a529a95c341e67d045f8d42
+
+name: ffuf
+version: 2.3.0
+arch: x86_64
+description: Fast web fuzzer written in Go
+file: ffuf-2.3.0.fpk
+size: 4043990
+sha256: 1c4034035dbf6f0e428535779cb67eee16ac2b54187a71e221446d50432ffd5c
+
+name: figurine
+version: 2.1.1
+arch: x86_64
+description: Print your name in style
+file: figurine-2.1.1.fpk
+size: 1449154
+sha256: d7c7e369d3eb0a03ff337bd7ca2a9f07b1c7c71df3d5a2bf64d5b00265fcfa5c
 
 name: firefox
 version: 136.0-1
@@ -456,6 +1256,22 @@ description: Firefox web browser (Ubuntu's build, run with flint-glibc) (part 2)
 file: firefox-part2-136.0-1.fpk
 size: 34427092
 sha256: be8d64be5856994ec7cc5cd55b8b1ffca97d9a9de374b7f8a4c9cd6355f8b041
+
+name: flamelens
+version: 0.4.0
+arch: x86_64
+description: Flamegraph viewer in the terminal
+file: flamelens-0.4.0.fpk
+size: 1261758
+sha256: 8575075f930d2df9e37ca30b6468f0b930259dddde94350811ded329f812932f
+
+name: flavours
+version: 0.7.1
+arch: x86_64
+description: An easy to use base16 scheme manager/builder that integrates with any workflow
+file: flavours-0.7.1.fpk
+size: 1287334
+sha256: 78bef3d7d6e47a24d5df2730f481ad9d4628bd219fd958e81ced55d19c1d0a46
 
 name: flint-firmware
 version: 1.3.202612312050
@@ -572,6 +1388,22 @@ file: flint-system-1.3.202612312050.fpk
 size: 2805818
 sha256: e17de24d94d81194c0da42801945c427daded8a522663b7ae977284333be3474
 
+name: flow
+version: 1.2.0
+arch: x86_64
+description: See ur network breathe
+file: flow-1.2.0.fpk
+size: 2771892
+sha256: 22682d18fe6b15578ce81355d2b90ecda1dd85b6b1eafd31df93acdcecf5dcce
+
+name: fm
+version: 1.2.0
+arch: x86_64
+description: A terminal based file manager
+file: fm-1.2.0.fpk
+size: 4421872
+sha256: de200d5b933a3fb2af700793fcc9c91dc1945e51034c4169881b04e5d74cf552
+
 name: fnm
 version: 1.39.0
 arch: x86_64
@@ -588,6 +1420,22 @@ file: fonts-jetbrains-mono-2.304.fpk
 size: 668186
 sha256: 4d8c3d4a386ed5b64b28cced1f0f8204213b81d497d6fa20780a353b307311a1
 
+name: fortio
+version: 1.77.0
+arch: x86_64
+description: Fortio load testing library, command line tool, advanced echo server and web UI in go
+file: fortio-1.77.0.fpk
+size: 7130142
+sha256: 4d16a6ad851bd0792b21a5b892d5ba3dc23b237ceda837f164b5b86b71dd0f81
+
+name: fq
+version: 0.18.0
+arch: x86_64
+description: Fq - jq for binary formats. Tool, language and decoders for working with binary formats
+file: fq-0.18.0.fpk
+size: 4695625
+sha256: 43c036d62e64f150c841316d69e17539a7bb94b6d1bac96b5a5e1f4c95922ae0
+
 name: freeze
 version: 0.2.2
 arch: x86_64
@@ -596,6 +1444,14 @@ file: freeze-0.2.2.fpk
 size: 5454947
 sha256: 2aa0d6d1bea972692a957cef97f90f2de22df0fc9c139b17216051149fce8008
 
+name: fresh
+version: 0.5.13
+arch: x86_64
+description: A lightweight, fast terminal-based text editor with LSP support and TypeScript plugins
+file: fresh-0.5.13.fpk
+size: 25289111
+sha256: 2875833976a6350642a320aab8aef4372ab90353a2aec6ef83bb14fe3acda899
+
 name: fselect
 version: 0.10.5
 arch: x86_64
@@ -603,6 +1459,30 @@ description: Find files with SQL-like queries
 file: fselect-0.10.5.fpk
 size: 2996145
 sha256: 01b42242af7abf6e4656dfd7c771df44553e9b5274ddd0c06702b5cbb8b4698d
+
+name: fstool
+version: 0.6.2
+arch: x86_64
+description: Build disk images and filesystems (ext2/3/4, MBR, GPT) from a directory tree and TOML
+file: fstool-0.6.2.fpk
+size: 5812192
+sha256: 93004f7535818ce73727ff0b396c5eeedad754ace37af42b71fd53400ee74259
+
+name: funzzy
+version: 2.0.1
+arch: x86_64
+description: A lightweight blazingly fast file watcher
+file: funzzy-2.0.1.fpk
+size: 4385466
+sha256: 8c4afe08a6be4af2eace5483ba1ca786979fce23c8d39ef0a45627810463865c
+
+name: fw
+version: 2.22.0
+arch: x86_64
+description: Faster workspace management
+file: fw-2.22.0.fpk
+size: 6379960
+sha256: 5e7366467e88f5da6c1a6bf441f9ed59dc0722c7bad3ac9214287de1caf2b93c
 
 name: fx
 version: 40.0.2
@@ -620,6 +1500,30 @@ file: fzf-0.75.0.fpk
 size: 1959160
 sha256: c6fcb21f518384166e2229f6d3919a4e4916621c5dd65f530ef3f7da5d972ad2
 
+name: gal
+version: 1.2.1
+arch: x86_64
+description: Gal - generate authors file from git log
+file: gal-1.2.1.fpk
+size: 1122134
+sha256: e25d9b1a2dc18ee2681184dbb27c3bf65991295aa1aa2df24fd67e7ef945b098
+
+name: gama
+version: 1.2.1
+arch: x86_64
+description: Manage your GitHub Actions from Terminal with great UI
+file: gama-1.2.1.fpk
+size: 3732714
+sha256: 16874ced56d056d9e84b2edfe0b3cd0c595e23e1b9109a64bd23236059ba54a6
+
+name: gaze
+version: 1.2.1
+arch: x86_64
+description: Executes commands for you
+file: gaze-1.2.1.fpk
+size: 1601733
+sha256: dcbfee85cf1ae56f418dbb36e643bb577ef4143b747b3e6674cd96d536ae7c18
+
 name: gdu
 version: 6.0.0
 arch: x86_64
@@ -627,6 +1531,14 @@ description: Fast disk usage analyzer
 file: gdu-6.0.0.fpk
 size: 7801391
 sha256: 16534396d8bb0d41690b856e8ecfd9121ecd6e32ffda994c804b324582e47780
+
+name: geek-life
+version: 0.1.3
+arch: x86_64
+description: The Todo List / Task Manager for Geeks in command line
+file: geek-life-0.1.3.fpk
+size: 2837447
+sha256: 1fa970cc1c4180a93438682a6112bdab46cf8e3c745d646292ed447bc29a5060
 
 name: genact
 version: 1.6.0
@@ -636,6 +1548,30 @@ file: genact-1.6.0.fpk
 size: 2039015
 sha256: fcb5c33cc0ba6d8d28565fe331210c99b39e49f319393319d6d05b173a383728
 
+name: gfold
+version: 2026.12.1
+arch: x86_64
+description: CLI tool to help keep track of your Git repositories
+file: gfold-2026.12.1.fpk
+size: 1155875
+sha256: 2bb7fa34d55ec95dbafff0f9c6729c3ccd514c3d6df0cb16adbe6ed7b9ecab94
+
+name: ggc
+version: 8.7.8
+arch: x86_64
+description: A modern Git CLI tool with both traditional command-line and interactive
+file: ggc-8.7.8.fpk
+size: 2090930
+sha256: f1d6c33454774842160d9147258da7b043420c09af23327742686aa4882d6fe5
+
+name: ggh
+version: 0.1.5
+arch: x86_64
+description: Recall your SSH sessions (also search your SSH config file)
+file: ggh-0.1.5.fpk
+size: 1503324
+sha256: d3cad3ecfb3ffc3c608b79916e1a05556161afa0eb9f3961ea20ed622fcc7372
+
 name: gh
 version: 2.108.0
 arch: x86_64
@@ -644,6 +1580,30 @@ file: gh-2.108.0.fpk
 size: 14894959
 sha256: 6c3f035e0fecc3255ee8d29638e38c192a44f5c3bdea9a1d8a23687ed00c8736
 
+name: gh-dash
+version: 4.28.1
+arch: x86_64
+description: A rich terminal UI for GitHub that doesn't break your flow
+file: gh-dash-4.28.1.fpk
+size: 8553643
+sha256: f539d1ce1858fb91bfe091c971220c4e332b6011e97b22a88fff26cd5598d601
+
+name: gh-i
+version: 0.0.10
+arch: x86_64
+description: Search your github issues interactively
+file: gh-i-0.0.10.fpk
+size: 3940703
+sha256: 0fbbeb540d5ac46d2d434028c056c5d2d95fb86728c3a9930ede98b0a42f32d7
+
+name: ghorg
+version: 1.11.21
+arch: x86_64
+description: Quickly clone or backup massive amounts of org/users repositories into one directory
+file: ghorg-1.11.21.fpk
+size: 7023498
+sha256: 8e2ff7969183e8533945fa28757eb252cf7fa3682b4d6c1f8be2f0f8bc0ffa76
+
 name: ghq
 version: 1.12.0
 arch: x86_64
@@ -651,6 +1611,38 @@ description: Keeps your git clones in order
 file: ghq-1.12.0.fpk
 size: 4310675
 sha256: 109c5c2a8fdb6d274d5157144363c36b76cc227407432a406c62401357e7d5f3
+
+name: ghz
+version: 0.121.0
+arch: x86_64
+description: Simple gRPC benchmarking and load testing tool
+file: ghz-0.121.0.fpk
+size: 9211534
+sha256: 6043d12fb5aef2afff195201f16ec7eab01cbcafacb0922da8136d334808cac3
+
+name: gibo
+version: 3.0.23
+arch: x86_64
+description: Easy access to gitignore boilerplates
+file: gibo-3.0.23.fpk
+size: 3810496
+sha256: 73d8812d7c473afc8997a54230518a5cff7676a775bafa0197729e7e149fe4bb
+
+name: gifski
+version: 1.34.0
+arch: x86_64
+description: Pngquant-based GIF maker for nice-looking animGIFs
+file: gifski-1.34.0.fpk
+size: 790025
+sha256: 5aca145026896f58995983f209b9e1566598dd6a9545f7a2f86e83b1c6fd5219
+
+name: gifwrap
+version: 0.0.7
+arch: x86_64
+description: GIFs in your terminal
+file: gifwrap-0.0.7.fpk
+size: 3530816
+sha256: 9d300c6d298fe38d0edc206e46c70c58aacbf287ed75e76a3bbddaf8053fbafc
 
 name: git
 version: 2.55.0
@@ -669,6 +1661,30 @@ file: git-absorb-0.9.0.fpk
 size: 960671
 sha256: e180f55a0f10061efbc6408c0e5a908594fb8605b443af02413113fb52bb7d1d
 
+name: git-backup
+version: 1.7.0
+arch: x86_64
+description: Backup all your github & gitlab repositories
+file: git-backup-1.7.0.fpk
+size: 6039932
+sha256: 198bda5534f272c4d4a4d4b8a836f8749bbf05207749ff3fc5ad6d447989594f
+
+name: git-branchless
+version: 0.11.1
+arch: x86_64
+description: Branchless workflow for Git
+file: git-branchless-0.11.1.fpk
+size: 7211253
+sha256: 51d19617d03d236959aa940e4d17e0683f9372bcffca794a4e53d607be47d49b
+
+name: git-bug
+version: 0.12.0
+arch: x86_64
+description: Distributed, offline-first bug tracker integrated in git
+file: git-bug-0.12.0.fpk
+size: 9127871
+sha256: f03117e8eeca47e24acd76df46692fba46f8e5f0766882dcad7d60e7d9b56ce2
+
 name: git-cliff
 version: 2.14.2
 arch: x86_64
@@ -676,6 +1692,94 @@ description: Changelogs from git history
 file: git-cliff-2.14.2.fpk
 size: 6248542
 sha256: 33680e639ebc16b22bf5a2086654b57b71e8bb506a16f964d75a49186cf150af
+
+name: git-cow
+version: 0.7.1
+arch: x86_64
+description: Git worktrees that share files with a template through copy-on-write clones (APFS, XFS
+file: git-cow-0.7.1.fpk
+size: 396967
+sha256: 4fb3f43132f69861c0208266a446476e9ea8d2c749fbf3c7de8351b830f2fdbf
+
+name: git-credential-oauth
+version: 0.19.0
+arch: x86_64
+description: A Git credential helper that securely authenticates to GitHub, GitLab and BitBucket using
+file: git-credential-oauth-0.19.0.fpk
+size: 2898251
+sha256: cfc5bde0f8e288a6267a8adda0145df44549eeea2a82bc5f7c1f9ea2cdee919a
+
+name: git-graph
+version: 0.10.0
+arch: x86_64
+description: Command line tool to show clear git graphs arranged for your branching model
+file: git-graph-0.10.0.fpk
+size: 1344875
+sha256: 65e1a3a8c765263b48d8b68d422bccaa538e446cb2de577295a853fe81e9700d
+
+name: git-ignore
+version: 1.4.0
+arch: x86_64
+description: Quickly and easily fetch .gitignore templates from www.gitignore.io
+file: git-ignore-1.4.0.fpk
+size: 1671450
+sha256: 104eec91fd1f566b23e70b978b0a34cfa5332eca90cde288e0e8e9ed094c6322
+
+name: git-interactive-rebase-tool
+version: 2.4.1
+arch: x86_64
+description: Full feature terminal based sequence editor for git interactive rebase
+file: git-interactive-rebase-tool-2.4.1.fpk
+size: 907973
+sha256: 1ee75c38d0b09f9e212d7de0ae793d7176a4d4179080f408ba80ff032d83867d
+
+name: git-lfs
+version: 3.8.1
+arch: x86_64
+description: Git extension for versioning large files
+file: git-lfs-3.8.1.fpk
+size: 5375495
+sha256: 15f43d11e1fa86fd6a37cfc9ffc6f65207164ef3538e22a6ea16361d0ade570c
+
+name: git-sizer
+version: 1.6.0
+arch: x86_64
+description: Compute various size metrics for a Git repository, flagging those that might cause
+file: git-sizer-1.6.0.fpk
+size: 1423872
+sha256: 7d1844886a4bb4cd4567ba02ec416645ba065c2772d529fadc4896392402d5c7
+
+name: git-stack
+version: 0.10.20
+arch: x86_64
+description: Stacked branch management for Git
+file: git-stack-0.10.20.fpk
+size: 1896635
+sha256: 4064f779b0aeaa1529e8fdc6fb1a38bbed83bac154b16655caf6e8f1622d8916
+
+name: git-sync
+version: 0.22.1
+arch: x86_64
+description: A simple tool to backup and sync your git repositories
+file: git-sync-0.22.1.fpk
+size: 7640923
+sha256: b73dae4ab33dd0cb41c777d59bac75d27a57d80bfc022f7ffff3b133e64b735d
+
+name: git-town
+version: 24.3.0
+arch: x86_64
+description: Git branches made easy
+file: git-town-24.3.0.fpk
+size: 7681867
+sha256: 34a11f2ab66b589edf8a47472c5eb4c4639c891984e2ba5ab8537d87e9bc0c4f
+
+name: git-wt
+version: 0.30.0
+arch: x86_64
+description: A Git subcommand that makes `git worktree` simple
+file: git-wt-0.30.0.fpk
+size: 2405698
+sha256: 068c5103914ada913837c30adfd280a4f49b8066130a2ac13d0619f0813afeef
 
 name: gitleaks
 version: 8.30.1
@@ -685,6 +1789,54 @@ file: gitleaks-8.30.1.fpk
 size: 6561255
 sha256: 88d80ab146e1365ba71ceb50ceb3c23e2bea7fc63d3577fd6f53fc441465182b
 
+name: gitmal
+version: 1.0.2
+arch: x86_64
+description: A static page generator for repos
+file: gitmal-1.0.2.fpk
+size: 5328360
+sha256: a46fecf5629dfb63855447696e484d8b18edea537c827f689e006f649a7140ec
+
+name: gitmux
+version: 0.11.5
+arch: x86_64
+description: Git in your tmux status bar
+file: gitmux-0.11.5.fpk
+size: 1286048
+sha256: f5766ab0847c2da5b700dd1436d2736d8a0d446df636d6eb972241134fa95c13
+
+name: gitql
+version: 2.3.1
+arch: x86_64
+description: A git query language
+file: gitql-2.3.1.fpk
+size: 4989896
+sha256: 89ac87e1b8c8d84477e7c4e5f3dbc2aff5ba568064a76caf1d98d53c533c34cb
+
+name: gittuf
+version: 0.19.0
+arch: x86_64
+description: A security layer for Git repositories
+file: gittuf-0.19.0.fpk
+size: 15676377
+sha256: 4b9e9245c575033687807c2cf9b324ab1a55bae4ef4c77ab753612712a4cde2b
+
+name: gitty
+version: 0.7.0
+arch: x86_64
+description: Contextual information about your git projects, right on the command-line
+file: gitty-0.7.0.fpk
+size: 3417112
+sha256: 69f53c8a155bca4a2dbd3f06e5849557c43e0ed2b547ad770b75002379fc5bf2
+
+name: gitu
+version: 0.44.0
+arch: x86_64
+description: A git client inspired by Magit
+file: gitu-0.44.0.fpk
+size: 6521139
+sha256: 541fe30fdc82ec8cb7a94a705faabf9f533ec1c738f5b0d1b0948d8f45ec6875
+
 name: gitui
 version: 0.28.1
 arch: x86_64
@@ -692,6 +1844,22 @@ description: Fast terminal interface for git
 file: gitui-0.28.1.fpk
 size: 6624386
 sha256: 4d6091a6ea9fe0e2cec0eb3423d2d5519891ef88ae2bf758c52e641dd908c74a
+
+name: glider
+version: 0.16.4
+arch: x86_64
+description: Glider is a forward proxy with multiple protocols support, and also a dns/dhcp server
+file: glider-0.16.4.fpk
+size: 3508865
+sha256: 2081b881db90660f47a2930e84ceee382b95a2a29e944236922892e2235298da
+
+name: globalping-cli
+version: 1.7.0
+arch: x86_64
+description: A simple CLI tool to run networking commands remotely from hundreds of globally
+file: globalping-cli-1.7.0.fpk
+size: 4140998
+sha256: 8a1514fb6a04760b04440996c90b8cb62ad0ee61404be41ca5abd6056bbf1cee
 
 name: glow
 version: 3.1.1
@@ -701,6 +1869,142 @@ file: glow-3.1.1.fpk
 size: 8264318
 sha256: d59b7ad8d85c251f4f502b382826370d2bb52f86ab7deb33bdacb129515bf156
 
+name: gmailctl
+version: 0.13.0
+arch: x86_64
+description: Declarative configuration for Gmail filters
+file: gmailctl-0.13.0.fpk
+size: 7195059
+sha256: 419d414100c44e32f33edcedab757a6a9202c52c2ecf5dc16d9985bf6b7410c9
+
+name: go-find-duplicates
+version: 1.8.0
+arch: x86_64
+description: Find duplicate files (photos, videos, music, documents) on your computer, portable hard
+file: go-find-duplicates-1.8.0.fpk
+size: 1223160
+sha256: 0f8515e9601516a2002b9d7c8341bd9f4aeeb805e63fa9bbb7ee82fa4c105803
+
+name: go-jsonschema
+version: 0.24.1
+arch: x86_64
+description: A tool to generate Go data types from JSON Schema definitions
+file: go-jsonschema-0.24.1.fpk
+size: 4189760
+sha256: 6b6baef2d99edab6f0e9084287c9e5e3e91ac627bacaeace54ff84f6393308a5
+
+name: go-qo
+version: 1.0.1
+arch: x86_64
+description: Qo is an interactive TUI tool to query JSON and CSV using SQL
+file: go-qo-1.0.1.fpk
+size: 4432211
+sha256: 098a032114050f7e8856d59445910ab8b9b4aca4224c86a8f4df09c3e69b61e5
+
+name: go-swagger
+version: 0.39.0
+arch: x86_64
+description: Swagger 2.0 implementation for go
+file: go-swagger-0.39.0.fpk
+size: 10136412
+sha256: 5d0d2995757de80434a628b66293264b1a92320324e1c40c93ca62f9c6cdbe05
+
+name: go-toml
+version: 2.4.3
+arch: x86_64
+description: Go library for the TOML file format
+file: go-toml-2.4.3.fpk
+size: 3147832
+sha256: ceeb553e1432fe886540a7803ab179f4889b585fe8ae1a9bb037d2f62f6b512a
+
+name: go2rtc
+version: 1.11.0
+arch: x86_64
+description: Ultimate camera streaming application and universal low-latency media gateway
+file: go2rtc-1.11.0.fpk
+size: 7912112
+sha256: e66199c32bab72bce94d271f623409a867e37e85b1c703bcbd92ee8ab7f20ae0
+
+name: gobuster
+version: 3.8.2
+arch: x86_64
+description: Directory/File, DNS and VHost busting tool written in Go
+file: gobuster-3.8.2.fpk
+size: 3849899
+sha256: 1c5ff5e3bacbff6fb008ce7b493cf2079f4c9080706dc2a52a97eb3f15d49b98
+
+name: gocheat
+version: 0.1.1
+arch: x86_64
+description: A beautiful customizable TUI Cheatsheet for keybindings,hotkeys and more in the terminal
+file: gocheat-0.1.1.fpk
+size: 1593808
+sha256: d208cd40b087bceff3365561c2b6f05e2094e779b124be3100e835345a23bf78
+
+name: gocloc
+version: 0.7.1
+arch: x86_64
+description: A little fast cloc(Count Lines Of Code)
+file: gocloc-0.7.1.fpk
+size: 3390302
+sha256: d481ea244b41470419b9ab6376abab01f9c5aa17a4dc4347066bdbf29eec26ea
+
+name: gocryptfs
+version: 2.7.0
+arch: x86_64
+description: Encrypted overlay filesystem written in Go
+file: gocryptfs-2.7.0.fpk
+size: 2215464
+sha256: f98448c4a1428fc03d582222c82be61cdd238599cee6a849f2f6c920a5b8ebc6
+
+name: godotenv
+version: 1.5.1
+arch: x86_64
+description: A Go port of Ruby's dotenv library (Loads environment variables from .env files)
+file: godotenv-1.5.1.fpk
+size: 1020647
+sha256: 38953cd34ed9e28cd8546e5b964e9f98668e66143f70e3db6d5438bd90f1114e
+
+name: gogs
+version: 0.14.4
+arch: x86_64
+description: The painless way to host your own Git service
+file: gogs-0.14.4.fpk
+size: 28614608
+sha256: b8a8cb1269c41cb34e5795aa633d0ef5d94d3b00bf6c0ab44cb9359589fc6727
+
+name: gojq
+version: 0.12.21
+arch: x86_64
+description: Pure Go implementation of jq
+file: gojq-0.12.21.fpk
+size: 2281419
+sha256: 0b68c9059d10b83c61492b00b562f01f4dd953ce2fed83f424f1c4553a6b2f0e
+
+name: golazo
+version: 0.33.0
+arch: x86_64
+description: The beautiful game in your terminal. Minimal TUI app to keep up with live & recent
+file: golazo-0.33.0.fpk
+size: 4595240
+sha256: 10ce4b490de62c0b17f25d059c112105af92a46b4fa68068693de1cd2e19a269
+
+name: gonic
+version: 0.23.0
+arch: x86_64
+description: Music streaming server / free-software subsonic server API implementation
+file: gonic-0.23.0.fpk
+size: 10754330
+sha256: 3d07f8d281725734d29804efab7d0e2206222c2e6f6b5ca56e63d0f6f02787a9
+
+name: goose
+version: 3.30.2
+arch: x86_64
+description: Database migrations in SQL
+file: goose-3.30.2.fpk
+size: 14780154
+sha256: 57f1a07c2569b4291a8276dfe36e15c37637541baab9d5c0c5fb514605287a12
+
 name: gopass
 version: 1.18.3
 arch: x86_64
@@ -708,6 +2012,46 @@ description: Password manager for teams, compatible with pass
 file: gopass-1.18.3.fpk
 size: 10545429
 sha256: 05170be2a6f640cbb99cbf25ca8fdf1396fb5dc811f50138e4c7f2d547c6a33a
+
+name: goread
+version: 1.7.3
+arch: x86_64
+description: Beautiful program to read your RSS/Atom feeds right in the terminal
+file: goread-1.7.3.fpk
+size: 7589481
+sha256: f7be74b19f625bca2846e1bf4b8dce6a481fab1f7e0191edc6a232d3bae387c4
+
+name: goreman
+version: 0.3.19
+arch: x86_64
+description: Foreman clone written in go language
+file: goreman-0.3.19.fpk
+size: 2602751
+sha256: e0950c1931cea49d4c7c94bb67784f26e1c79eea7bd7037852a23f28c2710408
+
+name: gossa
+version: 1.1.2
+arch: x86_64
+description: A fast and simple multimedia fileserver
+file: gossa-1.1.2.fpk
+size: 3575204
+sha256: d1b4de9cf1b36bbbe2bcc746355245256d028920fbd629c4d0e13ce8e823b022
+
+name: gotify
+version: 2.4.0
+arch: x86_64
+description: A command line interface for pushing messages to gotify/server
+file: gotify-2.4.0.fpk
+size: 4661718
+sha256: 8e44d831eaf20f7d7d1ecf77e5d01599fcf063a43af5d6a829a31a16f8247df5
+
+name: goto
+version: 1.8.0
+arch: x86_64
+description: Easy to use terminal SSH manager with advanced features. Binaries included
+file: goto-1.8.0.fpk
+size: 3901473
+sha256: 13bd61662f00bb431a5072d6e4ca6caf7a798727b569dec42941cb226dcbad19
 
 name: gotop
 version: 4.2.0
@@ -725,6 +2069,14 @@ file: gping-1.21.0.fpk
 size: 1509963
 sha256: e434eb75cce29673a2ad92d5e01468bf9f92a90bd55b03663f221747cda55225
 
+name: graf
+version: 1.1.4
+arch: x86_64
+description: Terminal-based force-directed graph visualizer for markdown wikilinks
+file: graf-1.1.4.fpk
+size: 1807771
+sha256: 113372a8075789294e1139597d2601973de9e08f4ed5c2629043091f2e35f7d8
+
 name: grex
 version: 1.4.6
 arch: x86_64
@@ -740,6 +2092,14 @@ description: Makes JSON greppable
 file: gron-0.7.1.fpk
 size: 2751265
 sha256: 55234192be754a40e8d128a91e36bb984edf00d21d8a1a7ab0ab20ba647e1891
+
+name: grpcui
+version: 1.5.4
+arch: x86_64
+description: An interactive web UI for gRPC, along the lines of postman
+file: grpcui-1.5.4.fpk
+size: 10503039
+sha256: a5b446629e618372263aedea4725495e49fc0bd3448a080b19d4a7fff0d5b9b1
 
 name: grpcurl
 version: 1.9.4
@@ -758,6 +2118,22 @@ file: gtk3-runtime-3.24.41-1.fpk
 size: 42628283
 sha256: 4cb4fb97d85c048c43ab68c0951ad656c53e3138c92f423070ae978bc046c472
 
+name: gtree
+version: 1.14.10
+arch: x86_64
+description: Easily output ASCII tree from Go program or Markdown unordered list . There's also CLI
+file: gtree-1.14.10.fpk
+size: 2079777
+sha256: 4e274eb6b6efd75375836229877cc8eb4d2f1ddfd18b3c8071296256d8c46c6b
+
+name: guesswidth
+version: 0.7.0
+arch: x86_64
+description: Guess the width (fwf) output without delimiters in commands that output to the terminal
+file: guesswidth-0.7.0.fpk
+size: 1200769
+sha256: 77c478f61b2057cc406d5e1948bb549ce0bed5f97cecad9977e86c041508d7f5
+
 name: gum
 version: 2.0.2
 arch: x86_64
@@ -765,6 +2141,14 @@ description: Good-looking prompts and menus for shell scripts
 file: gum-2.0.2.fpk
 size: 4689830
 sha256: f1ef309bf84710cc36f95d5605fa6138448797dc71ddaf45a282100e1158eec3
+
+name: gut
+version: 0.3.3
+arch: x86_64
+description: A beginner friendly CLI for git
+file: gut-0.3.3.fpk
+size: 6252242
+sha256: dbae700afc42643f2d9a5f1b78f281bc6734020686b027bd2554072754c83389
 
 name: hck
 version: 0.11.6
@@ -774,6 +2158,30 @@ file: hck-0.11.6.fpk
 size: 1243811
 sha256: 3df657993d1fa3ca6fb20f2bc05eb249061029c40f7eaea86576695fae6ed6ca
 
+name: hcloud
+version: 1.72.1
+arch: x86_64
+description: A command-line interface for Hetzner Cloud
+file: hcloud-1.72.1.fpk
+size: 7329832
+sha256: 4f2881fa5b110095b8006af1f2c84cd606aa3d749e07a86ef6b2ba19d5edfc53
+
+name: headscale
+version: 0.29.9
+arch: x86_64
+description: An open source, self-hosted implementation of the Tailscale control server
+file: headscale-0.29.9.fpk
+size: 19568218
+sha256: ff1945c30a770d27eea24c028b5a15c77a8777512261c9d088e4ead7d6a85998
+
+name: heatseeker
+version: 1.11.0
+arch: x86_64
+description: A fast, robust, and portable fuzzy finder
+file: heatseeker-1.11.0.fpk
+size: 521942
+sha256: edf72cd113d280fd86b8f4c61b89fa06c66c631306ecab90177e9ff36d02cd0b
+
 name: heh
 version: 0.6.3
 arch: x86_64
@@ -781,6 +2189,22 @@ description: Hex editor
 file: heh-0.6.3.fpk
 size: 637012
 sha256: ea012efc2b1d134368c82cf469d7eda3cf471d5756111a553fa8c088258d7080
+
+name: helm
+version: 4.3.3
+arch: x86_64
+description: The Kubernetes Package Manager
+file: helm-4.3.3.fpk
+size: 20306633
+sha256: 8e2e955d6fb792876f30c4b2d5315af0409ff155e3a47c089cbfb0dde2bfc69c
+
+name: hexdino
+version: 0.1.3
+arch: x86_64
+description: A hex editor with vim like keybindings written in Rust
+file: hexdino-0.1.3.fpk
+size: 535850
+sha256: 6ded144bb430a63dec097f926653a667132fd1c22d27a9185267faca0ba9b8c8
 
 name: hexyl
 version: 0.17.0
@@ -798,6 +2222,46 @@ file: hey-0.1.5.fpk
 size: 3379324
 sha256: 2d7b97893ffdb26c81e6a1d9f5da0f8a190504d77c19b30dd62f94bfb40151b9
 
+name: hgrep
+version: 0.3.9
+arch: x86_64
+description: Hgrep is a grep tool with human-friendly search output. This is similar to `-C`
+file: hgrep-0.3.9.fpk
+size: 4204837
+sha256: 0913ff0861d4f8439325d214189b03cc5dcb652c18153369e31d528bd9158ada
+
+name: hickory-util
+version: 0.26.4
+arch: x86_64
+description: Utilities that complement Hickory DNS
+file: hickory-util-0.26.4.fpk
+size: 4687323
+sha256: 33981463eba8ea9abeaea3c1f7ab6b39581895f8d15f089e562cf1ade3202904
+
+name: himalaya
+version: 3.0.0
+arch: x86_64
+description: CLI to manage emails
+file: himalaya-3.0.0.fpk
+size: 8582435
+sha256: 18170499d07c5d1fb783a7a7b9def012abadc577e8818c415ebc8e07a215abb5
+
+name: hostctl
+version: 1.1.4
+arch: x86_64
+description: Your dev tool to manage /etc/hosts like a pro!
+file: hostctl-1.1.4.fpk
+size: 4146571
+sha256: c3c3ae0b33f72dc371a1248397484623d4fd194ecfd613354595e0e79eadf014
+
+name: hours
+version: 0.6.0
+arch: x86_64
+description: A no-frills time tracking toolkit for command line nerds
+file: hours-0.6.0.fpk
+size: 3829470
+sha256: 770ff882d68d3ff0c1a4463ac5d9c221eee0fd63cfd56b018d541520b756c64d
+
 name: htmlq
 version: 0.4.0
 arch: x86_64
@@ -813,6 +2277,22 @@ description: Interactive process viewer
 file: htop-3.5.3.fpk
 size: 265815
 sha256: 79574301db711a70d85dd0a049fc8e60b9fbcc429a9395a8d4f8f811502c8f3e
+
+name: httplab
+version: 0.4.2
+arch: x86_64
+description: The interactive web server
+file: httplab-0.4.2.fpk
+size: 2802375
+sha256: 3eb0cea5472934d25903a6c1cefac307fddbe543832336ce1c9ef892c4d2633a
+
+name: httpstat
+version: 1.3.0
+arch: x86_64
+description: It's like curl -v, with colours
+file: httpstat-1.3.0.fpk
+size: 2577889
+sha256: 22b05eaf35d04cee8e79dd0c770a745d57b94ae6f692f7120e64fe244fb8f444
 
 name: hugo
 version: 0.173.2
@@ -846,6 +2326,70 @@ file: hyperfine-2.0.0.fpk
 size: 681799
 sha256: cfefd7f2706e5c6f4e6386d6c4185a25ce868a396db7e20c2cfaf252ba12e961
 
+name: imgcat
+version: 1.0.23
+arch: x86_64
+description: Display images and gifs in your terminal
+file: imgcat-1.0.23.fpk
+size: 1296062
+sha256: 25736699dfbc6216204bc6debecd73e94bb32f8f88d078fb12f252f06e65811a
+
+name: immich-go
+version: 1.21.3
+arch: x86_64
+description: An alternative to the immich-CLI command that doesn't depend on nodejs installation. It
+file: immich-go-1.21.3.fpk
+size: 3436328
+sha256: fe44b77b19c11539cfaf28ddba68a203785cddb13dc84ccc3c004061c3d6043f
+
+name: inferno
+version: 0.12.8
+arch: x86_64
+description: Rust port of the FlameGraph performance profiling tool suite
+file: inferno-0.12.8.fpk
+size: 5814469
+sha256: bf6f352fa06ce3a9b427d637ddbb24acb1fe6ec74df07a5e45e8405a5a2c1921
+
+name: interactsh
+version: 1.4.1
+arch: x86_64
+description: An OOB interaction gathering server and client library
+file: interactsh-1.4.1.fpk
+size: 9427725
+sha256: 3f628dee9f6373b97647fd211df01c8ab3586f6e6c5a7c8dfc329edfa252a8dc
+
+name: invidtui
+version: 0.4.6
+arch: x86_64
+description: A TUI based Invidious client
+file: invidtui-0.4.6.fpk
+size: 4310641
+sha256: 2a618647496878b53a54a2e8e6378b0d6eb264902d217e95a6fbba1bcbdbd985
+
+name: invoice
+version: 0.1.0
+arch: x86_64
+description: Command line invoice generator
+file: invoice-0.1.0.fpk
+size: 4041395
+sha256: d413b1d7d5d5aa7499c95a28c548356ba4934980af0a25c48677371ffade4e27
+
+name: ivy
+version: 0.5.8
+arch: x86_64
+description: Ivy, an APL-like calculator
+file: ivy-0.5.8.fpk
+size: 1537402
+sha256: bb74104d805e5d0c3a92f12642fee54bbefe38ebd27a9173390bc42fe4d4d532
+
+name: jaggr
+version: 1.0.1
+arch: x86_64
+description: JSON Aggregation CLI
+file: jaggr-1.0.1.fpk
+size: 1078444
+sha256: 04bd265cf19e76a91094fc1a9e401443a673fdc13a77db170bf5d459f1556d43
+
 name: jaq
 version: 3.3.0
 arch: x86_64
@@ -853,6 +2397,54 @@ description: Fast jq clone
 file: jaq-3.3.0.fpk
 size: 2169325
 sha256: d82972f9f97c3ec0d338590382631eb9c0853b1fc2b1fbebef241683ae7359ef
+
+name: jd
+version: 2.5.1
+arch: x86_64
+description: Diff and patch for JSON
+file: jd-2.5.1.fpk
+size: 1679147
+sha256: 70255acfbeed55757fd7da8803aff7ddbedbf30825783c4066d13b41de1d848f
+
+name: jf
+version: 1.0.0
+arch: x86_64
+description: A small utility to safely format and print JSON objects in the commandline
+file: jf-1.0.0.fpk
+size: 351726
+sha256: 632d119fa80478a488661a0839bac96c3541ba6de271469eeab4b4583457b662
+
+name: jid
+version: 1.1.3
+arch: x86_64
+description: Json incremental digger
+file: jid-1.1.3.fpk
+size: 1577838
+sha256: f9b0b7449493c83042df2dc72c82b50dded6586f5cce32086cc4cd14f38666aa
+
+name: jira-cli
+version: 1.8.0
+arch: x86_64
+description: Feature-rich interactive Jira command line
+file: jira-cli-1.8.0.fpk
+size: 9099325
+sha256: 37f21b24081fa88aa3bb7ffc343d28b5eb4b5a267ca9f36378d905e561f67564
+
+name: jjui
+version: 0.10.14
+arch: x86_64
+description: Jjui is a TUI designed for interacting with the Jujutsu version control system
+file: jjui-0.10.14.fpk
+size: 4910589
+sha256: 2b672c0bfaef87bc058fb27fc35d1cdeaad3302480719934c61477fc37e8ab9d
+
+name: jnv
+version: 0.7.1
+arch: x86_64
+description: JSON navigator and interactive filter leveraging jq
+file: jnv-0.7.1.fpk
+size: 2073971
+sha256: 86bd6fc0590d8b7900b52ae3cb9d688ee5127dd51ad3138e0e40dadceaffa71e
 
 name: jq
 version: 1.8.2
@@ -862,6 +2454,14 @@ file: jq-1.8.2.fpk
 size: 348663
 sha256: df31c9833c7e140c23d867c9c30564da653391b91a9a3910e973a10d299333ff
 
+name: jql
+version: 9.0.6
+arch: x86_64
+description: Jql - JSON Query Language - is a fast and simple command-line tool to manipulate JSON data
+file: jql-9.0.6.fpk
+size: 761707
+sha256: 78e188e3f23023a5e78bc0be5f49580e816ac530c74fcc71a8b479807569180c
+
 name: jqp
 version: 0.9.0
 arch: x86_64
@@ -869,6 +2469,38 @@ description: Playground for jq in the terminal
 file: jqp-0.9.0.fpk
 size: 4956512
 sha256: 5969e6ac4c45c51e6077d96bdf49aa6363a6d3f8b1c0228f40079d4926384585
+
+name: json-diff-ng
+version: 0.6.0
+arch: x86_64
+description: A JSON diff library, featuring deep-sorting and key exclusion by regex. CLI is included
+file: json-diff-ng-0.6.0.fpk
+size: 1064988
+sha256: a9fa2f49f7e443d725b246151be123a2f657271e2695d7eddd30ef98999fd9a8
+
+name: json-schema-sort
+version: 0.1.0
+arch: x86_64
+description: Deterministic, schema-aware sorting for JSON Schema files
+file: json-schema-sort-0.1.0.fpk
+size: 502074
+sha256: 95c45d061778c3dd7220a03b2423c826892e67a33ba2dc53ba6bd42c5760dbb8
+
+name: jsonnet
+version: 0.22.0
+arch: x86_64
+description: Data templating language: makes JSON from short programs
+file: jsonnet-0.22.0.fpk
+size: 3562987
+sha256: 554c299cc645e333e98224ea5d568619171532657cf885c55049f0d274cec7a2
+
+name: jsonschema-cli
+version: 0.68.0
+arch: x86_64
+description: A command line tool for JSON Schema validation
+file: jsonschema-cli-0.68.0.fpk
+size: 7360502
+sha256: 2d4e353723543231abfdff0cdaec54a245722beb9c87741afc908ab1848e52c2
 
 name: jujutsu
 version: 0.48.0
@@ -878,6 +2510,14 @@ file: jujutsu-0.48.0.fpk
 size: 14255981
 sha256: 20c2227548d1a2c08d2f8d9d1bb8400f789f31695e6a6e63c521e8fbd97a9edb
 
+name: jump
+version: 0.69.0
+arch: x86_64
+description: Jump helps you navigate faster by learning your habits
+file: jump-0.69.0.fpk
+size: 1379863
+sha256: 42b8e789952707cb54d1e3e7b81825ac5259f0a90a2ade1cdd7117a688fce799
+
 name: just
 version: 1.60.0
 arch: x86_64
@@ -885,6 +2525,30 @@ description: Command runner: save and run project commands
 file: just-1.60.0.fpk
 size: 2587528
 sha256: 1c50f05c351a8afaef34103a22c3eff04a397c8edbd5455fae12dc5aac4ea717
+
+name: jwt
+version: 6.2.0
+arch: x86_64
+description: A super fast CLI tool to decode and encode JWTs built in Rust
+file: jwt-6.2.0.fpk
+size: 1483140
+sha256: 8e38857c8b06fc6f1a6b91a6ae7c0620aa85f9741c85de684b7652d00def291c
+
+name: k3sup
+version: 0.13.14
+arch: x86_64
+description: Bootstrap K3s over SSH in < 60s
+file: k3sup-0.13.14.fpk
+size: 3826109
+sha256: c8ec7e568eec7ddb46dad74693fd38551f48ff9ec2779b9cc2e80713577ec7fe
+
+name: k6
+version: 2.4.0
+arch: x86_64
+description: A modern load testing tool, using Go and JavaScript
+file: k6-2.4.0.fpk
+size: 16934600
+sha256: 2b1b662d3a2448eeeed3363d454ef0c4f3bc3f1e05391dc714b0c9112cc0d6dc
 
 name: k9s
 version: 0.60.0
@@ -894,6 +2558,22 @@ file: k9s-0.60.0.fpk
 size: 43875761
 sha256: 3f5be7651b91ac8a6076eafb093780d1049f3345eb39f8c98a81086032f8da1a
 
+name: kdash
+version: 2.1.2
+arch: x86_64
+description: A fast and simple dashboard for Kubernetes
+file: kdash-2.1.2.fpk
+size: 6656284
+sha256: 3a6394dce625e202ec7ef42582fc889008ffec40afa74f6c8872b7051cde8192
+
+name: kepubify
+version: 5.1.0
+arch: x86_64
+description: Fast, standalone EPUB to Kobo EPUB conversion tool
+file: kepubify-5.1.0.fpk
+size: 1962123
+sha256: d3459ad49776e8195722b10dc0ebefe0a0537f04b2ab93bb5952a52ea47ddf1b
+
 name: kibi
 version: 0.3.3
 arch: x86_64
@@ -902,6 +2582,14 @@ file: kibi-0.3.3.fpk
 size: 288913
 sha256: 5d0a35cdfa4e6b315c3d830aecc7eadf8d44bf3091cd4d81f3f0a46adef1f0d1
 
+name: klog
+version: 7.2
+arch: x86_64
+description: Command-line tool for time tracking in a human-readable, plain-text file format
+file: klog-7.2.fpk
+size: 4039537
+sha256: 7cd73d4a91e711837aebeaa20181e1733f24c9e5202a5b2fa81fa478dd225abc
+
 name: kmon
 version: 1.7.1
 arch: x86_64
@@ -909,6 +2597,110 @@ description: Kernel module manager and activity monitor
 file: kmon-1.7.1.fpk
 size: 725604
 sha256: 6c82a50fb5c6b533abd30be0e5de9523407bc60835333a55049c6074e12e0972
+
+name: knope
+version: 0.24.1
+arch: x86_64
+description: A command line tool for automating common development tasks
+file: knope-0.24.1.fpk
+size: 6269944
+sha256: 5fbaafe990b75e379c706746f06154c5316d5fe41cb56ff4d6e4b3411a2cb8f3
+
+name: kondo
+version: 0.9.0
+arch: x86_64
+description: Kondo is a filesystem cleaning tool that recursively searches directories
+file: kondo-0.9.0.fpk
+size: 1137502
+sha256: 6d4ec76a57188d053b56012252cc3ffac7d72cb5b46ba2c85ba8ebe3fa79e6a2
+
+name: kopia
+version: 0.23.1
+arch: x86_64
+description: Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups
+file: kopia-0.23.1.fpk
+size: 16904978
+sha256: 198c91e1b81fe4c0a0a535a1eb0166f4b65ef4fa605cc006b5f5f166d867c0c8
+
+name: krabby
+version: 0.3.0
+arch: x86_64
+description: Print pokemon sprites in your terminal
+file: krabby-0.3.0.fpk
+size: 2961103
+sha256: 06f32ad802c22582925631e1ffc1b9e2895668bf9acd44aee21278424ee18586
+
+name: krapslog
+version: 0.6.1
+arch: x86_64
+description: Visualize log files using sparklines
+file: krapslog-0.6.1.fpk
+size: 1088868
+sha256: f218f2960e7d0914c061543314073c356bd25c12d2a3ceb5bf935021adf682eb
+
+name: ktop
+version: 0.8.1
+arch: x86_64
+description: A top-like tool for your Kubernetes cluster metrics
+file: ktop-0.8.1.fpk
+size: 11863110
+sha256: 64be9e15fc20d86a0fe8d98755802f4da65a673ed7c7b800eead5f2d1f53abbe
+
+name: kube-linter
+version: 0.8.3
+arch: x86_64
+description: KubeLinter is a static analysis tool that checks Kubernetes YAML files and Helm charts to
+file: kube-linter-0.8.3.fpk
+size: 16192980
+sha256: e2050e0200b0b9990cdca380c23944b24e7a358a862e3d4a43f14fa7f902f6ce
+
+name: kube-score
+version: 1.20.0
+arch: x86_64
+description: Kubernetes object analysis with recommendations for improved reliability and security
+file: kube-score-1.20.0.fpk
+size: 5541135
+sha256: 29c3742f0f004bd26e30a14653c17d49d46cb1366ae1770182e5ce6f2fa15fab
+
+name: kubeconform
+version: 0.8.0
+arch: x86_64
+description: A FAST Kubernetes manifests validator, with support for Custom Resources
+file: kubeconform-0.8.0.fpk
+size: 3964378
+sha256: d6265e8dcc7c36234a1017285a60cc87022c15e9cdc04c0e2158ac9baa8f4fac
+
+name: kubeseal
+version: 0.41.2
+arch: x86_64
+description: A Kubernetes controller and tool for one-way encrypted Secrets - bitnami/sealed-secrets
+file: kubeseal-0.41.2.fpk
+size: 12072222
+sha256: bfcb83364126d96cb42b487ee450972dca691cc76208534c568850b7080147ff
+
+name: kubie
+version: 0.28.1
+arch: x86_64
+description: A more powerful alternative to kubectx and kubens
+file: kubie-0.28.1.fpk
+size: 2848140
+sha256: a3104dff9e97e5fcc0072961118eaff515467dfaa4d43dd9ebb1b4bfcfc638a3
+
+name: lab
+version: 0.25.1
+arch: x86_64
+description: Lab wraps Git or Hub, making it simple to clone, fork, and interact with repositories on
+file: lab-0.25.1.fpk
+size: 7090651
+sha256: 505141a23bc9cf89758f6600b7991530adce375d73813f495ff4fa8edc296675
+
+name: landrun
+version: 0.2.0
+arch: x86_64
+description: Run any Linux process in a secure, unprivileged sandbox using Landlock. Think firejail
+file: landrun-0.2.0.fpk
+size: 1716251
+sha256: 586e4317f06f32d25bcebd083f7cfd5d6cb0760085412898f78429177b06e9ab
 
 name: lazydocker
 version: 0.25.2
@@ -926,6 +2718,14 @@ file: lazygit-0.69.0.fpk
 size: 8108168
 sha256: 6609d9c7cba54990c22ad187aa98b55ecdc469b3f6edd1109d57764e97984216
 
+name: lazyjira
+version: 2.19.2
+arch: x86_64
+description: Lazygit but for Jira
+file: lazyjira-2.19.2.fpk
+size: 6837019
+sha256: 47ca95d797a28b7acea0372f5ac96be83b45610e0880b631e2d5af28d0c61691
+
 name: lazysql
 version: 0.7.0
 arch: x86_64
@@ -934,6 +2734,62 @@ file: lazysql-0.7.0.fpk
 size: 8895827
 sha256: 71294a0f796f1883294259ac40867ff4b9b029af94a242d70c486b7d4e023f07
 
+name: lazyssh
+version: 0.3.0
+arch: x86_64
+description: A terminal-based SSH manager inspired by lazydocker and k9s - Written in go
+file: lazyssh-0.3.0.fpk
+size: 2797540
+sha256: 78b7c0333c4720d182a525c5ec790f69668297fbad477a78184127c4b7668bcf
+
+name: lazyworktree
+version: 1.55.0
+arch: x86_64
+description: Easy Git worktree management CLI and TUI for the terminal
+file: lazyworktree-1.55.0.fpk
+size: 5854991
+sha256: a72b4a212ad7bf386b6f8b09c65823eecbd166a1e388723a8365139cec445cfc
+
+name: leakguard
+version: 1.0.1
+arch: x86_64
+description: Fast, zero-dependency redaction of secrets and PII (emails, credit cards, IPs, JWTs, API
+file: leakguard-1.0.1.fpk
+size: 286737
+sha256: 94638f7c6b2d797bdb5b5e25cb9e7d37f6fe9bb1434ed37a8156da0ce7e2ee84
+
+name: lefthook
+version: 2.3.3
+arch: x86_64
+description: Fast and powerful Git hooks manager for any type of projects
+file: lefthook-2.3.3.fpk
+size: 5871207
+sha256: 589a7b1c01fbfd62747ec08336ece1bbaf390f21823019b0f3735d991b116ea5
+
+name: lemmeknow
+version: 0.8.0
+arch: x86_64
+description: Identify any mysterious text or analyze strings from a file
+file: lemmeknow-0.8.0.fpk
+size: 955038
+sha256: 95582f2e281b89efe78d94ed058aa29d5718798537fec8db7ab4ecbbba1d4603
+
+name: lemonade
+version: 1.1.2
+arch: x86_64
+description: Copy, paste and open links on another computer
+file: lemonade-1.1.2.fpk
+size: 3698454
+sha256: c04efd357136ea40f378926b3ac12be60de868feeb506b1da6dfdd0e393173bc
+
+name: lfs
+version: 2.10.0
+arch: x86_64
+description: Give information on mounted filesystems
+file: lfs-2.10.0.fpk
+size: 1248348
+sha256: 156842b0318aa17a00b24d7a09a2b97ff6e6c2ab0172148c4dec35a487776e72
+
 name: libarchive
 version: 3.8.11-1
 arch: x86_64
@@ -941,6 +2797,30 @@ description: Archive tools: bsdtar (tar/zip/7z/iso), bsdunzip, bsdcpio, bsdcat
 file: libarchive-3.8.11-1.fpk
 size: 1309229
 sha256: 4cd70cab4521932fae5ad0032fc4f7ad5acb5223dc50e01b8e7e90ef69ce59b0
+
+name: licensure
+version: 0.8.1
+arch: x86_64
+description: A software license management tool
+file: licensure-0.8.1.fpk
+size: 2284583
+sha256: b7dffdfe5a7a3921541acf7bed717893762323e370e21fd55b4a28e0ea34ba2f
+
+name: lini
+version: 1.2.0
+arch: x86_64
+description: From a mindmap to a blueprint: one small language for diagrams, charts, sequences, ER
+file: lini-1.2.0.fpk
+size: 2327489
+sha256: 417055738c2ae9b593eaf8b03b0f2c3cbf8ebe308445a568e02f4bb9301544a4
+
+name: linux-abi-scan
+version: 0.6.1
+arch: x86_64
+description: Static inspection of built Linux executables against a target's glibc and kernel floors
+file: linux-abi-scan-0.6.1.fpk
+size: 304524
+sha256: 218504b8dfdf9b0e3ecf71d9cec1411de06a393fe5a4053b28cf603299c7076e
 
 name: linux-lts
 version: 6.18.71-2
@@ -966,6 +2846,14 @@ file: linux-zen-7.3.11.zen1-2.fpk
 size: 99618378
 sha256: 05f1d33b3614784d6accc5c2aa179555e158186d4042e989bfec166aec21c080
 
+name: loggo
+version: 0.3.26
+arch: x86_64
+description: A powerful terminal app for structured log streaming
+file: loggo-0.3.26.fpk
+size: 7379427
+sha256: 33de01a9e71ec57d9a9c60008d36cf334825b96921181de07293156e17321da9
+
 name: lolcrab
 version: 0.4.1
 arch: x86_64
@@ -973,6 +2861,14 @@ description: Rainbow text
 file: lolcrab-0.4.1.fpk
 size: 514503
 sha256: a1b5fed4bc6ba1bc998326a34c45c4161400c7a5776888538ef7545f648353af
+
+name: longcat
+version: 0.0.21
+arch: x86_64
+description: Looooong cat
+file: longcat-0.0.21.fpk
+size: 2837496
+sha256: e659a86f8ce41c52f195de7940387cd188b6d230d329e8c0e5bdb59b70e607b6
 
 name: lsd
 version: 1.2.0
@@ -982,6 +2878,22 @@ file: lsd-1.2.0.fpk
 size: 1521988
 sha256: 216a1b79dc5cdf27a14120bb3d923b651e93f022cc5c332fa73286c6c07a2f25
 
+name: lsof-rs
+version: 0.1.0
+arch: x86_64
+description: List open files, sockets and pipes per process on Linux, reading /proc like lsof
+file: lsof-rs-0.1.0.fpk
+size: 629602
+sha256: b8e165f9998056e651376da4dae081f8a4b566f42e8d1bfc09c84add1e9f9929
+
+name: lsoff
+version: 0.1.8
+arch: x86_64
+description: CLI / TUI that lists listening TCP/UDP ports
+file: lsoff-0.1.8.fpk
+size: 3107330
+sha256: b08d3c888e3d89757db3a284898b59dab7a6899e0a1b73b5949937b09bb99de6
+
 name: lua
 version: 5.4.9
 arch: x86_64
@@ -990,6 +2902,22 @@ file: lua-5.4.9.fpk
 size: 510429
 sha256: 5139e7834002ff0294197da4e69b9ddc1b5725d1ac2456d19c23de28d5198ab8
 
+name: luafmt
+version: 0.25.1
+arch: x86_64
+description: A command-line tool for formatting Lua code
+file: luafmt-0.25.1.fpk
+size: 1405604
+sha256: 6253888f62813549303a6daf64e7f9f3a5fc675b28669a2fa0bdb1e7c103c964
+
+name: lurk
+version: 0.3.14
+arch: x86_64
+description: Lurk is a pretty (simple) alternative to strace
+file: lurk-0.3.14.fpk
+size: 1233896
+sha256: 7fbf99c1e134607ad85410ff34c5d81b98fbf9dd10f775ec39f55403f296228e
+
 name: macchina
 version: 6.4.0
 arch: x86_64
@@ -997,6 +2925,22 @@ description: Fast system information
 file: macchina-6.4.0.fpk
 size: 1824051
 sha256: 0bd54974762cf2236f039df0d6b14b638ae11e8af1ba47bd6c60d3f5532e0891
+
+name: maddy
+version: 0.9.8
+arch: x86_64
+description: Composable all-in-one mail server
+file: maddy-0.9.8.fpk
+size: 12963196
+sha256: 57a6ed2238b3ebbb3906104f05f3102cdc278181fbf974bf964fa6648ee27f6e
+
+name: mailpit
+version: 1.35.1
+arch: x86_64
+description: An email and SMTP testing tool with API for developers
+file: mailpit-1.35.1.fpk
+size: 9830874
+sha256: 82f7c0457d915a2cc4c853a27e175663eee757fa3f977feabf97851c7aa6ca99
 
 name: make
 version: 4.4.1
@@ -1014,6 +2958,38 @@ file: mandoc-1.14.6.fpk
 size: 1649382
 sha256: 2038a1b8dd682ce1dede84e994b3133f4f2bcd3a83e1bccecf07ba2eeb6ae6e0
 
+name: mandown
+version: 1.1.1
+arch: x86_64
+description: Markdown to groff (man page) converter
+file: mandown-1.1.1.fpk
+size: 512564
+sha256: 2880213b90e4108c41d066381f10607e43566181181567c06d16eb11d2dddca8
+
+name: mani
+version: 0.36.0
+arch: x86_64
+description: CLI tool to help you manage repositories
+file: mani-0.36.0.fpk
+size: 3641952
+sha256: 7aff286d080d309880cf05deb1e9d76f8260116db486c91bd056d82bf2da7e4b
+
+name: mapcidr
+version: 1.1.97
+arch: x86_64
+description: Utility program to perform multiple operations for a given subnet/CIDR ranges
+file: mapcidr-1.1.97.fpk
+size: 10359664
+sha256: cd72b53647f36126ec9bae3e21fa443b4748f0f18113b12ca40fc7a039220b99
+
+name: mark
+version: 17.5.0
+arch: x86_64
+description: Sync your markdown files with Confluence pages
+file: mark-17.5.0.fpk
+size: 17028436
+sha256: fffc3b4f2d333311eff74165fc6a54acf009cc8a3dee1a1f3dd78290dd8e956d
+
 name: mask
 version: 0.11.7
 arch: x86_64
@@ -1022,6 +2998,38 @@ file: mask-0.11.7.fpk
 size: 605333
 sha256: ff4c71c6daa0f02ff7f76a974a9433b2b461378c5517dfd8eaefa3cf7711843c
 
+name: matcha
+version: 0.9.0
+arch: x86_64
+description: Daily Digest Reader - for markdown readers or terminals
+file: matcha-0.9.0.fpk
+size: 5670821
+sha256: 5572a58736ca7675e517786a3e4a6d1565cc6ca071dc15e62dd9a6b4aaaff273
+
+name: matterbridge
+version: 1.26.0
+arch: x86_64
+description: Bridge between mattermost, IRC, gitter, xmpp, slack, discord, telegram, rocketchat
+file: matterbridge-1.26.0.fpk
+size: 14691520
+sha256: 7058fcc5d51e4ecdde80791eb9ee7fcad3d3cac4f872a084d673234b9fbd1bdb
+
+name: matugen
+version: 4.2.0
+arch: x86_64
+description: A material you and base16 color generation tool with templates
+file: matugen-4.2.0.fpk
+size: 3762714
+sha256: 100943dacce4b7cd816b0aeed93adab17df84152de0dd2841f47230e2e251117
+
+name: mcfly
+version: 0.9.4
+arch: x86_64
+description: McFly replaces your default ctrl-r shell history search with an intelligent search engine
+file: mcfly-0.9.4.fpk
+size: 1944320
+sha256: 57068eaab8878ce16e89743c9a7905af5810205e790054b769d65ada370bf38a
+
 name: mdbook
 version: 0.5.4
 arch: x86_64
@@ -1029,6 +3037,46 @@ description: Make books from Markdown
 file: mdbook-0.5.4.fpk
 size: 4841629
 sha256: f7f38bcf172be06e7e7a577cc02430eea45757ac324be3437a7e986f27003919
+
+name: mdq
+version: 0.11.0
+arch: x86_64
+description: Select and render specific elements in a Markdown document
+file: mdq-0.11.0.fpk
+size: 1462448
+sha256: 5293a0f95bdfcc4b474b0e910c3c56ea577678a836e9ca739f82fc6c0b2ef9dd
+
+name: mdream
+version: 2.3.0
+arch: x86_64
+description: Fastest HTML-to-Markdown converter. Zero dependencies, streaming support
+file: mdream-2.3.0.fpk
+size: 454824
+sha256: e15ff67f7690f66b22cba2eb2f70b302c21aba37cf18bb42153d8a75cce22dcc
+
+name: melt
+version: 0.6.2
+arch: x86_64
+description: Backup and restore Ed25519 SSH keys with seed words
+file: melt-0.6.2.fpk
+size: 3591017
+sha256: 14dffcd3ed4070524acae877fa6eaebf473e6389963274429ba56fffafcb1669
+
+name: memo
+version: 0.0.22
+arch: x86_64
+description: Notes from the command line
+file: memo-0.0.22.fpk
+size: 4097830
+sha256: abe156bd319d536ca10a90c858ffa687bc4518d3c2487eec3eaecb4bc41293ea
+
+name: mermaid-text
+version: 0.58.0
+arch: x86_64
+description: Render Mermaid diagrams as Unicode box-drawing text - no browser, no image protocols
+file: mermaid-text-0.58.0.fpk
+size: 893676
+sha256: 9bdfaa41c0d8e4c8f8160631748fad53cd598b125f2e19e515406dc4404c6818
 
 name: mesa-gl
 version: 25.2.8-1
@@ -1055,6 +3103,14 @@ file: mesa-gl-part2-25.2.8-1.fpk
 size: 19530694
 sha256: c4b260d1a12d72573c1ea6ad2fae628a9086e06614f10ec0523a1d2565c29f51
 
+name: meteor
+version: 0.33.0
+arch: x86_64
+description: A highly configurable CLI tool for writing conventional commits
+file: meteor-0.33.0.fpk
+size: 3379007
+sha256: 8a5c0accfee7beda8d10c0191a937335fb7cf1e14e54a5a24fdddee323114804
+
 name: micro
 version: 2.0.15
 arch: x86_64
@@ -1063,6 +3119,22 @@ file: micro-2.0.15.fpk
 size: 5251031
 sha256: 904af9e0166eebf36282c0466040f6ea5005df08d9801e407ac5fb37cf10fb0f
 
+name: microplane
+version: 0.0.37
+arch: x86_64
+description: A CLI tool to make git changes across many repos, especially useful with Microservices
+file: microplane-0.0.37.fpk
+size: 3203297
+sha256: 52e099417f3e925f52f851f0e0c4e43338da2f73bd7b08c780c762f00c4eb0d7
+
+name: migrate
+version: 4.20.1
+arch: x86_64
+description: Database migrations. CLI and Golang library
+file: migrate-4.20.1.fpk
+size: 2577828
+sha256: 6074e14e37db3a2befb04fc841475c77db1287a4672afa59bc8245657587d360
+
 name: miller
 version: 6.25.0
 arch: x86_64
@@ -1070,6 +3142,30 @@ description: awk, sed and sort for CSV and JSON (mlr)
 file: miller-6.25.0.fpk
 size: 6241128
 sha256: 39a6554c79bd08e34bc2613ece48c45a6359618f46f4a3d6fe0911deb1e438ee
+
+name: mimixbox
+version: 0.42.8
+arch: x86_64
+description: BusyBox-inspired toolbox for Linux with additional original commands
+file: mimixbox-0.42.8.fpk
+size: 7258367
+sha256: 4965a9019ee41296103fc284e912e7f212e55cae4719874646d3aff5069130c7
+
+name: minica
+version: 1.1.0
+arch: x86_64
+description: Small certificate authority for your own servers
+file: minica-1.1.0.fpk
+size: 1641177
+sha256: 2be21b0e720b996ffb4b4b90f6a74a6ed581186719ed55b63dc417b7a0559e24
+
+name: miniflux
+version: 2.3.7
+arch: x86_64
+description: Minimalist and opinionated feed reader
+file: miniflux-2.3.7.fpk
+size: 9518673
+sha256: f3ef5a3e2baf5b7ad8fb1cef2025c2e44826153e055a5a0ebcb8b382a7384645
 
 name: minify
 version: 2.25.1
@@ -1095,6 +3191,62 @@ file: mkcert-1.4.4.fpk
 size: 1931604
 sha256: 620adda9fae44a30b0368795d303db5fbc997d052fbcbe58afc743ffb3244653
 
+name: mmdbinspect
+version: 2.1.0
+arch: x86_64
+description: Look up records for one or more IPs/networks in one or more .mmdb databases
+file: mmdbinspect-2.1.0.fpk
+size: 1474824
+sha256: 353e8a65bd74f811c968c759cd1d328183440091f4ba06d1f7f1c4d5a750bc11
+
+name: mmdflux
+version: 2.6.1
+arch: x86_64
+description: Render Mermaid diagrams as Unicode text, ASCII, SVG, and MMDS JSON
+file: mmdflux-2.6.1.fpk
+size: 2469907
+sha256: 91dd1a10c8df48e1de0987dde418c5ebfeba53ba2deed25738febf13fe9eeb62
+
+name: mmdr
+version: 0.3.1
+arch: x86_64
+description: Fast Mermaid diagram renderer in pure Rust - 23 diagram types, 100-1400x faster than
+file: mmdr-0.3.1.fpk
+size: 3617798
+sha256: 2dc830919f241d3aab339424674d4cf5456861ef0510f09abb8440c662f5c5f8
+
+name: mmv
+version: 0.1.6
+arch: x86_64
+description: Rename multiple files with editor
+file: mmv-0.1.6.fpk
+size: 973475
+sha256: 7fe5fd2adde33a50ea04a1a565435ec85f656c881f232faace6e0b8549f8d89c
+
+name: mob
+version: 5.4.4
+arch: x86_64
+description: Tool for smooth git handover
+file: mob-5.4.4.fpk
+size: 2813075
+sha256: 24818349d55686126c6a678ab3aa27ee3233d5dd0a664db40d8052ec5d797102
+
+name: modd
+version: 0.8.1
+arch: x86_64
+description: A flexible developer tool that runs processes and responds to filesystem changes
+file: modd-0.8.1.fpk
+size: 2241579
+sha256: 2c54d75be903dee454c543d4932f0ed8d5f9620df437e10ed51944174df306ba
+
+name: monolith
+version: 2.12.0
+arch: x86_64
+description: GUI/CLI tool and library for saving web pages as a single (M)HTML file
+file: monolith-2.12.0.fpk
+size: 3129662
+sha256: ed19e2bcac620af3209b81d73d7f5ab61faf360d534be4243abc90862c923220
+
 name: moor
 version: 2.20.0
 arch: x86_64
@@ -1102,6 +3254,22 @@ description: Pager that does the right thing
 file: moor-2.20.0.fpk
 size: 5377789
 sha256: d6ddad98bcd54dab5ce9e8da0f6b6c12a0574786fad9d0a7aa667fe293899ac8
+
+name: mpatch
+version: 1.8.1
+arch: x86_64
+description: A smart, context-aware patch tool that applies diffs using fuzzy matching, ideal for
+file: mpatch-1.8.1.fpk
+size: 1202572
+sha256: c4cd5cc2cdc6d237ecfeaf7d74cfb5f8c5ab5ed44a34b6476b239fb08c45de91
+
+name: mprober
+version: 0.12.2
+arch: x86_64
+description: This program aims to collect Linux system information including hostname, kernel version
+file: mprober-0.12.2.fpk
+size: 2447622
+sha256: c3d1a6527616ffa055d9c0e9768dd638f6fe30859e5d97699a0d9a3a0ccb2af2
 
 name: mprocs
 version: 0.9.6
@@ -1111,6 +3279,46 @@ file: mprocs-0.9.6.fpk
 size: 4004612
 sha256: a9310295bc257cb46909aff3157193e1460560ac7b6f2f112b0036af22cd0830
 
+name: mtail
+version: 3.0.9
+arch: x86_64
+description: Extract internal monitoring data from application logs for collection in a timeseries
+file: mtail-3.0.9.fpk
+size: 5191301
+sha256: 1029f0cb8eae982061eec6a2b55503707c61183c7efb6873170b77b17e316489
+
+name: multi-gitter
+version: 0.64.0
+arch: x86_64
+description: Update multiple repositories in with one command
+file: multi-gitter-0.64.0.fpk
+size: 5817729
+sha256: d427f0171137aaaeffea8ef5d85023f0528b4f368de7d1e4f45b7993c1328a4a
+
+name: murex
+version: 7.4.2002
+arch: x86_64
+description: A smarter shell and scripting environment with advanced features designed for usability
+file: murex-7.4.2002.fpk
+size: 6802153
+sha256: f4ce53ed37cd6ab89b4fcff158de58c8b6bb98d0e2af0be8c2b00bf63f18e882
+
+name: mustache
+version: 1.4.2
+arch: x86_64
+description: The mustache template language in Go
+file: mustache-1.4.2.fpk
+size: 1732935
+sha256: 7551b28993a7286b227d5008d97f5f5dbe29a6c3c73aed0a94bc2f59461418f2
+
+name: names
+version: 0.14.0
+arch: x86_64
+description: A random name generator with names suitable for use in container
+file: names-0.14.0.fpk
+size: 456231
+sha256: 147ab1f63dc6fb1c268c8d815b422b25f52b3f7928a6ed61c5f51208e8cbdd7d
+
 name: nano
 version: 9.3
 arch: x86_64
@@ -1119,6 +3327,14 @@ config: etc/nanorc
 file: nano-9.3.fpk
 size: 345820
 sha256: f302978c34bd393dddaddfbf261cfb40580e2f0fe8c1932a2a4474c0616caef6
+
+name: nats
+version: 0.5.2
+arch: x86_64
+description: The NATS Command Line Interface
+file: nats-0.5.2.fpk
+size: 9915324
+sha256: fe8c9759a20ba78896ca8b758c14cdee14ba2f9147b369f9c90a8e509fedec4d
 
 name: navi
 version: 2.24.0
@@ -1136,6 +3352,30 @@ file: ncdu-1.22.fpk
 size: 164234
 sha256: 06f72aae82243d2822249880b29781f23cc663334f60892dd25fb462dce7bfba
 
+name: nebula
+version: 1.12.0
+arch: x86_64
+description: A scalable overlay networking tool with a focus on performance, simplicity and security
+file: nebula-1.12.0.fpk
+size: 8718027
+sha256: 7b29f0f2dd5c0d4b3d6d435db2a2bb59e1d56f541d8c1db72178c473406c8c5c
+
+name: neocmakelsp
+version: 0.12.1
+arch: x86_64
+description: The Lsp for cmake
+file: neocmakelsp-0.12.1.fpk
+size: 4094078
+sha256: 0afcd3362d251f8fd650f022bb2081db26a7e19f2602f91865e03a573b52dfc1
+
+name: neonmodem
+version: 2.1.0
+arch: x86_64
+description: Neon Modem Overdrive (https://tty.fail/mrus/neonmodem)
+file: neonmodem-2.1.0.fpk
+size: 9652848
+sha256: c612df95afa42f03c58bc35f903bcbefcfce4dd65ee008f114eb2bae48d13224
+
 name: neovim
 version: 0.12.4
 arch: x86_64
@@ -1143,6 +3383,86 @@ description: Vim-based text editor: Lua plugins, tree-sitter highlighting, LSP
 file: neovim-0.12.4.fpk
 size: 9588144
 sha256: 5854a1f657c2afae54b9cac5a17ee305b406a633774aed6f14e60c6f475d18fb
+
+name: nerdlog
+version: 1.13.0
+arch: x86_64
+description: Nerdlog: fast, remote-first, multi-host TUI log viewer with timeline histogram and no
+file: nerdlog-1.13.0.fpk
+size: 3099162
+sha256: b49b28aed9647699030c2d463c4d5bbb57457228090630f419dda2c773d00cd1
+
+name: netscanner
+version: 0.7.4
+arch: x86_64
+description: Network Scanner
+file: netscanner-0.7.4.fpk
+size: 5446811
+sha256: 7b103ff33c44b478e613d0c3bad43a943d19a3334904bf6f1b95c12a8e56c631
+
+name: nextdns
+version: 1.50.2
+arch: x86_64
+description: NextDNS CLI client (DoH Proxy)
+file: nextdns-1.50.2.fpk
+size: 3928880
+sha256: 651836066b72feb7d6d5c92c78f65bf761d173563ab0355d2d041ce9bd161d70
+
+name: ngtop
+version: 0.4.6
+arch: x86_64
+description: Nginx access logs analytics
+file: ngtop-0.4.6.fpk
+size: 1810572
+sha256: 4281c52264e203f6d097bcdb6d0f59dd5422073fb0ef68503751946139513d7e
+
+name: nmap-formatter
+version: 3.1.5
+arch: x86_64
+description: A tool that allows you to convert NMAP results to html, csv, json, markdown, graphviz
+file: nmap-formatter-3.1.5.fpk
+size: 10728820
+sha256: a3210a21ad6918cf0bf96304b8de4934e11ea16cac81c81857c441217d7823e2
+
+name: node-exporter
+version: 1.13.1
+arch: x86_64
+description: Exporter for machine metrics
+file: node-exporter-1.13.1.fpk
+size: 6480277
+sha256: 7d044da639be152299fd76176d35ecaaf3cc58ca99112f800e470baf254db2c1
+
+name: nom
+version: 3.3.3
+arch: x86_64
+description: RSS reader for the terminal
+file: nom-3.3.3.fpk
+size: 6878514
+sha256: 6af70940721b9b22ae1545d1f8ba69663c33fc20a508fa9067abf56d1ec38702
+
+name: nomino
+version: 1.6.4
+arch: x86_64
+description: Batch rename utility for developers
+file: nomino-1.6.4.fpk
+size: 968090
+sha256: c66cbecd192bb840b607659e32e6370d73bc2593d98ce075b8e392efd0c6e54e
+
+name: noti
+version: 3.8.0
+arch: x86_64
+description: Moved to Codeberg
+file: noti-3.8.0.fpk
+size: 4315763
+sha256: 79fe8f4c5add4f5cd174d71eac6b38eddfc141108de462f078b4419266d6c0c3
+
+name: ntfy
+version: 2.41.0
+arch: x86_64
+description: Send push notifications to your phone or desktop using PUT/POST
+file: ntfy-2.41.0.fpk
+size: 4066342
+sha256: 08fc6aa5bdc4a4e84a98e12d87c2becdebef562268949a565048cb72564873cf
 
 name: numbat
 version: 1.24.0
@@ -1160,6 +3480,54 @@ file: nushell-0.118.0.fpk
 size: 30736951
 sha256: 73e6d5d6eb62ea92c38baafbc806f0272e5b9a405024876a151d2746c69b5fa5
 
+name: nylon
+version: 0.4.7
+arch: x86_64
+description: Self-healing WireGuard mesh. Reroutes around failures in seconds, no coordination server
+file: nylon-0.4.7.fpk
+size: 5983689
+sha256: 46ebd890faeb0ec88341e74cfa9ca2290884e9c83af6071ec4cb08f5db57abed
+
+name: oapi-codegen
+version: 2.9.0
+arch: x86_64
+description: Generate Go client and server boilerplate from OpenAPI 3 specifications
+file: oapi-codegen-2.9.0.fpk
+size: 6374434
+sha256: aa87aba10663c19cde9495778ad56f432aad36b9919ccdb8221d6038107ec37a
+
+name: oauth2c
+version: 1.21.1
+arch: x86_64
+description: User-friendly OAuth2 CLI
+file: oauth2c-1.21.1.fpk
+size: 4802448
+sha256: e251c753b4e49c57c60579df0e3dcad43dca904cafb46c07ce96e1e974221340
+
+name: obs-cli
+version: 0.5.0
+arch: x86_64
+description: OBS-cli is a command-line remote control for OBS
+file: obs-cli-0.5.0.fpk
+size: 3256131
+sha256: f7c6c3866068bf63a0982a288f9e8791a5883e031b481db4400acf64e6e30d5f
+
+name: ofelia
+version: 0.3.23
+arch: x86_64
+description: A docker job scheduler (aka. crontab for docker)
+file: ofelia-0.3.23.fpk
+size: 4473264
+sha256: 1a2287704dc64341f7debfd84b5eeaec0b189ddcc4f400f09cff964fd737388b
+
+name: ogen
+version: 1.27.0
+arch: x86_64
+description: OpenAPI v3 code generator for go
+file: ogen-1.27.0.fpk
+size: 6636367
+sha256: 0d2c99f624f4e7b0991a4109f584b01f11de3dc91a91be7ce837c6164308182a
+
 name: oha
 version: 1.17.0
 arch: x86_64
@@ -1168,6 +3536,14 @@ file: oha-1.17.0.fpk
 size: 5415119
 sha256: 1b653d7057a65b2e0b540e7e097bb3b956b2982eb730a43cd28d104c4edbd683
 
+name: omm
+version: 0.7.0
+arch: x86_64
+description: On-my-mind: a keyboard-driven task manager for the command line
+file: omm-0.7.0.fpk
+size: 7323962
+sha256: d89c583be1f7688e8f441c602615402d5db53058d4d0a53cf0a7a1d6c53445e6
+
 name: onefetch
 version: 3.6.0
 arch: x86_64
@@ -1175,6 +3551,22 @@ description: Summary of a git repository in the terminal
 file: onefetch-3.6.0.fpk
 size: 6092323
 sha256: e2c2f3351b23f65da98f69973c54859046018a90c2071cd7341aff6dcf562aba
+
+name: oneshot
+version: 2.1.1
+arch: x86_64
+description: A first-come first-served single-fire HTTP server. Easily transfer files to and from your
+file: oneshot-2.1.1.fpk
+size: 3986224
+sha256: a396e624e30f3ba02d1de7b1e0770ac0190227c28215d70cac6df23017821e68
+
+name: opa
+version: 1.23.3
+arch: x86_64
+description: Open Policy Agent (OPA) is an open source, general-purpose policy engine
+file: opa-1.23.3.fpk
+size: 14179010
+sha256: f5f43e495ddc9516cd33ca36dda53bedbd0210b937270b175e09c7d391addb7f
 
 name: openjdk-21
 version: 21.0.13-1
@@ -1210,6 +3602,38 @@ file: openssh-10.5p1.fpk
 size: 1685988
 sha256: 5328c7b91eca2fbbb93de23b72435a25e7191117c58e5f656efa86798ace277a
 
+name: opkssh
+version: 0.21.0
+arch: x86_64
+description: Opkssh (OpenPubkey SSH)
+file: opkssh-0.21.0.fpk
+size: 6349487
+sha256: 25b6b380b9802bbd1379577480ff109026e579db5b2a7d46e79d52c66f787ec3
+
+name: oras
+version: 1.5.0
+arch: x86_64
+description: OCI registry client - managing content like artifacts, images, packages
+file: oras-1.5.0.fpk
+size: 6513075
+sha256: 5229abd51bd8661e3daf2cc4d3cb17ca191cb134c9e28fcb1f88c42904443cb3
+
+name: ots
+version: 0.3.1
+arch: x86_64
+description: Share end-to-end encrypted secrets with others via a one-time URL
+file: ots-0.3.1.fpk
+size: 4004155
+sha256: 7f6d567a343a1cf267511bc1cafef4c109f4999c3ca2881da031703164174d16
+
+name: ouch
+version: 0.8.3
+arch: x86_64
+description: Packs and unpacks archives of many kinds (not rar)
+file: ouch-0.8.3.fpk
+size: 2460181
+sha256: 64bb6d42a34a76c121a49caf6006ef9d7042dfc3a4ae68d9531f31a548995b9c
+
 name: ov
 version: 0.55.0
 arch: x86_64
@@ -1217,6 +3641,22 @@ description: Feature-rich pager
 file: ov-0.55.0.fpk
 size: 3508864
 sha256: 54856656876bc78945e71e11e6cabd026111bd7e31ce783844af9df3a5275d3c
+
+name: overmind
+version: 2.5.1
+arch: x86_64
+description: Process manager for Procfile-based applications and tmux
+file: overmind-2.5.1.fpk
+size: 2099269
+sha256: 17c39dd84fbde2d1fa2475d2028c6b1865dfdc7d8d96f712d1dc0c2209bc1cbd
+
+name: oxidelta
+version: 0.1.4
+arch: x86_64
+description: VCDIFF (RFC 3284) delta encoder/decoder - Rust reimplementation of xdelta3
+file: oxidelta-0.1.4.fpk
+size: 898071
+sha256: d4fd829e2d215bd618159463d8865080db4127fd2142e2e6fc0453c767681e61
 
 name: oxipng
 version: 10.2.1
@@ -1234,6 +3674,14 @@ file: oxker-0.14.0.fpk
 size: 2004014
 sha256: c5e674580162500ecad82e5ad95202ad5e28e07a0637abeca48390b746136f67
 
+name: papeer
+version: 0.9.6
+arch: x86_64
+description: Scrape the web in the eink era. Convert websites into ebooks and markdown
+file: papeer-0.9.6.fpk
+size: 6399614
+sha256: cdcb556cf066a7f529221ebacc35df5b6e9b0e199e38415c5ea265dc8aab3323
+
 name: pastel
 version: 0.12.0
 arch: x86_64
@@ -1241,6 +3689,22 @@ description: Work with colours on the command line
 file: pastel-0.12.0.fpk
 size: 611787
 sha256: 41700ce435eee7c0e05aac7827a00f94da0ac8c3319be6158d770aae4a24c1d2
+
+name: pbz2
+version: 0.2.0
+arch: x86_64
+description: Fast parallel bzip2 compression and decompression behind std::Read and Write, and a pbz2
+file: pbz2-0.2.0.fpk
+size: 507758
+sha256: 468d9f8c80f343586d84f8eadfb71318e638270a3bea98dc0056092b93d0e80c
+
+name: pdfcpu
+version: 0.16.4
+arch: x86_64
+description: PDF tooling for Go and the command line
+file: pdfcpu-0.16.4.fpk
+size: 6614348
+sha256: 5c9433d5399ca314c50ac7fac64362e1720c7734ed4dac967d5c62f35ab9574a
 
 name: pdu
 version: 0.24.1
@@ -1258,6 +3722,38 @@ file: peco-0.6.0.fpk
 size: 1900254
 sha256: c9f93418c802f5d66fd0dfd41dd0aaea31041b81e96c9755e1167cd0839e8093
 
+name: pet
+version: 1.0.1
+arch: x86_64
+description: Simple command-line snippet manager
+file: pet-1.0.1.fpk
+size: 4769776
+sha256: 0eeb72e7931325aba09273f94f0e1b070fa09004a47053cb99d817bf9a867f1e
+
+name: pgweb
+version: 0.17.0
+arch: x86_64
+description: Cross-platform client for PostgreSQL databases
+file: pgweb-0.17.0.fpk
+size: 7019490
+sha256: 41e173da83fef20bdd75d6b874f853f96bd8acdb59b41052b5a530a09c888511
+
+name: piknik
+version: 0.10.2
+arch: x86_64
+description: Copy/paste anything over the network
+file: piknik-0.10.2.fpk
+size: 1394582
+sha256: 880b5dc70234ef486a2f9a7d3777ada0b77f57729bd506698d1eb16af55898e7
+
+name: pinact
+version: 5.0.2
+arch: x86_64
+description: Pinact is a CLI to edit GitHub Workflow and Composite action files and pin versions of
+file: pinact-5.0.2.fpk
+size: 5910929
+sha256: 7028d9974afef916ce1789f611b452bc2fe3853d13b62283cf314ea2b7fae038
+
 name: pipes-rs
 version: 0.1.1
 arch: x86_64
@@ -1265,6 +3761,86 @@ description: The pipes screensaver
 file: pipes-rs-0.1.1.fpk
 size: 844032
 sha256: 88523d27a5face7b24d4058b7cbae7b9f3633a148c635ad6b60c4b0896d73e05
+
+name: pipet
+version: 0.3.0
+arch: x86_64
+description: Swiss-army tool for scraping and extracting data from online assets, made for hackers
+file: pipet-0.3.0.fpk
+size: 4275618
+sha256: b50701e90598195f4ee4aaf68a2aa2f0c4d889b27d5448a3c827e07e6e4261d4
+
+name: pipr
+version: 0.1.0
+arch: x86_64
+description: A commandline-utility to interactively build complex shell pipelines
+file: pipr-0.1.0.fpk
+size: 1387512
+sha256: 1efb09669d1f2b116645a92232e12db424b98bef582cbe611cdf44b57894e888
+
+name: pixterm
+version: 1.3.3
+arch: x86_64
+description: Draw images in your ANSI terminal with true color
+file: pixterm-1.3.3.fpk
+size: 2824089
+sha256: b92dc586cef5a58aa315edd4ad635ac10e3269dcb7f8dd1284de35ebb28867d3
+
+name: plow
+version: 1.4.0
+arch: x86_64
+description: A high-performance HTTP benchmarking tool that includes a real-time web UI and terminal
+file: plow-1.4.0.fpk
+size: 5815102
+sha256: 2ab11bc1407e2fe26534bf06359cb1e014663daeeaf5fe290ac1c0e5f357a02d
+
+name: pomo
+version: 1.2.1
+arch: x86_64
+description: Customizable TUI Pomodoro timer with ASCII art, progress bar, desktop notifications, and
+file: pomo-1.2.1.fpk
+size: 4591619
+sha256: bf9769de245ecaed2a0ac5464bd2588b5587474dba7e12e34c8c31b43f677b6d
+
+name: pop
+version: 0.5.0
+arch: x86_64
+description: Send emails from your terminal
+file: pop-0.5.0.fpk
+size: 4960015
+sha256: 3767f072cd175e767e85f15c4e6e35cea5e5e3357c66bd17a690408f457de780
+
+name: porcelain
+version: 0.4.1
+arch: x86_64
+description: A git status parser
+file: porcelain-0.4.1.fpk
+size: 918021
+sha256: 5e9240950ff19663a041d33cfedacadf801d35c028e79bf72ab9826b426c5868
+
+name: portal
+version: 1.2.3
+arch: x86_64
+description: Portal is a quick and easy command-line file transfer utility from any computer to another
+file: portal-1.2.3.fpk
+size: 6970289
+sha256: 64a4f286fa2d3147ebf7ebe4da8c8e410e4a14c3010ec86fc797a54c4694fe12
+
+name: pqrs
+version: 0.3.2
+arch: x86_64
+description: Apache Parquet command-line tools and utilities
+file: pqrs-0.3.2.fpk
+size: 4028456
+sha256: 6e32f61b6cbd40d8135abe3166e94dcc220341c97e8902df15c35d4eb2bda594
+
+name: pratdiff
+version: 6.0.2
+arch: x86_64
+description: A colorfull diff tool based on the patience diff algorithm
+file: pratdiff-6.0.2.fpk
+size: 1219497
+sha256: ac0cde3c763185e2a4bc1ce3aa364b59fd7138829b780e3343b74d4bfa858c47
 
 name: presenterm
 version: 0.16.1
@@ -1291,6 +3867,46 @@ file: procs-0.14.12.fpk
 size: 2278135
 sha256: 966be61e5368ee18815f2db70d7ba4451bc792142bfbee6610e5dee759692ea9
 
+name: projectable
+version: 1.3.2
+arch: x86_64
+description: Projectable is a highly configurable TUI file manager, built for projects
+file: projectable-1.3.2.fpk
+size: 4148903
+sha256: 1d3d32930a38434955726ee10efb664bd3a9739e178f6bb821db2766177e799b
+
+name: protolint
+version: 0.60.0
+arch: x86_64
+description: A pluggable linter and fixer to enforce Protocol Buffer style and conventions
+file: protolint-0.60.0.fpk
+size: 5582316
+sha256: 2f661dcad17a22d2d7a036f562f9b35c76e9fbee7ab6ea8d4e7cd917d562e1fe
+
+name: prqlc
+version: 0.13.14
+arch: x86_64
+description: PRQL is a modern language for transforming data - a simple, powerful, pipelined SQL
+file: prqlc-0.13.14.fpk
+size: 6579007
+sha256: 6665e03d7331e87c448387459d20cdc8080032e5b7f938ea421c33da60e93b4a
+
+name: prs
+version: 0.5.10
+arch: x86_64
+description: Secure, fast & convenient password manager CLI with GPG & git sync
+file: prs-0.5.10.fpk
+size: 2636172
+sha256: 4044475f361e066686c0977f8207e548f799f248e173011bbce50ac20a7099e2
+
+name: psutilsql
+version: 0.1.1
+arch: x86_64
+description: Use the gopsutil library to retrieve information and process it with SQL
+file: psutilsql-0.1.1.fpk
+size: 5414447
+sha256: 2567e28aecdc586eb2af871a61c8d8b83b77993bf3f396616c6e8f4a61380a39
+
 name: pueue
 version: 4.0.5
 arch: x86_64
@@ -1298,6 +3914,62 @@ description: Queue for long-running commands
 file: pueue-4.0.5.fpk
 size: 7290357
 sha256: a46aaa737b5568f1e85ba536da4fd36bc44f2a8c04d7522dfbcbed6667a30697
+
+name: pushgateway
+version: 1.11.5
+arch: x86_64
+description: Push acceptor for ephemeral and batch jobs
+file: pushgateway-1.11.5.fpk
+size: 6930314
+sha256: ce70f33c4227dcb87c8830cfa043d92dd0b9ff2f1db6e2429919c53af04684d6
+
+name: q
+version: 0.19.12
+arch: x86_64
+description: A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH
+file: q-0.19.12.fpk
+size: 4416868
+sha256: b63c2d91d301534596f61b133d6e904e2014f3d24e1d4773d3c08cd009bc52bc
+
+name: qq
+version: 0.6.0
+arch: x86_64
+description: Jq, but with many interoperable configuration format transcodings and interactive querying
+file: qq-0.6.0.fpk
+size: 14313242
+sha256: 4ee3ca5c44004d53e0baf19ae7320c0aceded0d6222ed2943068599837e633bd
+
+name: qrc
+version: 0.9.0
+arch: x86_64
+description: QR code generator for text terminals (ANSI color, Unicode, Sixel)
+file: qrc-0.9.0.fpk
+size: 897497
+sha256: 329e488b5a0094bc60afd194e8b37aa5de7978aba27f7a4905e34187ed10dcc5
+
+name: qrcp
+version: 0.12.0
+arch: x86_64
+description: Transfer files over wifi from your computer to your mobile device by scanning a QR code
+file: qrcp-0.12.0.fpk
+size: 4811691
+sha256: 0d232ae20ffedeed24a0572779965dda3890d4856f87fbac0f2259d27bf5a25f
+
+name: qrrs
+version: 0.1.11
+arch: x86_64
+description: CLI QR code generator and reader
+file: qrrs-0.1.11.fpk
+size: 2115466
+sha256: 910925b2a9ea50475d51e36155318c25aa720efc69d7bec6ced86fe9bbf3a365
+
+name: quien
+version: 0.13.0
+arch: x86_64
+description: A better whois and domain intelligence toolkit
+file: quien-0.13.0.fpk
+size: 5281001
+sha256: 97cd79e65ac13f54aa04e7b78bdda158741bef753e808f323c36db41ee93e065
 
 name: rage
 version: 0.13.0
@@ -1307,6 +3979,30 @@ file: rage-0.13.0.fpk
 size: 3082657
 sha256: 635e415f8ad08017d51936c0c6f3120a795476cfc54a3656bec6126ebe107082
 
+name: rascii
+version: 0.4.5
+arch: x86_64
+description: Advanced ASCII Art Generator
+file: rascii-0.4.5.fpk
+size: 1108977
+sha256: 6fb729b8387ffa07b20325d16176725054b834c11057349ce7a1cb4bb0fe530f
+
+name: rassemble-go
+version: 0.1.3
+arch: x86_64
+description: Go implementation of Regexp::Assemble
+file: rassemble-go-0.1.3.fpk
+size: 846442
+sha256: 14f11917fc1782a22c2081381b781489710d49049e09290c7d552627ad9b0d2b
+
+name: rat
+version: 0.1.1
+arch: x86_64
+description: Compose shell commands to build interactive terminal applications
+file: rat-0.1.1.fpk
+size: 1187555
+sha256: 6cb163ccce77a55118ddae1414e65ff309592994d68798781db69ac81f78a35e
+
 name: rclone
 version: 1.76.1
 arch: x86_64
@@ -1314,6 +4010,46 @@ description: rsync for cloud storage: over 70 providers
 file: rclone-1.76.1.fpk
 size: 29424623
 sha256: d7a1094e693b7e54af1f1becce0161f30b0ac67fe8a10cfef9c87453f60bbe0a
+
+name: redis-dump-go
+version: 0.8.2
+arch: x86_64
+description: Backup & Restore your Redis server - FAST
+file: redis-dump-go-0.8.2.fpk
+size: 2169886
+sha256: deac0e37a724891df9ab344c56d55627df99e172cdac9251c91fd2b31ac382ed
+
+name: redli
+version: 0.18.0
+arch: x86_64
+description: Redli - A humane alternative to the Redis-cli and TLS
+file: redli-0.18.0.fpk
+size: 2972037
+sha256: 3bb1cdb15163f54e9ca1262aef73670556231ed53b52b1771898b390477fb9dd
+
+name: regclient
+version: 0.12.1
+arch: x86_64
+description: Docker and OCI Registry Client in Go and tooling using those libraries
+file: regclient-0.12.1.fpk
+size: 15107757
+sha256: dc87c22f9651429cc4224cdf1adfd52dc34b1b44c881f5d71ad923953d1fb5a3
+
+name: regex-tui
+version: 0.8.0
+arch: x86_64
+description: A simple TUI to visualize regular expressions right in your terminal
+file: regex-tui-0.8.0.fpk
+size: 1892289
+sha256: 8fcfc5e242cc941b874969b9d3cf4e13b9cc9622a0a40c8c4f5398db294d9285
+
+name: rest-server
+version: 0.15.0
+arch: x86_64
+description: Rest Server is a high performance HTTP server that implements restic's REST backend API
+file: rest-server-0.15.0.fpk
+size: 3924956
+sha256: 66fa3627c48dba4acebce1da60919197c03eb7f008f7073a5c7db3f84eb1cae6
 
 name: restic
 version: 0.20.0
@@ -1323,6 +4059,30 @@ file: restic-0.20.0.fpk
 size: 16263105
 sha256: e015bd34a4e05c371f046b2fd92885aed5aa1d49a80c6ece06faa26f92db1d22
 
+name: resticprofile
+version: 0.35.0
+arch: x86_64
+description: Configuration profiles manager and scheduler for restic backup
+file: resticprofile-0.35.0.fpk
+size: 8875750
+sha256: 9f59714cb0650c5f62be7117bc0683e3bb3e6cb5c7f35540df2de5edcf138fb2
+
+name: restish
+version: 2.3.0
+arch: x86_64
+description: Restish is a CLI for interacting with REST-ish HTTP APIs with some nice features built-in
+file: restish-2.3.0.fpk
+size: 10555941
+sha256: 87bb722a87346467703a98f5d0dc1b1adf65cf7fe557c66984f62ae141b6667e
+
+name: resto
+version: 0.1.6
+arch: x86_64
+description: Send pretty HTTP & API requests with TUI
+file: resto-0.1.6.fpk
+size: 4434818
+sha256: a562f42470c4ef2f8f651673059406160be7ddf603bab12334e56ea90b7ccf1e
+
 name: resvg
 version: 0.51.0
 arch: x86_64
@@ -1330,6 +4090,54 @@ description: Turns SVG into PNG
 file: resvg-0.51.0.fpk
 size: 2072276
 sha256: f20aedf395d5d27b293c126a98f1ced26f2198c100b06a7e8959ad8258dccd51
+
+name: retach
+version: 0.12.0
+arch: x86_64
+description: Persistent terminal sessions with native scrollback passthrough
+file: retach-0.12.0.fpk
+size: 1357416
+sha256: bcb0d84badd8b3283ebf6ec5a9617692fe0b1ff43900710d65731709515db407
+
+name: retry
+version: 0.0.5
+arch: x86_64
+description: Retry commands with automatic backoff
+file: retry-0.0.5.fpk
+size: 444156
+sha256: 7dcb18c5bf08b8f75a6740f31512e0d97ec28dc1b8ab5352e951990abdb35ea7
+
+name: revdiff
+version: 1.16.0
+arch: x86_64
+description: TUI for reviewing diffs, files, and documents with inline annotations
+file: revdiff-1.16.0.fpk
+size: 3219920
+sha256: 248fafb779cab28ac85f309efef0828a3d50cbddc3edc073659e45fe98763189
+
+name: rgi
+version: 0.1.3
+arch: x86_64
+description: Interactive file search via ripgrep, fzf, and delta
+file: rgi-0.1.3.fpk
+size: 413525
+sha256: 71cc76a77e208b68b3453fb694793d81eeb90a2feaa1e1ce81b218f49dc6d018
+
+name: rgr
+version: 0.17.1
+arch: x86_64
+description: An interactive command line replacer for `ripgrep`
+file: rgr-0.17.1.fpk
+size: 1867506
+sha256: ae08400c636c3c6a55c7832a5a2ab6280fe9cd55ff55bdb856bac281e72cda77
+
+name: rhit
+version: 2.1.0
+arch: x86_64
+description: Nginx log analyzer
+file: rhit-2.1.0.fpk
+size: 1267238
+sha256: 249f6b8245b37d26a6474b5dee201010db1b558989497e421b6adaf7a3b5fb5d
 
 name: rip2
 version: 0.9.7
@@ -1347,6 +4155,46 @@ file: ripgrep-15.2.0.fpk
 size: 2024816
 sha256: 45c7e0f67e0178596379555eeb569f1a388c881fe279dfd80f025a884077a28e
 
+name: ripgrep-all
+version: 0.10.10
+arch: x86_64
+description: Rga: ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc
+file: ripgrep-all-0.10.10.fpk
+size: 7420714
+sha256: ad957a1fe9c0091c264ba18eef7a4f1158427297779a4aeee61ee33e129aa30b
+
+name: ripsecrets
+version: 0.1.11
+arch: x86_64
+description: A command-line tool to prevent committing secret keys into your source code
+file: ripsecrets-0.1.11.fpk
+size: 1465635
+sha256: 4891a486e2c32d52096177a694d42869d6edaaef1f6dceb6297e5a6101d20cdc
+
+name: rkik
+version: 2.2.4
+arch: x86_64
+description: Rusty Klock Inspection Kit - NTP Query and Compare Tool
+file: rkik-2.2.4.fpk
+size: 2199352
+sha256: 37be86e47a4a7343c18dab6fc0fa41aa5234f96c8882b1fc74145947c6984b62
+
+name: rmesg
+version: 2.0.0
+arch: x86_64
+description: This is a fully Rust-based implementation of the popular dmesg Linux utility, giving
+file: rmesg-2.0.0.fpk
+size: 921887
+sha256: 8c454b4012317e4764bd8bce06abf16475f1ab4da6c7979ca9c50e1223a15e7c
+
+name: rmz
+version: 3.3.0
+arch: x86_64
+description: Fast rm provides an alternative to rm that focuses on maximizing performance
+file: rmz-3.3.0.fpk
+size: 527229
+sha256: 606d2691f27fc33b2167cadb2f251b6b7d9049d01cc0ad711ba77d0ba40e6980
+
 name: rnr
 version: 0.5.1
 arch: x86_64
@@ -1355,6 +4203,30 @@ file: rnr-0.5.1.fpk
 size: 1516386
 sha256: 32f1cd2aa10510dd0f99d7f6175317e95893172c3fb1445d3981015995a6e8f2
 
+name: rospo
+version: 0.15.3
+arch: x86_64
+description: Effortless persistent SSH tunnels with embedded server for seamless connectivity
+file: rospo-0.15.3.fpk
+size: 3859782
+sha256: e6ad89e841865f249b61f4450b665aded3b4dab21a0486e27951e965f7b18450
+
+name: roto
+version: 0.14.0
+arch: x86_64
+description: A statically-typed, compiled, embedded scripting language
+file: roto-0.14.0.fpk
+size: 2571160
+sha256: 6a0ff05f2b5ceea377cbda94b97c23ff6b2efc0465120a4c9790e1e0ec6f8285
+
+name: routedns
+version: 1.1.12
+arch: x86_64
+description: DNS stub resolver, proxy and router with support for DoT, DoH, DoQ, and DTLS
+file: routedns-1.1.12.fpk
+size: 10219805
+sha256: 61c836cbac4311c232bbdb51e770a5cb3c34ff69fb9de6b3b5bb19c1e5675955
+
 name: rsync
 version: 3.5.2
 arch: x86_64
@@ -1362,6 +4234,14 @@ description: Fast, incremental file copying, locally and over ssh
 file: rsync-3.5.2.fpk
 size: 482985
 sha256: 09e08cfa6b11f4e8ac79c6020c05e9c579a36a28b270fcca6890b657dae122b2
+
+name: rumdl
+version: 0.5.0
+arch: x86_64
+description: A fast Markdown linter and formatter written in Rust
+file: rumdl-0.5.0.fpk
+size: 11342728
+sha256: 98eeee21084b15ce38b92dd5c3b6c272bf923febfcb1541c63c374b532ebca0f
 
 name: runiq
 version: 2.1.0
@@ -1387,6 +4267,14 @@ file: rust-parallel-1.26.0.fpk
 size: 1468053
 sha256: 4b2c63b208add0f6c4b7bd30eeb58c4555658556b9558cb1bf9e080791e6ae59
 
+name: rustfilt
+version: 0.2.2
+arch: x86_64
+description: Demangle Rust symbol names
+file: rustfilt-0.2.2.fpk
+size: 462750
+sha256: 1a2f8cad3cafb893ac2d03b6e6ee6d311ddcac9ab20ebeb7643d83745d25a929
+
 name: rustic
 version: 0.12.1
 arch: x86_64
@@ -1394,6 +4282,94 @@ description: Encrypted, deduplicated backups
 file: rustic-0.12.1.fpk
 size: 14594220
 sha256: 234df7823d8c00eea9950900a69f9ca07f48994a7248b6b0a7dcaac012aea0ef
+
+name: rustscan
+version: 4.0.1
+arch: x86_64
+description: Faster Nmap Scanning with Rust
+file: rustscan-4.0.1.fpk
+size: 2998223
+sha256: 97f44ab4f9b4ead79ddf8ad58e164df4db0fa733fe34ea768ac7e3a51c90d54e
+
+name: rusty-rain
+version: 0.5.1
+arch: x86_64
+description: Cross platform CMatrix like program
+file: rusty-rain-0.5.1.fpk
+size: 641194
+sha256: 81250e5bbafb0ba57f442cf855a21e41959a64ba11d0d44a02640ade37d209bf
+
+name: s-search
+version: 0.8.2
+arch: x86_64
+description: Open a web search in your terminal
+file: s-search-0.8.2.fpk
+size: 4215022
+sha256: 875844e9552eafb3d03bb5d34eed5f3588144efe7b3251ccdcc52e52608f73b6
+
+name: s3sync
+version: 1.67.0
+arch: x86_64
+description: Reliable, flexible, and fast synchronization tool for S3
+file: s3sync-1.67.0.fpk
+size: 8272340
+sha256: 8f12bbf225d32c72a37ca8ff1312f591a7699b53bd79e05258d616b1cd57a361
+
+name: s5cmd
+version: 2.3.0
+arch: x86_64
+description: Parallel S3 and local filesystem execution tool
+file: s5cmd-2.3.0.fpk
+size: 5390053
+sha256: 847d6fbc344ce838b9411cbea1f9e84965e0f7b726c61ba8eefab2467f36d13a
+
+name: sake
+version: 0.18.0
+arch: x86_64
+description: Task runner for local and remote hosts
+file: sake-0.18.0.fpk
+size: 4390653
+sha256: b73ff3ce0c05d97c7b8993415831e21a0a94875bbef9f91ba0c2028dc14bd3b9
+
+name: samply
+version: 0.13.1
+arch: x86_64
+description: A command line profiler for macOS and Linux
+file: samply-0.13.1.fpk
+size: 5460143
+sha256: a2b3d2e93ec5bfc89799a00c23da7517a165c1faf36928126307530598e6240f
+
+name: scc
+version: 4.1.0
+arch: x86_64
+description: Fast code counter with complexity
+file: scc-4.1.0.fpk
+size: 6680266
+sha256: 2a595fc1065c29702c67df893fdb59784be11183f1c0cc8a885dfa3420567d97
+
+name: sccache
+version: 0.23.0
+arch: x86_64
+description: Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation
+file: sccache-0.23.0.fpk
+size: 9601030
+sha256: c9aaf931fe2ee466a0367e1deb1461235e95e5c50950d8987bc135c89e5a8f15
+
+name: scmpuff
+version: 0.7.0
+arch: x86_64
+description: Numeric file selection shortcuts for common git commands
+file: scmpuff-0.7.0.fpk
+size: 1994709
+sha256: aa7dedd38d3a99930c83392ed60a0ee3ea33299c915e55809d9a2a114a81b3f7
+
+name: scriptisto
+version: 2.2.0
+arch: x86_64
+description: A language-agnostic "shebang interpreter" that enables you to write scripts in compiled
+file: scriptisto-2.2.0.fpk
+size: 753345
+sha256: e4cbc5fd8ae46782c6a9ecd079af99e0ae869956812b3d0496e7dfffa0f7875d
 
 name: sd
 version: 1.0.0
@@ -1403,6 +4379,30 @@ file: sd-1.0.0.fpk
 size: 961773
 sha256: b7be61baa0e848b6c7c17b08ff3403b523060bff67f60b9de4dd8f302b759080
 
+name: sdns
+version: 1.9.4
+arch: x86_64
+description: A high-performance, recursive DNS resolver server with DNSSEC support, focused on
+file: sdns-1.9.4.fpk
+size: 12875082
+sha256: 8271b832d89ca1af48487091ac530cc446a043ddca7a40631261f93052c51775
+
+name: secrets-scanner
+version: 0.2.3
+arch: x86_64
+description: A high-performance secrets scanner using Aho-Corasick, regex, and entropy gating
+file: secrets-scanner-0.2.3.fpk
+size: 1763294
+sha256: ae31fc46259228604128eb4565f8786e739da6709eac14211b93aaaa96b740ca
+
+name: selene
+version: 0.33.0
+arch: x86_64
+description: A blazing-fast modern Lua linter written in Rust
+file: selene-0.33.0.fpk
+size: 3264709
+sha256: b7ae64ce4bf8d5f19fe5794090563948f5c4a3116bb0fe3eb02e0200befe05b7
+
 name: serie
 version: 0.11.4
 arch: x86_64
@@ -1410,6 +4410,30 @@ description: Git commit graph in the terminal
 file: serie-0.11.4.fpk
 size: 1698580
 sha256: cc862eb30bff6895f2f5a1c8beb6f06d80dd0613b79fa326fdb18e9b8c53cfd6
+
+name: sesh
+version: 2.40.0
+arch: x86_64
+description: Smart multiplexer session manager
+file: sesh-2.40.0.fpk
+size: 8063108
+sha256: 2c290d405c1fc4961efc0ac63daa0f44de0b575b14b3ad92d5559a445220322c
+
+name: shell2http
+version: 1.18.0
+arch: x86_64
+description: Executing shell commands via HTTP server
+file: shell2http-1.18.0.fpk
+size: 2836911
+sha256: 23bec0b0de445c513128e3b2081a1101ed45247e9a7cb671528b507275fd7bde
+
+name: shellharden
+version: 4.3.2
+arch: x86_64
+description: The corrective bash syntax highlighter
+file: shellharden-4.3.2.fpk
+size: 244012
+sha256: 5713f7a49280386e7a91919920d9d08e2a0414f628aae6cd452f4fa00db155ba
 
 name: shfmt
 version: 3.15.0
@@ -1419,6 +4443,54 @@ file: shfmt-3.15.0.fpk
 size: 1425321
 sha256: 16e9d765083089cd3c98145c0eb2ca9ae71ef1044c0524c71d56a7abbfdf7d63
 
+name: shoutrrr
+version: 0.29.0
+arch: x86_64
+description: A notification library for gophers and their furry friends
+file: shoutrrr-0.29.0.fpk
+size: 6024645
+sha256: ef7cfb97abfa1872b6dfb616af7e1bb63c6b764e4feb192e5096acea48933af7
+
+name: sigi
+version: 3.8.0
+arch: x86_64
+description: An organizing tool for terminal lovers who hate organizing
+file: sigi-3.8.0.fpk
+size: 611666
+sha256: a439aef9fca58a401be8bdcc28244b874f6b214f5f9435821939c5f7ea853166
+
+name: simple-http-server
+version: 0.8.1
+arch: x86_64
+description: Simple HTTP server
+file: simple-http-server-0.8.1.fpk
+size: 1197462
+sha256: b1eee79e4b75dbb95963fe770b96bb47f0316256b64261edfe89e3104344ca34
+
+name: sish
+version: 4.2.1
+arch: x86_64
+description: HTTP(S)/WS(S)/TCP Tunnels to localhost using only SSH
+file: sish-4.2.1.fpk
+size: 11899187
+sha256: 6dd2c295682314192be23ca06df21c5d74a0736b97675b74cca27d19c58381d2
+
+name: sizelint
+version: 0.1.6
+arch: x86_64
+description: Lint your working tree based on file size
+file: sizelint-0.1.6.fpk
+size: 1099852
+sha256: 35f94aa7e4ec270b162fcf6fd3c7425b189655dd651794ad04fa6a619f1fcc8a
+
+name: skate
+version: 1.1.0
+arch: x86_64
+description: A personal key value store
+file: skate-1.1.0.fpk
+size: 5135527
+sha256: a3d8e3dcd9f8cfde44d47f9535ed3e04f43316719f85720e82121a87519b74a8
+
 name: skim
 version: 6.0.1
 arch: x86_64
@@ -1427,6 +4499,22 @@ file: skim-6.0.1.fpk
 size: 2292020
 sha256: e6a8010f59d2d7b3017044755dc5c5ae889c20b5f7a5ffb1f0493a034b6d1db4
 
+name: slackdump
+version: 4.6.1
+arch: x86_64
+description: Save or export your private and public Slack messages, threads, files, and users locally
+file: slackdump-4.6.1.fpk
+size: 16069461
+sha256: d53ef3b8b6fabe2328f56b2435c8b641c0d19efe752e9c46c0b21afe4ff8470c
+
+name: sleek
+version: 0.5.0
+arch: x86_64
+description: Sleek is a CLI tool for formatting SQL files
+file: sleek-0.5.0.fpk
+size: 513949
+sha256: ffdf70a2e7fb72bd01a0d8d7881b238078d0d028b6193df89113b296dc8e9888
+
 name: slides
 version: 0.9.0
 arch: x86_64
@@ -1434,6 +4522,30 @@ description: Presentations in the terminal
 file: slides-0.9.0.fpk
 size: 6476741
 sha256: a1dd78330b69fae9869be7cd649e669f0bf8561e5e0f4b2c5ebcee5201931a5f
+
+name: snazy
+version: 0.59.1
+arch: x86_64
+description: Snazy is a snazzy json log viewer
+file: snazy-0.59.1.fpk
+size: 1509963
+sha256: 0a5a811c593b0d3f6ed804ae887152e3709d5348c3561866db32dd00b0077e14
+
+name: somo
+version: 1.4.1
+arch: x86_64
+description: A human-friendly alternative to netstat for socket and port monitoring on Linux and macOS
+file: somo-1.4.1.fpk
+size: 1090670
+sha256: 4f859cbd0c618c2a565edef0c39ba67344ff92937d4120e79329333e3608c76b
+
+name: sonar
+version: 0.10.1
+arch: x86_64
+description: CLI tool for inspecting and managing services listening on localhost ports
+file: sonar-0.10.1.fpk
+size: 7817568
+sha256: 682be881a3ec839c976b7faa9045691135332825460ac23efca9059c72876141
 
 name: sops
 version: 3.13.3
@@ -1450,6 +4562,78 @@ description: Marks pauses in a command's output
 file: spacer-0.5.0.fpk
 size: 1279251
 sha256: 145e0e7bbd59d5aedb29a137abad2b3a2b0003a25e747603e6e84886990af6d5
+
+name: speedtest-go
+version: 1.8.3
+arch: x86_64
+description: CLI and Go API to Test Internet Speed using speedtest.net
+file: speedtest-go-1.8.3.fpk
+size: 3591072
+sha256: f5121cd2f245aa4d56a9f08df883afc33120ac625d857107f6b6e16776cfc32e
+
+name: spot
+version: 1.22.0
+arch: x86_64
+description: A user-friendly and efficient tool for the effortless deployment and configuration of
+file: spot-1.22.0.fpk
+size: 15029174
+sha256: f243add2f233e865175688f2c2988791da03659a645117f9edba30401bf3389d
+
+name: spr
+version: 0.17.6
+arch: x86_64
+description: Stacked Pull Requests on GitHub
+file: spr-0.17.6.fpk
+size: 5963777
+sha256: b0cd69e5303fe910f7c1f7df70639cb6e9bd45b83899e0cd590229353e969633
+
+name: sptlrx
+version: 1.3.1
+arch: x86_64
+description: Synchronized lyrics in your terminal
+file: sptlrx-1.3.1.fpk
+size: 3736321
+sha256: ea3e45a59f17654cf7c2b79b883001ffd7e02546d6acb13695e6d9869cdeb945
+
+name: sqly
+version: 1.8.3
+arch: x86_64
+description: Executes SQL against CSV, TSV, LTSV, JSON, JSONL, Parquet, Microsoft Excel , ACH, and
+file: sqly-1.8.3.fpk
+size: 13188405
+sha256: 5be88d27e6907e6d44edc55d1d95ef4e02614a4f18db90456d8cf385ba493353
+
+name: squawk
+version: 2.77.0
+arch: x86_64
+description: Linter for Postgresql focused on database migrations
+file: squawk-2.77.0.fpk
+size: 8939852
+sha256: 551fdcc7dbb6586568e5a114aba57b26b4332fd1dab010b30783267921ad2f7e
+
+name: sshesame
+version: 0.0.39
+arch: x86_64
+description: An easy to set up and use SSH honeypot, a fake SSH server that lets anyone in and logs
+file: sshesame-0.0.39.fpk
+size: 4342362
+sha256: df5c60be5fbc8880d2f433a33b2c1ad722e967b6be34dc34969a2ab2adbc827d
+
+name: sshportal
+version: 1.19.5
+arch: x86_64
+description: Simple, fun and transparent SSH (and telnet) bastion server
+file: sshportal-1.19.5.fpk
+size: 4989059
+sha256: 7b7714d21302ea2f6e5f582769b4648a154499f17109dc8441d3257108daeabb
+
+name: sshw
+version: 1.1.2
+arch: x86_64
+description: Ssh client wrapper for automatic login
+file: sshw-1.1.2.fpk
+size: 2722500
+sha256: 1ea99d418aefcf725d4f4fddbd5c736be28754f79495935402d9c22f8316df4a
 
 name: st
 version: 0.9.3
@@ -1479,6 +4663,22 @@ file: starship-1.28.1.fpk
 size: 5483075
 sha256: 21592bc831c6203c2362179704304b296ef407d72b6fe856c6fa84dac360d85b
 
+name: step
+version: 0.31.1
+arch: x86_64
+description: A zero trust swiss army knife for working with X509, OAuth, JWT, OATH OTP, etc
+file: step-0.31.1.fpk
+size: 13995079
+sha256: a8a22f558cd1b1a1b9e285aea9e1642f8ce8a4328c045b31f77122cfe18ab12b
+
+name: step-ca
+version: 0.31.0
+arch: x86_64
+description: A private certificate authority (X.509 & SSH) & ACME server for secure automated
+file: step-ca-0.31.0.fpk
+size: 16204285
+sha256: 338de8bdeeada25c1b44b8418fdfe8e3202bab62355f5d9dd1202c644ad62ced
+
 name: stern
 version: 1.35.0
 arch: x86_64
@@ -1486,6 +4686,14 @@ description: Logs of many Kubernetes pods
 file: stern-1.35.0.fpk
 size: 14497550
 sha256: 437ca8ad1c5f4bdf83d6f94f11de86707750bddbaa1f3d872741ef6bdb08465c
+
+name: stew
+version: 0.6.0
+arch: x86_64
+description: An independent package manager for compiled binaries
+file: stew-0.6.0.fpk
+size: 4261612
+sha256: 0a8d440ced995f14faa737ddb9179938a85d7daff2a979e1f5774aebf61a080c
 
 name: strace
 version: 7.2
@@ -1495,6 +4703,14 @@ file: strace-7.2.fpk
 size: 529000
 sha256: fe56c677e7e72e4a6d00ae312cc0464b990288c861c11cb19fd2bfe81eadb1b6
 
+name: sttr
+version: 0.2.30
+arch: x86_64
+description: Cross-platform, cli app to perform various operations on string
+file: sttr-0.2.30.fpk
+size: 3235972
+sha256: c793c4eaab8ecaa36acaaa8da87ec0e4da9b132ac3d7daa781b52f00ac7ae6b6
+
 name: stylua
 version: 2.7.0
 arch: x86_64
@@ -1502,6 +4718,22 @@ description: Lua code formatter
 file: stylua-2.7.0.fpk
 size: 2466427
 sha256: 57e6ff668d59f2501342c1881bdb5c2e454bdf47c7d9d727c6c29074c678edea
+
+name: summon
+version: 0.14.1
+arch: x86_64
+description: CLI that provides on-demand secrets access for common DevOps tools
+file: summon-0.14.1.fpk
+size: 7569558
+sha256: 81793f9c9f5a04c865c65d50c676b71603fee950f7a76091ff66a648852855e6
+
+name: supercronic
+version: 0.2.52
+arch: x86_64
+description: Cron for containers
+file: supercronic-0.2.52.fpk
+size: 4312386
+sha256: 7dcca3f344a7199909a5f844b791a322fa307f35b4fc471579685ac6753379a3
 
 name: superfile
 version: 1.6.1
@@ -1511,6 +4743,62 @@ file: superfile-1.6.1.fpk
 size: 8178410
 sha256: 2dd99c8ea780a12871a0ec20759cdce60f29f33e5ab4989e807992b1121df1de
 
+name: surge
+version: 0.13.1
+arch: x86_64
+description: Blazing fast TUI download manager built in Go for power users
+file: surge-0.13.1.fpk
+size: 6616215
+sha256: 370867cb1237de97331f3c00d2c8ce6c28c4e78fea1bbc9a10bb127f52a2e3dd
+
+name: svgbob
+version: 0.7.6
+arch: x86_64
+description: Transform your ascii diagrams into happy little SVG
+file: svgbob-0.7.6.fpk
+size: 716720
+sha256: 129f0256d6db7d3982019779c7a038e54fe31bae4e96df8e6c0e6ed05b57d60a
+
+name: svls
+version: 0.2.14
+arch: x86_64
+description: SystemVerilog language server
+file: svls-0.2.14.fpk
+size: 5667704
+sha256: c532627132e9e803de916a8eb3886ed380aa3dcb819afe1570983d48d562e205
+
+name: svu
+version: 3.4.4
+arch: x86_64
+description: Semantic version utility
+file: svu-3.4.4.fpk
+size: 3861149
+sha256: 7747301d8132cc61b10b344024ab44223bd082b002de8726434229174de9e239
+
+name: syncthing
+version: 2.2.0
+arch: x86_64
+description: Keeps folders the same on all your computers
+file: syncthing-2.2.0.fpk
+size: 15156616
+sha256: 21e20c264ff967f93d0b2d5b8c72a75d93aba0e02fb881c7ebdf9ac8fa908b32
+
+name: systemfd
+version: 0.4.6
+arch: x86_64
+description: A convenient helper for passing sockets into another process. Best to be combined with
+file: systemfd-0.4.6.fpk
+size: 644545
+sha256: 1e57bb62f42b55654bc17c06b65def2835ef9f466590d0ae282d1137de32592b
+
+name: systeroid
+version: 0.4.6
+arch: x86_64
+description: A more powerful alternative to sysctl
+file: systeroid-0.4.6.fpk
+size: 1290354
+sha256: 628fc537c2734dfc1b91ef69326d20f38de07e6b37a314a384127a106e4f7aa0
+
 name: tabiew
 version: 0.16.0
 arch: x86_64
@@ -1518,6 +4806,14 @@ description: View and query CSV and Parquet files (tw)
 file: tabiew-0.16.0.fpk
 size: 26107898
 sha256: d7b8db617ebbf7850a9b3fb31cd0729ec85a57bd41dacfe5f5e0d9ca2a83c004
+
+name: talisman
+version: 1.37.0
+arch: x86_64
+description: Using a pre-commit hook, Talisman validates the outgoing changeset for things that look
+file: talisman-1.37.0.fpk
+size: 4184097
+sha256: b7cc3318d687a37a4ef4a16a467187756223972bef7e16cb8820e6e0bafcd53d
 
 name: taplo
 version: 0.10.0
@@ -1535,6 +4831,22 @@ file: task-3.55.0.fpk
 size: 18153359
 sha256: 203b1e24e59df318481a71e257cd56904ea89472f83b8281c166bfbd7e7a5196
 
+name: tclock
+version: 0.6.1
+arch: x86_64
+description: A clock app in terminal
+file: tclock-0.6.1.fpk
+size: 1626697
+sha256: 1874d93cbdc55055b90aaf4d1b9a16ceb6687624269b40ee2710de84eb35a1d8
+
+name: tcping
+version: 2.8.0
+arch: x86_64
+description: Ping TCP ports using tcping. Inspired by Linux's ping utility. Written in Go
+file: tcping-2.8.0.fpk
+size: 4410575
+sha256: d3489b5b9af1f384c958a9f90fe1f539bb4872392187281168e0b6ab120d67d5
+
 name: tealdeer
 version: 1.9.1
 arch: x86_64
@@ -1542,6 +4854,14 @@ description: Short, practical help pages for commands (tldr)
 file: tealdeer-1.9.1.fpk
 size: 1741055
 sha256: b71fcc7d801c3d23de44b370bebbf141788238c82108c37f98501f515fb4bc7c
+
+name: teip
+version: 2.2.0
+arch: x86_64
+description: Masking tape to help commands "do one thing well"
+file: teip-2.2.0.fpk
+size: 988092
+sha256: 20000996035b37b50f718559e30d17acc9601210ef588bb94b868d6cc54ee869
 
 name: television
 version: 0.15.9
@@ -1551,6 +4871,14 @@ file: television-0.15.9.fpk
 size: 3791447
 sha256: f91793182b21dda2bd5ba15a23259c6bba0bcffbadd9eb21c9bcc67b3adfdf95
 
+name: tengo
+version: 3.0.0
+arch: x86_64
+description: A fast script language for Go
+file: tengo-3.0.0.fpk
+size: 1539535
+sha256: 8e03b06330340d67ac3c582979bfe9dabf00ec2fb03fb9e3e922562d2aa6f62e
+
 name: tere
 version: 1.6.0
 arch: x86_64
@@ -1558,6 +4886,102 @@ description: Fast directory browser instead of cd and ls
 file: tere-1.6.0.fpk
 size: 1146161
 sha256: e377c2235da0faa978e333b5efd55967415b7b0837b86e0bad96bb187cae1bb9
+
+name: termdown
+version: 0.10.0
+arch: x86_64
+description: Render Markdown with large-font headings in the terminal via Kitty graphics protocol
+file: termdown-0.10.0.fpk
+size: 5904904
+sha256: 407f1454adcf9d95cd38e53564fde2d2b9a5e239d3575f42e409fcf86ae62658
+
+name: terminal-light
+version: 1.9.1
+arch: x86_64
+description: Tells you whether your terminal is dark or light
+file: terminal-light-1.9.1.fpk
+size: 243258
+sha256: e1a28dc4b5a7a6e8947b449a93a97c3a31499adb591c92903aeb2463204fa265
+
+name: terminal-parrot
+version: 1.2.1
+arch: x86_64
+description: The party parrot, in your terminal
+file: terminal-parrot-1.2.1.fpk
+size: 1041115
+sha256: 5b0ac4e6d3f7414378d7909ee7bc77993a752f58da3deebbb56712057e8d2ef8
+
+name: termshark
+version: 2.4.0
+arch: x86_64
+description: A terminal UI for tshark, inspired by Wireshark
+file: termshark-2.4.0.fpk
+size: 6868320
+sha256: af76905b982ec20a61515433e2c72b5dcde1856870b74c6c4a5b8b00dd1e4e76
+
+name: termshot
+version: 0.6.1
+arch: x86_64
+description: Creates screenshots based on terminal command output
+file: termshot-0.6.1.fpk
+size: 2197423
+sha256: b946e3f70884376ddcdc9dc044d6543dc5888dde1417d1ec7fb72b74a77bef15
+
+name: termsvg
+version: 0.13.0
+arch: x86_64
+description: Record, share and export your terminal as an animated SVG image. Now with support for
+file: termsvg-0.13.0.fpk
+size: 4234905
+sha256: 1f8b2be41bab4a6f7bb03b4736e7ef598d9e262e8e8800930c8344ad6abbc46b
+
+name: terraform-docs
+version: 0.25.1
+arch: x86_64
+description: Generate documentation from Terraform modules in various output formats
+file: terraform-docs-0.25.1.fpk
+size: 7352621
+sha256: de1ca735f0365d20f80b60e1e886a66cf465e63824b21b9eba8f66a351d76cc9
+
+name: tetrigo
+version: 0.2.0
+arch: x86_64
+description: Play Tetris in your terminal
+file: tetrigo-0.2.0.fpk
+size: 3393048
+sha256: fd73f37dc7e50a349a8e67637618efb6cee833fdab497ab41866277b3dfeff81
+
+name: tftpd
+version: 1.0.0
+arch: x86_64
+description: Multithreaded TFTP server daemon
+file: tftpd-1.0.0.fpk
+size: 318645
+sha256: bfcf3cc029f228c0a5bcfcca3c3131268b85ac0b76d15783c7d03a6d22c11c86
+
+name: tgpt
+version: 2.17.0
+arch: x86_64
+description: AI in your terminal for free
+file: tgpt-2.17.0.fpk
+size: 7038634
+sha256: e23f616fcc809f1415059b887227ff00d86314d064429a4d374773c1c6b685eb
+
+name: the-way
+version: 0.20.3
+arch: x86_64
+description: A code snippets manager for your terminal
+file: the-way-0.20.3.fpk
+size: 4345723
+sha256: a2dd962fb22beda786f37b244808c444d1f5b4a551f36698661d17bd29e0b4ee
+
+name: thokr
+version: 0.7.1
+arch: x86_64
+description: Sleek typing tui with visualized results and historical logging
+file: thokr-0.7.1.fpk
+size: 775698
+sha256: 582abfbc6f2b0de25324e440b7ddb8f2d45210bec32e760462126424e399cd3d
 
 name: ticker
 version: 5.3.0
@@ -1567,6 +4991,30 @@ file: ticker-5.3.0.fpk
 size: 3702075
 sha256: 64e400718971e2fdab51169bbbc5d52cd8223d86acd8a43c707b354bdc7c9285
 
+name: tickrs
+version: 0.15.0
+arch: x86_64
+description: Realtime ticker data in your terminal
+file: tickrs-0.15.0.fpk
+size: 3039992
+sha256: 4f9f7be4ffc5601aafb05d7accd07452387c1b43a4810a84d469c024a0cf7e1b
+
+name: tidy-viewer
+version: 1.8.93
+arch: x86_64
+description: Head, but for CSV files and with color
+file: tidy-viewer-1.8.93.fpk
+size: 2713744
+sha256: f3d824607451db6cf16e76dbcba394732d9c37f406d141903d133bd6b074ec11
+
+name: tml
+version: 0.7.1
+arch: x86_64
+description: A tiny markup language for terminal output. Makes formatting output in CLI apps easier
+file: tml-0.7.1.fpk
+size: 729642
+sha256: d519450ee3845bb1ec5eaee0700c20806ea1b566c182c9d0932c2a2b66dd0e9e
+
 name: tmux
 version: 3.8
 arch: x86_64
@@ -1574,6 +5022,22 @@ description: Terminal multiplexer: several shells in one terminal, sessions that
 file: tmux-3.8.fpk
 size: 611163
 sha256: 0342de0b6730435254bb196155715ec16e208f44e4058c316bc53baf755d494d
+
+name: tock
+version: 2.6.0
+arch: x86_64
+description: Tock is a powerful time tracking tool for the command line. It saves activity logs as
+file: tock-2.6.0.fpk
+size: 6206368
+sha256: 010b8516cd87be41b8323c4910b93c87b36ccb7c7dc4b01089c1d4937f4485e2
+
+name: todoist
+version: 0.25.0
+arch: x86_64
+description: Todoist CLI Client. I Todoist and CLI
+file: todoist-0.25.0.fpk
+size: 4105514
+sha256: 54812f7f89e20a2e9f812721667cdc411799971587f8ae9f4735df07d1dd97b6
 
 name: tokei
 version: 15.0.0
@@ -1591,6 +5055,38 @@ file: tokio-console-0.1.14.fpk
 size: 2963667
 sha256: 158a372d55d6338ed4f0a2d96635e110f2d92b5621773fed09aec54003f547fe
 
+name: toxiproxy
+version: 2.13.0
+arch: x86_64
+description: A TCP proxy to simulate network and system conditions for chaos and resiliency testing
+file: toxiproxy-2.13.0.fpk
+size: 9132437
+sha256: e4714a19744e26c1d9a9c5e151a3151374ebf1435d4169cd42e58220ef3bc0ff
+
+name: tproxy
+version: 0.9.2
+arch: x86_64
+description: A cli tool to proxy and analyze TCP connections
+file: tproxy-0.9.2.fpk
+size: 2405417
+sha256: 520fac70c9beb64bb4ef6981361dabf20b176a60585cae0747478ca4652bcedc
+
+name: tran
+version: 0.1.43
+arch: x86_64
+description: Securely transfer and send anything between computers with TUI
+file: tran-0.1.43.fpk
+size: 8245746
+sha256: d3bc40bcd1c7353eb97a29d9ac665c7ba73bdfcf2e464515403625e8b0ce4822
+
+name: transfer
+version: 1.7.0
+arch: x86_64
+description: Easy and fast file sharing from the command-line
+file: transfer-1.7.0.fpk
+size: 11965810
+sha256: af73b07d13b6d0a947c43a2a67fd6bf358ca416426a93cbc47d4940fece45f79
+
 name: trashy
 version: 2.0.0
 arch: x86_64
@@ -1598,6 +5094,22 @@ description: Trash can for the command line (trash)
 file: trashy-2.0.0.fpk
 size: 1527193
 sha256: ea265afca265757bf4ba4e783ad57517e9df06ec9d197c3c4608e919cf7359fe
+
+name: trdsql
+version: 1.2.3
+arch: x86_64
+description: CLI tool that can execute SQL queries on CSV, LTSV, JSON, YAML and TBLN. Can output to
+file: trdsql-1.2.3.fpk
+size: 5514848
+sha256: 71d55c157bb9a33743d88083efefc14f74cc09efa756906e4b40d58fd3996182
+
+name: tre
+version: 0.4.0
+arch: x86_64
+description: Tree command, improved
+file: tre-0.4.0.fpk
+size: 856385
+sha256: 06e0f1f2cc2e4e1d5978a6413a8611b572dbaf2b50360768117576878f2e09a7
 
 name: tree
 version: 2.3.2
@@ -1607,6 +5119,30 @@ file: tree-2.3.2.fpk
 size: 76185
 sha256: e982c5383a5769189eb25262f6190d4c609cade64b61b1ee8cf2bce2e4a498b4
 
+name: tree-sitter
+version: 0.27.3
+arch: x86_64
+description: CLI tool for developing, testing, and using Tree-sitter parsers
+file: tree-sitter-0.27.3.fpk
+size: 3910487
+sha256: b133ee8c975244ab0926bf3ee4de5425f07db5463a69b1ec53e96c7adc3684ba
+
+name: treefmt
+version: 0.6.1
+arch: x86_64
+description: One CLI to format your repo
+file: treefmt-0.6.1.fpk
+size: 1239404
+sha256: d5fca4e6538db51bae5ad4ead6503886947630be0d7b8ed0a6164efb5801f07d
+
+name: treehouse
+version: 3.1.8
+arch: x86_64
+description: Manage worktrees without managing worktrees
+file: treehouse-3.1.8.fpk
+size: 3964863
+sha256: d173ba15befbdcd6cca610b6abb6704fce0b49c2d002d6694ed8b5b69edc3676
+
 name: trippy
 version: 0.13.0
 arch: x86_64
@@ -1615,6 +5151,46 @@ file: trippy-0.13.0.fpk
 size: 3565222
 sha256: b3d616e1f147aaed67dad1f19fbf6edb6989544ff765c56d03ee161de9af72c2
 
+name: trzsz-ssh
+version: 0.1.30
+arch: x86_64
+description: Trzsz-ssh ( tssh ) is an ssh client designed as a drop-in replacement for the openssh
+file: trzsz-ssh-0.1.30.fpk
+size: 8837649
+sha256: c80feb78c7049c62ecfe2a6af6e1b7d84f56278a666f471100e497ce05885616
+
+name: tsshd
+version: 0.1.12
+arch: x86_64
+description: Tsshd is a UDP-based SSH server built for unreliable networks. It supports seamless
+file: tsshd-0.1.12.fpk
+size: 4416812
+sha256: 17a6207aa56427a7c4b05a86d06d8716ce930449342ffb171dfdef90edc1e70f
+
+name: ttdl
+version: 6.2.5
+arch: x86_64
+description: TTDL - Terminal ToDo List manager
+file: ttdl-6.2.5.fpk
+size: 1527676
+sha256: c1efbcaa32e11dcf460cbf1ff3d69f0fa455e1360d8c439cd08515b74aaa1bb8
+
+name: ttf2woff2
+version: 0.14.1
+arch: x86_64
+description: A Pure Rust library and CLI for compressing TTF and OTF fonts to WOFF2 format
+file: ttf2woff2-0.14.1.fpk
+size: 1011229
+sha256: 5141ea269692107af0cf9eee8e2c7eec51252184a1183e7d4395c2b05e5914df
+
+name: ttt
+version: 2.1.0
+arch: x86_64
+description: TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that
+file: ttt-2.1.0.fpk
+size: 8762291
+sha256: aff8fde66faba1715e478bd992cb9a18af37e42257ae535ddc19721d3ba2eeef
+
 name: ttyper
 version: 1.6.0
 arch: x86_64
@@ -1622,6 +5198,70 @@ description: Typing test in the terminal
 file: ttyper-1.6.0.fpk
 size: 878422
 sha256: 284297a82d68ec5a7fd8dd13b4e7d1fa04f77721b458cb11ab51a2d265a6e565
+
+name: tuc
+version: 1.3.0
+arch: x86_64
+description: When cut doesn't cut it
+file: tuc-1.3.0.fpk
+size: 785429
+sha256: 4d5954862ce081732fa472bf54957e05a1a8da6f10cfb1e2023a914a0488106d
+
+name: tuckr
+version: 0.13.1
+arch: x86_64
+description: Super powered GNU Stow replacement
+file: tuckr-0.13.1.fpk
+size: 827895
+sha256: 44dd2dcdcb78250adcda25d0a23b6d759339c960fa68890a7c24fd71fadbb440
+
+name: tui-journal
+version: 0.18.0
+arch: x86_64
+description: Tui app allows writing and managing journals/notes from within the terminal With
+file: tui-journal-0.18.0.fpk
+size: 3619449
+sha256: c5b97201ee7b44c1cb891712dfa0841cd5244bc5f1016e01d1469abdd9019963
+
+name: tuicr
+version: 0.31.0
+arch: x86_64
+description: A code review TUI with vim keybindings: review any diff like a GitHub pull request, right
+file: tuicr-0.31.0.fpk
+size: 7587721
+sha256: 5f0f636527549fd320180b207f77f48c657b52ca9ec9e6c9bad9322b44f646b7
+
+name: tuifeed
+version: 0.4.2
+arch: x86_64
+description: A terminal feed reader with a fancy ui
+file: tuifeed-0.4.2.fpk
+size: 2865115
+sha256: 0d666a9355e5b0e68528ae61ecdaa8f236fc10f1ec0a745b213a20278c893b2a
+
+name: tun2socks
+version: 2.7.0
+arch: x86_64
+description: Tun2socks - powered by gVisor TCP/IP stack
+file: tun2socks-2.7.0.fpk
+size: 4596179
+sha256: fb25816893465ee13156ba9fd00407f95562efe493d096672d7fc50a33eda645
+
+name: typeracer
+version: 2.2.0
+arch: x86_64
+description: A terminal typing game. Race to see the fastest time you can get
+file: typeracer-2.2.0.fpk
+size: 4262589
+sha256: 2c6453b3d2411a6845a9b3ae0254ecefb71b13be1c7582b69131ee5bdac853de
+
+name: typioca
+version: 3.1.0
+arch: x86_64
+description: Cozy typing speed tester in terminal
+file: typioca-3.1.0.fpk
+size: 4296382
+sha256: 620ba8a1288bf518962c17a59fc85818f03e7c798ba27f3bed122ae5a93529a2
 
 name: typos
 version: 1.53.0
@@ -1639,6 +5279,46 @@ file: tz-0.8.0.fpk
 size: 1616160
 sha256: f343d2392e4c602b18f0328ce9295568c640369d4d85f7af2adcce82e71a21d2
 
+name: ucg
+version: 0.8.0
+arch: x86_64
+description: A configuration generation grammar
+file: ucg-0.8.0.fpk
+size: 2002028
+sha256: 905d27431f2c3c18add5332ce13055b6ae6e3d922929b451c78010cef8739e33
+
+name: ulid
+version: 0.1.12
+arch: x86_64
+description: A very simple CLI to generate and parse ULIDs
+file: ulid-0.1.12.fpk
+size: 425355
+sha256: ea0917a06162891d6916c7aeec2510bf74d5b53a9a577c9363b19513369c5774
+
+name: uncomment
+version: 3.12.3
+arch: x86_64
+description: A CLI tool to remove comments from code using tree-sitter for accurate parsing
+file: uncomment-3.12.3.fpk
+size: 3743958
+sha256: 1fb8929e54c320d807fd5272ae8949d90f0b07c35cca6a4ff58c1019db4e4cce
+
+name: unfurl
+version: 0.4.3
+arch: x86_64
+description: Pull out bits of URLs provided on stdin
+file: unfurl-0.4.3.fpk
+size: 2683292
+sha256: 31a10f313e51b6fe18576b58231e0582555ee02addddb46ff7f4e476f60d35c5
+
+name: unpayload
+version: 0.1.2
+arch: x86_64
+description: Extract partition images from Android OTA payloads, full and incremental
+file: unpayload-0.1.2.fpk
+size: 1970274
+sha256: a7a40d11cdec51b8b02b3b9ed4554b722f7389d879682332e350631fbaf8aad6
+
 name: unzip
 version: 6.0-31
 arch: x86_64
@@ -1647,6 +5327,62 @@ file: unzip-6.0-31.fpk
 size: 449211
 sha256: 2cd142372b234f15a19c76abc5bb7815ecd4466be0d7d6b0e418244b63e9091d
 
+name: updo
+version: 0.7.0
+arch: x86_64
+description: Uptime monitoring CLI tool with alerting and advanced settings
+file: updo-0.7.0.fpk
+size: 9099987
+sha256: 7da91833b91226a5e9f22bebe5db37f0cfbebbb6bdf604953d1a8bf56fa27da9
+
+name: upterm
+version: 0.41.1
+arch: x86_64
+description: Instant Terminal Sharing
+file: upterm-0.41.1.fpk
+size: 8620216
+sha256: 6d145b896be733323e1d7f08bbcf1868eb275d82ada5e3ed8d34e813443144f7
+
+name: usage
+version: 8.0.0
+arch: x86_64
+description: CLI for working with usage-based CLIs
+file: usage-8.0.0.fpk
+size: 4722431
+sha256: 9b35fdc27ba7c175038869bb4ce45052da9cdb825aa07a0157a56d8b7d5f005e
+
+name: uuinfo
+version: 0.8.0
+arch: x86_64
+description: Tool to debug unique identifiers (UUID, ULID, Snowflake, etc)
+file: uuinfo-0.8.0.fpk
+size: 934476
+sha256: bcfeea514bab672bb5bae66cdede38c187a70d5a2542fa93e27f72d45600acbe
+
+name: uutils-coreutils
+version: 0.13.0
+arch: x86_64
+description: Coreutils ~ GNU coreutils (updated); implemented as universal (cross-platform) utils
+file: uutils-coreutils-0.13.0.fpk
+size: 5058650
+sha256: 7bd5f81d58b051e615303d114882867822c167ee5a021399e8cb44a8600a0f86
+
+name: uutils-diffutils
+version: 0.6.0
+arch: x86_64
+description: A CLI app for generating diff files
+file: uutils-diffutils-0.6.0.fpk
+size: 814407
+sha256: 9a518330099775a16ab8cfb67d4d9b10b152f9dd62ae98ebbf7bca08ab94f0f1
+
+name: vale
+version: 3.33.2
+arch: x86_64
+description: A markup-aware linter for prose built with speed and extensibility in mind
+file: vale-3.33.2.fpk
+size: 13242894
+sha256: a14d972d14359ba2d2106757af3eee69a88e760ed4f013d755856e7ad03da1e3
+
 name: vegeta
 version: 12.13.0
 arch: x86_64
@@ -1654,6 +5390,22 @@ description: HTTP load testing
 file: vegeta-12.13.0.fpk
 size: 4883373
 sha256: 2f4eceedbed0473c9fccee052483efbd589f2d6d63bfd0fe91851058ecede82c
+
+name: venom
+version: 1.3.0
+arch: x86_64
+description: Runs integration tests written in YAML
+file: venom-1.3.0.fpk
+size: 15791660
+sha256: 480d1f10acfc4c6ac7525ede1fd46fe160df6cd5d4e7c3034997f17bc02dc025
+
+name: viddy
+version: 1.3.1
+arch: x86_64
+description: A modern watch command
+file: viddy-1.3.1.fpk
+size: 3283728
+sha256: c51fbb9de1640543f83132fb7c8eb496287344206501a4cfe7b9b2227c70821a
 
 name: viu
 version: 1.7.0
@@ -1671,6 +5423,30 @@ file: vivid-0.10.1.fpk
 size: 496095
 sha256: bb38824e322472319f5ed48e1620ef56ac3698accda4f81ff5429cb8d73a6084
 
+name: vopono
+version: 1.0.2
+arch: x86_64
+description: Launch applications via VPN tunnels using temporary network namespaces
+file: vopono-1.0.2.fpk
+size: 6076910
+sha256: 8cc4292de337236ee09da0aa8c7bde9e3b385693de683f50f95b3a001801b40e
+
+name: vultr-cli
+version: 3.12.0
+arch: x86_64
+description: Official command line tool for Vultr services
+file: vultr-cli-3.12.0.fpk
+size: 3988316
+sha256: 03f2a833ac39a768ae3ec498c0b76169c1cf46f552ab9a0741fe0f3a0f42713e
+
+name: wait4x
+version: 3.7.3
+arch: x86_64
+description: Wait4X allows you to wait for a port or a service to enter the requested state
+file: wait4x-3.7.3.fpk
+size: 10247096
+sha256: 0498cef30fea28ec6e1979bcd3de6fb8c9939a3decf10be0e62916578b3e09cb
+
 name: walk
 version: 1.14.0
 arch: x86_64
@@ -1678,6 +5454,30 @@ description: Terminal file navigator
 file: walk-1.14.0.fpk
 size: 3308539
 sha256: 619c0d1d2fbf8da44debb3105d3fa3a45c6fe167ce3390d10f0a12a86badce95
+
+name: wallust
+version: 3.5.1
+arch: x86_64
+description: Generate a 16 color scheme based on an image
+file: wallust-3.5.1.fpk
+size: 2381716
+sha256: a4160ed4a449d87511e3145e8c96a2ad0e867950228f94d81948912f7992bed0
+
+name: wasm-tools
+version: 1.264.0
+arch: x86_64
+description: CLI tools for interoperating with WebAssembly files
+file: wasm-tools-1.264.0.fpk
+size: 6280049
+sha256: 173c6739ad26518985d7e373ab538828ff2619f0e1f2752a77cca1bed01d44d7
+
+name: wasmi
+version: 2.0.6
+arch: x86_64
+description: WebAssembly interpreter
+file: wasmi-2.0.6.fpk
+size: 1744717
+sha256: 58461abe5d8a1d129143c4121bc154fc6683ac83eec52b4d6a4ff03ac1da31a9
 
 name: watchexec
 version: 2.10.0
@@ -1695,6 +5495,14 @@ file: websocketd-0.4.1.fpk
 size: 2927336
 sha256: 53053a3187a0c09f0bec7f430ab895884244a5a75ddc5b30f4355cdd04b13ec6
 
+name: wego
+version: 3.1
+arch: x86_64
+description: Weather app for the terminal
+file: wego-3.1.fpk
+size: 3147516
+sha256: 43216f49a0a7c88116563b7b9b5b8d2a65b3d12c672839069c38fb460a1d8c0c
+
 name: wget
 version: 1.25.0
 arch: x86_64
@@ -1705,6 +5513,38 @@ file: wget-1.25.0.fpk
 size: 2126906
 sha256: 997f6a086e4b5c8cab4bdc2f58f164cd44ef0a55d16425eaefc20fd8e3d15d8d
 
+name: whitespace-sifter
+version: 2.5.0
+arch: x86_64
+description: Sift duplicate whitespaces away
+file: whitespace-sifter-2.5.0.fpk
+size: 401007
+sha256: 003a7e9d1c6e13d4bdfded8bbc15d164726e5502fd58a7b9618ccd46469d3f19
+
+name: whoami
+version: 1.12.0
+arch: x86_64
+description: Tiny Go server that prints os information and HTTP request to output
+file: whoami-1.12.0.fpk
+size: 4801359
+sha256: 9286112f8e6e4559f00335effec42580700852ed4dfdbecf7c258556af48824c
+
+name: whosthere
+version: 0.9.0
+arch: x86_64
+description: Local Area Network discovery tool with an interactive Terminal User Interface (TUI)
+file: whosthere-0.9.0.fpk
+size: 7021792
+sha256: 0340a1090ea8a670b3086b05bd628a2990174bbec58cfae3cb1db4cf0c1ac129
+
+name: wifitui
+version: 0.13.0
+arch: x86_64
+description: Fast featureful friendly wifi terminal UI
+file: wifitui-0.13.0.fpk
+size: 2618484
+sha256: 998d866f489c4984b6715ed7af8a442fdca4b98933517bf9fd904910f3123311
+
 name: wild
 version: 0.11.0
 arch: x86_64
@@ -1712,6 +5552,14 @@ description: Very fast linker
 file: wild-0.11.0.fpk
 size: 3959192
 sha256: cc00929a4052eb393ebf753a02e58eb3bef6892b1a5a05bf7dd04d1d6eaae621
+
+name: wireguard-go
+version: 0.0.20250522
+arch: x86_64
+description: WireGuard VPN without a kernel module
+file: wireguard-go-0.0.20250522.fpk
+size: 1447592
+sha256: cc74fc44ee9180d2dc6aafff4e28193dbbf87c17df74945643011371e9d51568
 
 name: wireproxy
 version: 1.1.3
@@ -1721,6 +5569,38 @@ file: wireproxy-1.1.3.fpk
 size: 4068966
 sha256: b9f43af01d2d8b4fd59fb259ad387706c299159f890144fac2551e59b8e67870
 
+name: witr
+version: 0.5.0
+arch: x86_64
+description: Why is this running? Trace any process, port, container, or file back to what started it
+file: witr-0.5.0.fpk
+size: 3573461
+sha256: 77498e7530cc370c393711c4cdfe0fe37c6ed8ff1018693364c7727ea1c6b13a
+
+name: wol
+version: 0.3.0
+arch: x86_64
+description: Wake up your devices with a single command or click. A Wake-On-LAN tool that works via
+file: wol-0.3.0.fpk
+size: 4143187
+sha256: 180122f1e639d833ad590b38ec5ef793935bbd60d8d94dec7ef59d268b9dfda8
+
+name: wormhole-william
+version: 1.0.8
+arch: x86_64
+description: End-to-end encrypted file transfer. A magic wormhole CLI and API in Go (golang)
+file: wormhole-william-1.0.8.fpk
+size: 3843838
+sha256: 28d1a25a31e7b5bec2cdee5c08119e2dc7f520e7646622ce2a3141c561e57616
+
+name: writefreely
+version: 0.17.3
+arch: x86_64
+description: A clean, Markdown-based publishing platform made for writers. Write together and build a
+file: writefreely-0.17.3.fpk
+size: 9266070
+sha256: bdd43ebe6b112851fc29631ed69df0154711388579c6268dd23215cce4d69d58
+
 name: wtfutil
 version: 0.51.1
 arch: x86_64
@@ -1728,6 +5608,14 @@ description: Personal dashboard for the terminal
 file: wtfutil-0.51.1.fpk
 size: 22308804
 sha256: 7ca2130d461fe0805d4d1e1ecef810abf67e05aedc8aacafbdf9a3c6a5b4abd2
+
+name: wtp
+version: 2.11.2
+arch: x86_64
+description: A powerful Git worktree CLI tool with automated setup, branch tracking, and smart
+file: wtp-2.11.2.fpk
+size: 1815056
+sha256: 19ab35188c1d3e3c22e00b87630641dc06eafe2b70e90a90f624ce158575ae61
 
 name: xan
 version: 0.61.0
@@ -1744,6 +5632,14 @@ description: Friendly tool for sending HTTP requests
 file: xh-0.26.4.fpk
 size: 4778281
 sha256: a182b0e0fd47ebdbd8d52e5fd90ec572b83e784f3699ced8d70fa7cf72ded8b6
+
+name: xls
+version: 0.1.0
+arch: x86_64
+description: A terminal spreadsheet: read/write XLS (BIFF8), XLSX and CSV with a built-in formula
+file: xls-0.1.0.fpk
+size: 1949810
+sha256: 6f8a7836c065feb1bc13a2a64f4f189d975b68a668d1f2ef3c2f06c7b35b76b2
 
 name: xorg
 version: 21.1.26.6
@@ -1764,6 +5660,30 @@ file: xorg-gl-21.1.12-1.fpk
 size: 2251230
 sha256: 877370d99baf4c494478a3dcbbae7f6a0cd3e186ce1128fafb05cfbcca3ec57d
 
+name: xps-rs
+version: 0.1.0
+arch: x86_64
+description: IPS and BPS patch application, as Flips applies them
+file: xps-rs-0.1.0.fpk
+size: 555305
+sha256: f139c89888c2952a71d800c28f5c3895094ba6cd95a4b22165d138143bff6ff8
+
+name: xq
+version: 1.5.1
+arch: x86_64
+description: Command-line XML and HTML beautifier and content extractor
+file: xq-1.5.1.fpk
+size: 2755582
+sha256: 1bb77e2a5dd4ba557685457c4d357a6eb83c96f1eaf5f24f5c66c5dbd585f2c4
+
+name: xremap
+version: 0.15.21
+arch: x86_64
+description: Dynamic key remap for X and Wayland
+file: xremap-0.15.21.fpk
+size: 1862374
+sha256: 037e99668ad346f19658cdf6ed391f55e414fa050e3b8897dc1d611996d47660
+
 name: xz
 version: 5.8.4
 arch: x86_64
@@ -1771,6 +5691,22 @@ description: XZ / LZMA compression (xz, unxz, xzcat)
 file: xz-5.8.4.fpk
 size: 201685
 sha256: d58dc999f4a896343da6c3f90596f9a2f5c679b128649e9d8d35e685966211e4
+
+name: yaegi
+version: 2.0.2
+arch: x86_64
+description: Yaegi is Another Elegant Go Interpreter
+file: yaegi-2.0.2.fpk
+size: 15573949
+sha256: 577f3693667d8d54be32cdaa2267cf7778d96cfce213b05a7e904cd0eca8b591
+
+name: yamldiff
+version: 1.3
+arch: x86_64
+description: A CLI tool to diff two YAML files
+file: yamldiff-1.3.fpk
+size: 1292517
+sha256: 17ccbaaea21ba0142a39c9ffcd2031f4b58f5957cfe3b7326d9e3dc225bddb71
 
 name: yamlfmt
 version: 0.21.0
@@ -1780,6 +5716,38 @@ file: yamlfmt-0.21.0.fpk
 size: 1990779
 sha256: c921159db291e049cefecee197519d0f9061cece68c2745098edb9b6436713d6
 
+name: yazi
+version: 26.9.1
+arch: x86_64
+description: Fast file manager for the terminal with previews
+file: yazi-26.9.1.fpk
+size: 15641294
+sha256: 0bdc66766cec9e75729e414315190bc50853e1b4252a456ee2f388f81e0b0baf
+
+name: yek
+version: 0.26.0
+arch: x86_64
+description: A tool to serialize a repository into chunks of text files
+file: yek-0.26.0.fpk
+size: 7029813
+sha256: 3a67b29428d48d29ac63366122f3d45c6a716dcc18f657869b735afe3979b14d
+
+name: yggdrasil-go
+version: 0.5.16
+arch: x86_64
+description: An experiment in scalable routing as an encrypted IPv6 overlay network
+file: yggdrasil-go-0.5.16.fpk
+size: 8625598
+sha256: c773b61b86d7ff3af67b1a776a0eada138c7b07759509a9fe8d1e7c7bb31fe88
+
+name: yj
+version: 5.1.0
+arch: x86_64
+description: CLI - Convert between YAML, TOML, JSON, and HCL. Preserves map order
+file: yj-5.1.0.fpk
+size: 1441982
+sha256: 2b032021ee07d749c794d066bf35af956d88d4b36dc57058c32d1760bc009d37
+
 name: yq
 version: 4.55.1
 arch: x86_64
@@ -1787,6 +5755,30 @@ description: jq for YAML, XML, TOML and more
 file: yq-4.55.1.fpk
 size: 6091319
 sha256: 8842ffd8c6b3c91908af66f0cc6ef988eb14344b289a45e9527a8b7472e78a02
+
+name: ytt
+version: 0.56.0
+arch: x86_64
+description: YAML templating tool that works on YAML structure instead of text
+file: ytt-0.56.0.fpk
+size: 5058848
+sha256: 3c125d15501f34192eb52efb6bf5b9ab9c1c8518ac41cc23ea4174ce67f9c1c9
+
+name: zdns
+version: 2.1.1
+arch: x86_64
+description: Fast DNS Lookup Library and CLI Tool
+file: zdns-2.1.1.fpk
+size: 5927425
+sha256: 6ef483dd3430391319b540b2d475c26174e6587841a809dec89a2d4323585b33
+
+name: zeit
+version: 1.1.0
+arch: x86_64
+description: Zeit, erfassen. A command line tool for tracking time. (https://tty.fail/mrus/zeit)
+file: zeit-1.1.0.fpk
+size: 6392362
+sha256: 968bbc58c7cec99947efb97a6f13583338dc4f869e494bf99258298c76571975
 
 name: zellij
 version: 0.46.2
@@ -1812,6 +5804,22 @@ file: zip-3.0-16.fpk
 size: 1546875
 sha256: 99037ac49eb7ad167e6a948d66c31feffd60520b285f43cc4b0a54807068de4e
 
+name: zizmor
+version: 1.34.0
+arch: x86_64
+description: Static analysis for GitHub Actions
+file: zizmor-1.34.0.fpk
+size: 9733337
+sha256: 2cbf8df811836b4e9ff72abcfff2b1f83583839e8a875a2f517975c990f9f4a2
+
+name: zk
+version: 0.15.7
+arch: x86_64
+description: A plain text note-taking assistant
+file: zk-0.15.7.fpk
+size: 4302019
+sha256: 4c4a149f92eff910efa78e1542b27df463672a7bb4986a8629e59d84eead65a2
+
 name: zoxide
 version: 0.10.0
 arch: x86_64
@@ -1836,4 +5844,12 @@ description: Zstandard: fast compression (zstd, unzstd, zstdcat)
 file: zstd-1.5.7.fpk
 size: 348079
 sha256: 3a8c5e02406fd2a543c27f63f4d825d013d5b69b469ebbd7088cf131d90be9d0
+
+name: zsync
+version: 0.3.0
+arch: x86_64
+description: Efficient file transfer using rsync algorithm over HTTP
+file: zsync-0.3.0.fpk
+size: 1362840
+sha256: 8118615647b8ca48f6ec363eb5a9881cf34ecf88911a7a301d542e2c9f5ed058
 
