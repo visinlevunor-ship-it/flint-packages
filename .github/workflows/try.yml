@@ -1,0 +1,46 @@
+# Installs all programs together, the published ones and those waiting on the branch "built", as the Publish
+# workflow does before it puts them online. Signs and publishes nothing. Runs for pushes to ci/try.
+name: Try
+
+on:
+  push:
+    branches: [ci/try]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  try:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: built
+          path: built
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: visinlevunor-ship-it/flint-linux
+          ref: v1.2
+          path: flint
+      - name: Install them all
+        run: |
+          (cd flint && cargo build --release -p flint-pkg)
+          awk '/^(rust|rust-git|go) /{print $2 "-" $3 ".fpk"}' ports/programs > /tmp/wanted
+          (cd built && for f in *.fpk; do grep -qxF "$f" /tmp/wanted || rm "$f"; done)
+          python3 ports/merge.py built x86_64 > /tmp/changes
+          flint/target/release/pkg index x86_64
+          names=$(awk '/^(rust|rust-git|go) /{print $2}' ports/programs | while read -r n; do grep -qx "name: $n" x86_64/INDEX && echo "$n"; done)
+          # Every file that is in two of them, at once, instead of one per run
+          for n in $names dwm-1 st-1; do
+              f=$(grep -A3 -x "name: $n" x86_64/INDEX | sed -n 's/^file: //p' | head -n 1)
+              gzip -dc "x86_64/$f" | tar -tf - | grep -v '/$' | grep -v '^control$' | sed "s|\$| $n|"
+          done | sed 's|^\./||' | sort > /tmp/files
+          awk '{if ($1 == last) print $1, was, $2; last = $1; was = $2}' /tmp/files > /tmp/twice
+          [ ! -s /tmp/twice ] || echo "::error title=in two packages::$(grep -v '^\.control\|^CONTROL' /tmp/twice | head -n 40 | tr '\n' ';')"
+          mkdir -p /tmp/t
+          flint/target/release/pkg --root /tmp/t --repo "$PWD/x86_64" install $names dwm-1 st-1 > /tmp/log 2>&1 || { tail -5 /tmp/log; echo "::error title=install::$(tail -3 /tmp/log | tr '\n' ' ')"; exit 1; }
+          said=$(flint/target/release/pkg --root /tmp/t verify | tail -1)
+          echo "::notice title=together::$said; $(echo $names | wc -w) programs, $(wc -l < /tmp/changes) new or updated; $(grep -c '^name:' x86_64/INDEX) packages, $(du -sm x86_64 | cut -f1) MB; installed $(du -sm /tmp/t/usr | cut -f1) MB"
