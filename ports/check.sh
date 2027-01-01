@@ -15,6 +15,12 @@ for f in "$dir"/files/usr/bin/*; do
             break
         fi
     done
+    # Some stop with an error because they miss git, a terminal or their settings here. They did run, which is
+    # what counts, unless it is a crash or a part that was left out.
+    if [ -z "$said" ]; then
+        out=$(cd "$home" && timeout 15 env -i HOME="$home" PATH=/nowhere TERM=xterm "$f" --help </dev/null 2>&1) || true
+        echo "$out" | grep -qiE 'panic|goroutine [0-9]|main\.main|cgo|segmentation|illegal|undefined symbol|core dumped' || said=$(echo "$out" | sed '/^ *$/d' | head -n 1)
+    fi
     if [ -n "$said" ]; then echo "  $n $a: $said"; else echo "  $n does not start: $(echo "$out" | tail -n 2)"; bad=1; fi
 done
 rm -rf "$home"

@@ -15,7 +15,7 @@ jobs:
   publish:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -77,8 +77,17 @@ jobs:
           kill $server
       - name: Publish
         run: |
-          git add x86_64
-          git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git -c user.name=build -c user.email=build@localhost commit -qm "Packages: $(wc -l < /tmp/changes) new or updated"
+          git config user.name build && git config user.email build@localhost
+          [ -n "$(git status --porcelain x86_64)" ] || { echo "nothing new"; exit 0; }
+          # GitHub takes at most 2 GB at a time. First the new packages, in pieces, which nobody sees yet; the
+          # list, its signature and what goes away come last and together.
+          size=0
+          git ls-files --others --exclude-standard x86_64 | grep '\.fpk$' > /tmp/new || true
+          while read -r f; do
+              git add "$f"; size=$((size + $(stat -c %s "$f")))
+              [ $size -lt 900000000 ] || { git commit -qm "Packages, on their way"; git push -q origin HEAD:main; size=0; }
+          done < /tmp/new
+          git add -A x86_64
+          git commit -qm "Packages: $(wc -l < /tmp/changes) new or updated"
           git push -q origin HEAD:main
           echo "::notice title=published::$(grep -c '^name:' x86_64/INDEX) packages, $(du -sm x86_64 | cut -f1) MB"

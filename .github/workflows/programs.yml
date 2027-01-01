@@ -136,9 +136,21 @@ jobs:
               n=$(basename "$f"); ls built | grep -q "^${n%-*}-[0-9][^-]*\.fpk$" || mv "$f" built/
           done
           cd built
+          # What is published already does not have to wait here any more.
+          curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/x86_64/INDEX" | sed -n 's/^file: //p' > /tmp/published
+          for f in *.fpk; do ! grep -qxF "$f" /tmp/published || rm "$f"; done
           # Two packages with the same file could not be installed together.
           for f in *.fpk; do gzip -dc "$f" 2>/dev/null | tar -tf - 2>/dev/null | grep -E 'usr/bin/.' ; done | sort | uniq -d > /tmp/twice || true
           [ -s /tmp/twice ] && echo "::warning title=in two packages::$(tr '\n' ' ' < /tmp/twice)"
           echo "::notice title=all::$(ls *.fpk | wc -l) packages, $(du -sm . | cut -f1) MB; biggest: $(ls -S *.fpk | head -n 12 | while read -r f; do echo "$f $(du -m "$f" | cut -f1)"; done | tr '\n' ',')"
-          git init -q -b built && git add . && git -c user.name=build -c user.email=build@localhost commit -qm "Programs of $GITHUB_SHA"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" built
+          # GitHub takes at most 2 GB at a time: in pieces.
+          git init -q -b built
+          git config user.name build && git config user.email build@localhost
+          to="https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY"
+          size=0 force=-f
+          send() { git commit -qm "Programs of $GITHUB_SHA" && git push -q $force "$to" built && force= size=0; }
+          for f in *.fpk; do
+              git add "$f"; size=$((size + $(stat -c %s "$f")))
+              [ $size -lt 900000000 ] || send
+          done
+          git diff --cached --quiet 2>/dev/null || send
