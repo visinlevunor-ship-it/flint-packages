@@ -24,7 +24,7 @@ after that date.
 ## How packages get here
 
 - **Recipes** in `ports/NAME/`, for programs that need care of their own.
-- **One line each** in [`ports/programs`](ports/programs), for 150 Rust and Go programs.
+- **One line each** in [`ports/programs`](ports/programs), for more than 650 Rust and Go programs.
 
 GitHub builds all of them from their own source code (the *Programs* workflow), and each program has to
 start before it counts. The *Publish* workflow then signs the package list, installs the new programs
